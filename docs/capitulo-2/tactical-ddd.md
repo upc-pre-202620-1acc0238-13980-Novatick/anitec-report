@@ -6,6 +6,10 @@ El diseño táctico de ANITEC documenta las clases y relaciones de Livestock Man
 
 La ampliación a iOS podría reutilizar lógica mediante Kotlin Multiplatform y compartir interfaz mediante Compose Multiplatform.
 
+## Convenciones del diseño móvil
+
+Los elementos terminados en `Page` y los formularios representan pantallas conceptuales. Su contenido se presenta mediante funciones `@Composable`, mientras el ViewModel conserva el estado y recibe las acciones del usuario. Los nombres funcionales permiten relacionar el modelo con las pantallas del cliente.
+
 En el modelo de diseño se usan `String`, `Int`, `Boolean` y `List<T>`, con `?` para datos opcionales. `LocalDate` representa fechas sin hora, como el nacimiento, e `Instant` los momentos de registro, atención, vigencia y expiración. Se deben utilizar tipos temporales acordes con el cliente móvil y convertir los valores introducidos por el usuario según la zona horaria correspondiente. Estos nombres describen el contrato de diseño, sin fijar una versión de librería no comprobada en el repositorio.
 
 Las operaciones de red y almacenamiento se modelan como funciones `suspend`, que permiten esperar el resultado sin bloquear la interfaz. Devuelven el tipo de resultado del contrato, o `Unit` cuando no hay un valor de retorno. Los ViewModels coordinan su ejecución. La selección concreta de librerías de red, fechas y acceso a SQLite debe coincidir con el código del proyecto.
