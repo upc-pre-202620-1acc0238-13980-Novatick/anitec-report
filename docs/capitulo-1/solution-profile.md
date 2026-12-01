@@ -46,7 +46,7 @@ La gestión se realizará mediante información centralizada y organizada para c
 
 *¿Cuál es la magnitud del problema?*
 
-El problema puede abarcar a uno de los segmentos más relevantes del sector pecuario peruano. El INEI comunicó que el 49 % de los pequeños y medianos productores agropecuarios que criaban al menos una especie animal se dedicaba al ganado vacuno (Instituto Nacional de Estadística e Informática [INEI], 2016). Esta cifra permite observar la dimensión del segmento ganadero, pero no representa la cantidad de productores que tienen información sobre la salud de sus animales de forma incompleta o dispersa.
+El problema puede abarcar a uno de los segmentos más relevantes del sector pecuario peruano. El INEI comunicó que el 49 % de los pequeños y medianos productores agropecuarios que criaban al menos una especie animal se dedicaba al ganado vacuno (Instituto Nacional de Estadística e Informática [INEI], 2016, p. 1, sección «La crianza de ganado vacuno predomina entre los productores agropecuarios»). Esta cifra permite observar la dimensión del segmento ganadero, pero no representa la cantidad de productores que tienen información sobre la salud de sus animales de forma incompleta o dispersa.
 
 *¿Qué parte del sector podría beneficiarse?*
 
@@ -56,9 +56,9 @@ ANITEC podría ser particularmente útil para los pequeños y medianos ganaderos
 
 A partir del análisis 5W + 2H, se recoge la necesidad de que los pequeños y medianos ganaderos registren y consulten información relacionada con la identificación y la salud de sus animales. Estos datos incluyen las vacunas, los tratamientos, los controles y las demás atenciones asociadas a la crianza. Los registros continuos permiten que el ganadero conozca los antecedentes de cada animal y realice el seguimiento de su estado sanitario. Sin embargo, cuando los datos están incompletos o dispersos entre distintos registros y medios de comunicación, resulta más complicado conocer el estado y los antecedentes de los animales.
 
-Este inconveniente se manifiesta cada vez que los ganaderos necesitan consultar una atención anterior, revisar un control pendiente o coordinar una visita con un veterinario. La ausencia de información bien ordenada puede dificultar la revisión de los tratamientos y las vacunas registradas, así como la continuidad de los cuidados indicados. La literatura también recoge que la falta de continuidad del registro puede dar lugar a información incompleta y restringir su uso dentro de la gestión ganadera (Resti et al., 2024).
+Este inconveniente se manifiesta cada vez que los ganaderos necesitan consultar una atención anterior, revisar un control pendiente o coordinar una visita con un veterinario. La ausencia de información bien ordenada puede dificultar la revisión de los tratamientos y las vacunas registradas, así como la continuidad de los cuidados indicados. En la entrevista de investigación, Milagros Rojas explicó que recurre a recetas o envases cuando necesita reconstruir antecedentes de tratamientos previos (apartado 2.2.2).
 
-Los veterinarios también forman parte de esta problemática, ya que necesitan conocer los antecedentes sanitarios de los animales para realizar una atención y su seguimiento posterior. El hecho de que la información esté separada hace que la coordinación entre el ganadero y el veterinario sea más complicada. Además, en el Perú, la identificación individual del ganado permite conservar antecedentes sobre vacunaciones, pruebas diagnósticas y controles de movilización, contribuyendo a la trazabilidad sanitaria de los animales (Servicio Nacional de Sanidad Agraria del Perú [SENASA], 2021).
+Los veterinarios también forman parte de esta problemática, ya que necesitan conocer los antecedentes sanitarios de los animales para realizar una atención y su seguimiento posterior. El hecho de que la información esté separada hace que la coordinación entre el ganadero y el veterinario sea más complicada. Además, en el Perú, la identificación individual del ganado permite conservar antecedentes sobre vacunación, monitoreo y tránsito animal, contribuyendo a la trazabilidad sanitaria de los animales (Servicio Nacional de Sanidad Agraria del Perú [SENASA], 2021).
 
 ### Objetivos y restricciones
 
@@ -216,7 +216,7 @@ Los casos funcionales del Sprint 2 muestran resultados de operaciones concretas.
 
 #### 1.2.2.4 Lean UX Canvas
 
-El *Lean UX Canvas* consolida los métodos y procesos de esta metodología en un solo documento para facilitar el entendimiento compartido del equipo (Gothelf & Seiden, 2021, p. 57).
+El *Lean UX Canvas* consolida los métodos y procesos de esta metodología en un solo documento para facilitar el entendimiento compartido del equipo (Gothelf & Seiden, 2021).
 
 Para ANITEC, se emplea la versión V2 del Lean UX Canvas, organizando la problemática, los resultados esperados, los usuarios, sus beneficios, las soluciones propuestas, las hipótesis y los riesgos que deberán ser validados.
 

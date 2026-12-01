@@ -2,9 +2,7 @@
 
 ANITEC está dirigido inicialmente a dos segmentos relacionados con la gestión sanitaria del ganado: los pequeños y medianos ganaderos y los veterinarios que atienden animales de producción. Ambos participan en el registro, consulta y seguimiento de información vinculada con antecedentes sanitarios, vacunas, tratamientos, controles y atenciones veterinarias.
 
-El primer segmento está conformado por pequeños y medianos ganaderos. Según la Encuesta Nacional Agropecuaria 2025, el 68.8 % de los productores agropecuarios eran hombres y el 31.2 % mujeres, con una edad promedio de 54.5 años. Además, el 57.7 % alcanzó educación primaria, el 32.9 % secundaria y el 9.4 % educación superior (INEI, 2026). Estos datos permiten aproximarse a las características demográficas del entorno en el que se encuentran los productores ganaderos considerados por ANITEC.
-
-La ENA 2025 también reportó que el 94.3 % de las unidades agropecuarias correspondía a agricultura familiar y que, dentro de la crianza de animales mayores, el ganado vacuno presentaba una participación de 72.1 % (INEI, 2026). Asimismo, solo el 7.4 % de los productores recibió capacitación y el 3.7 % asistencia técnica profesional.
+El primer segmento está conformado por pequeños y medianos ganaderos. La Encuesta Nacional Agropecuaria 2015 registró que el 49,0 % de los pequeños y medianos productores agropecuarios que criaban alguna especie animal criaba ganado vacuno (INEI, 2016, p. 1, sección «La crianza de ganado vacuno predomina entre los productores agropecuarios»). Dentro de la muestra de entrevistas de ANITEC, los dos ganaderos describieron la crianza familiar de vacunos y condiciones de conectividad limitada (apartado 2.2.3).
 
 En relación con la sanidad animal, durante 2025 las campañas de SENASA beneficiaron a más de 320 mil familias ganaderas y protegieron mediante vacunación a más de 5 millones de animales de crianza (MIDAGRI, 2025). Estos datos evidencian la magnitud de las actividades sanitarias desarrolladas dentro del sector ganadero nacional.
 
