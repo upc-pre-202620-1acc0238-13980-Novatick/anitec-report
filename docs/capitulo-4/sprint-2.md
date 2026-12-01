@@ -337,9 +337,18 @@ En conclusión, el despliegue realizado permitió disponer de un entorno remoto 
 
 ##### 4.2.2.9. Team Collaboration Insights during Sprint
 
-El historial permite seguir la separación de cambios de ganado, vinculación, visitas y documentación técnica. La integración móvil se encuentra en `main`; el backend actualizado se consulta en `develop`. No se atribuye el contenido de todos los commits a quien integra una rama: se distinguen la autoría del cambio y la operación de merge.
+El historial distingue cambios funcionales, pruebas, documentación y operaciones de integración. Los nombres de la tabla corresponden a la autoría registrada en GitHub.
 
-Las contribuciones pueden revisarse en los historiales de [Android](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commits/main/) y [backend](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commits/develop/). La actualización documental del Equipo NOVATICK relaciona estos cambios con el Sprint 2 y con los resultados del recorrido de evaluación. La matriz distribuye la coordinación de la revisión y el cierre entre los cinco integrantes.
+| Autor en GitHub | Aporte registrado | Evidencia |
+| --- | --- | --- |
+| TheCap213 | Implementación Android de edición y baja de animales y registro de observaciones. | [0bd45fd](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/0bd45fd), [4426451](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/4426451) |
+| TheCap213 | Integración Android de invitaciones, vínculos y pruebas de contratos, aislamiento y flujos Compose. | [a4a74cf](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/a4a74cf), [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb) |
+| TheCap213 | Implementación Android de agenda veterinaria, programación y próximas visitas del ganadero. | [9c92f5f](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/9c92f5f), [47a29fd](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/47a29fd) |
+| TheCap213 | Incorporación de próximas visitas del ganadero y de casos automatizados de aceptación del backend. | [1bb9787](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/1bb9787), [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9) |
+| Richard Lozano | Documentación de implementación y validación del Sprint 2, capturas de servicios y secuencia del video de equipo. | [c7cb511](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c7cb511), [4473d98](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4473d98), [ac0262c](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ac0262c) |
+| ZenkiGZ | Incorporación de capturas de ejecución Android de ganadero y veterinario. | [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094), [b6a83e1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/b6a83e1) |
+| TheCap213 | Incorporación de las capturas de despliegue y actualización de la documentación de resultados. | [4ab3556](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4ab3556), [dc37aeb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/dc37aeb) |
+| Mauricio Zamora | Integración de las evidencias de ejecución Android en la rama del informe. | [PR 37](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/37) |
 
 ###### Video About-the-Team
 
@@ -361,6 +370,6 @@ El video reúne cinco intervenciones ante cámara de los integrantes del Equipo 
 
 **Microsoft Stream**
 
-[Video About-the-Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d990_upc_edu_pe/IQCIJtzli2BQRKeKsM1A_p_RAQqAsUxotwnFTxwQAjjqdEw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fCwkFB)
+**Video About-the-Team**
 
 </div>
