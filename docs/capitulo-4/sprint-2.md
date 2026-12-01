@@ -93,7 +93,7 @@ Pruebas Android: [src/test](https://github.com/upc-pre-202620-1acc0238-13980-Nov
 | anitec-mobile-app-kotlin | main    | [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb) | test(linking): cover contracts, account isolation and bilingual Compose flows | —                   | 11/11/2026   |
 | anitec-platform          | develop | [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9)          | test(mvp): validate integrated backend acceptance flows                       | —                   | 06/11/2026   |
 
-La suite versionada utiliza Kotlin/JUnit y Java/JUnit. La ejecución reportada en este sprint corresponde a las pruebas por API de la sección siguiente; no se presenta una nueva ejecución de la suite Android.
+El inventario anterior identifica el código de pruebas versionado en Kotlin/JUnit y Java/JUnit. La sección siguiente registra solicitudes ejecutadas contra staging y capturas de recorridos Android.
 
 ##### 4.2.2.6. Execution Evidence for Sprint Review
 
@@ -116,33 +116,53 @@ Se realizaron solicitudes contra `https://anitec-staging.onrender.com/api/v1/` c
 
 En el registro, `emailDelivery: UNCONFIRMED` indicó que el servidor no confirmaba la entrega en esa respuesta. Posteriormente se recibieron ambos correos y se completó la verificación. El reenvío solicitado antes del plazo permitido respondió 429 con `RESEND_COOLDOWN`.
 
-Estas comprobaciones corresponden a la API y no incluyen pruebas de interfaz en Android ni entrevistas con usuarios.
+Los casos S2-E01 a S2-E12 corresponden a solicitudes directas a la API. Las capturas siguientes documentan las pantallas observadas en Android.
 
 ### Android Execution Evidence
 
-#### Perfil Ganadero:
+#### Perfil Ganadero
 
 ![GAN-01 Registro de animal: Registro de un nuevo animal, con finca, código, especie, sexo, nombre, raza y fecha de nacimiento.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/animalRegister.png)
 
+**GAN-01.** Registro de animal (US03, S2-E04). La pantalla muestra los campos del formulario de alta.
+
 ![GAN-02 Invitación al veterinario: Envío exitoso de invitación al veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/invitation.png)
+
+**GAN-02.** Envío de invitación (US14, S2-E07). La interfaz muestra la confirmación del envío al veterinario.
 
 ![GAN-03 Veterinario vinculado: Veterinario vinculado a la cuenta del ganadero.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/vinculation.png)
 
+**GAN-03.** Consulta del vínculo (US17, S2-E07). La pantalla del ganadero muestra al veterinario vinculado.
+
 ![GAN-04 Consulta de próximas visitas: Pantalla principal del ganadero, mostrando un animal activo y una próxima visita programada.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/scheduled_appointment.png)
 
-#### Perfil Ganadero:
+**GAN-04.** Próximas visitas (US08, S2-E09). El inicio del ganadero muestra una visita programada.
+
+#### Perfil Veterinario
 
 ![VET-01 Recepción de invitación: Recepción de la invitación enviada por el ganadero y opciones para aceptarla o rechazarla.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/receiptOfInvitation.png)
 
+**VET-01.** Consulta de invitación (US16 y US15, S2-E07). Se muestran la invitación recibida y las acciones de aceptar y rechazar.
+
 ![VET-02 Consulta de ganaderos vinculados: Consulta de ganaderos vinculados.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/consultLinkeds.png)
+
+**VET-02.** Consulta de ganaderos vinculados (US17, S2-E08). El listado muestra un ganadero vinculado.
 
 ![VET-03 Consulta de animales autorizados: Consulta de los animales autorizados del ganadero.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/authorizedAnimals.png)
 
+**VET-03.** Consulta de animales autorizados (US17, S2-E08). Se muestran los animales del ganadero vinculado.
+
 ![VET-04 Panel principal: Panel principal del veterinario con un ganadero vinculado y una visita programada.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/principalPanel.png)
+
+**VET-04.** Resumen veterinario (US08 y US17, S2-E08 y S2-E09). El panel muestra un ganadero vinculado y una visita programada.
 
 ![VET-05 Programación de visita: Formulario para programar una visita, seleccionando ganadero, animal, motivo, fecha y hora.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/formularyToProgram.png)
 
+**VET-05.** Programación de visita (US07, S2-E09). El formulario muestra ganadero, animal, motivo, fecha y hora.
+
 ![VET-06 Detalle de visita: Detalle de la visita programada, con información del animal, ganadero y veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/detailsAndInfo.png)
+
+**VET-06.** Detalle de visita (US07 y US08, S2-E09). La vista muestra los datos de la visita programada y los perfiles asociados.
 
 ##### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -307,13 +327,11 @@ La siguiente captura muestra los gráficos de utilización de memoria y CPU corr
 
 ###### Validación del despliegue con la aplicación móvil
 
-La integración entre el frontend Kotlin y el backend desplegado en Render fue comprobada mediante pruebas funcionales de los segmentos GANADERO y VETERINARIO. Entre las operaciones verificadas se encuentran el registro y autenticación de usuarios, la gestión de animales, el envío y aceptación de invitaciones, la vinculación veterinaria y la programación de visitas.
-
-Asimismo, se confirmó que las visitas registradas por el veterinario podían consultarse desde la cuenta del ganadero correspondiente. Estas comprobaciones evidencian el funcionamiento integrado de los componentes principales del incremento desarrollado durante el Sprint 2.
+Las solicitudes a la API en staging cubrieron el acceso de las dos cuentas, las operaciones sobre animales, la aceptación de una invitación y la consulta de una misma visita en ambos perfiles (S2-E01–S2-E10). Las figuras GAN-01–GAN-04 y VET-01–VET-06 muestran el alcance observado desde Android: formularios y pantallas de vinculación y visitas en ambos perfiles.
 
 El frontend Android fue publicado en la rama `main` del repositorio `anitec-mobile-app-kotlin`, bajo la etiqueta `v0.2.0-tb2`. Su variante `alpha` utiliza el backend desplegado en Render, manteniendo los mecanismos de autenticación y protección del entorno de staging.
 
-En conclusión, el despliegue realizado permitió disponer de un entorno remoto de evaluación para ANITEC, integrando la aplicación móvil, los servicios del backend y la persistencia de información mediante PostgreSQL. Las evidencias presentadas respaldan la disponibilidad de los componentes desplegados y las pruebas funcionales efectuadas durante el Sprint Review.
+En conclusión, el despliegue realizado permitió disponer de un entorno remoto de evaluación para ANITEC, integrando la aplicación móvil, los servicios del backend y la persistencia de información mediante PostgreSQL. Las figuras DR01–DR03 respaldan el despliegue. Los casos S2-E01–S2-E12 y las capturas Android documentan los resultados por canal.
 
 ##### 4.2.2.9. Team Collaboration Insights during Sprint
 
