@@ -200,6 +200,20 @@ Obtienen una forma de registrar y consultar tratamientos, vacunas, indicaciones 
 
 Con una funcionalidad para registrar tratamientos, vacunas, indicaciones y cuidados pendientes.
 
+#### Protocolo propuesto para medir las hipótesis
+
+La observación comienza cuando el grupo del piloto dispone de las funciones correspondientes. Se utilizarán conteos de acciones por cuenta y fecha, junto con una línea base del primer mes para las hipótesis de cambio. Las metas BG1, BG2 y BG3 provienen del Impact Mapping. Los criterios de comparación mensual se proponen para evaluar las hipótesis de comportamiento en el piloto.
+
+| Hipótesis | Periodo | Medición y criterio de éxito propuesto | Meta relacionada |
+| --- | --- | --- | --- |
+| H01. Adopción y recurrencia | Primeros 6 meses | Al mes 6, contar 200 ganaderos distintos que registren o consulten un animal durante ese mes. Al mes 4, comprobar si al menos el 60 % de los participantes con inventario al inicio del mes actualiza alguna ficha durante ese mes. | BG1 y BG2 |
+| H02. Consulta de antecedentes | Meses 1 a 4 | Comparar las consultas mensuales de antecedentes por participante con acceso al historial en ambos meses. El promedio del mes 4 debe superar al del mes 1. | BG2 |
+| H03. Vínculos activos | Primeros 6 meses | Contar pares distintos de ganadero y veterinario con vínculo activo al cierre del mes 6. El objetivo es alcanzar 100. | BG3 |
+| H04. Continuidad en la coordinación de atenciones | Meses 1 a 4 | Comparar la proporción de parejas con vínculo activo en ambos meses que programan o consultan una visita o control. La proporción del mes 4 debe superar la del mes 1. | BG2 y BG3 |
+| H05. Registro y consulta de seguimiento | Meses 1 a 4 | Por separado, comparar registros por veterinario y consultas por ganadero con acceso en ambos meses. Los dos promedios del mes 4 deben superar los del mes 1. | BG2 |
+
+Los casos funcionales del Sprint 2 muestran resultados de operaciones concretas. Los indicadores de esta tabla se calculan sobre el uso observado durante el piloto.
+
 #### 1.2.2.4 Lean UX Canvas
 
 El *Lean UX Canvas* consolida los métodos y procesos de esta metodología en un solo documento para facilitar el entendimiento compartido del equipo (Gothelf & Seiden, 2021, p. 57).
