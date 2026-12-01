@@ -17,7 +17,7 @@ workspace "ANITEC - Deployment" "Despliegue propuesto de ANITEC." {
 
         anitec = softwareSystem "ANITEC" "Aplicación de gestión ganadera y apoyo veterinario." {
 
-            mobile = container "Aplicación móvil" "Gestiona animales, vinculaciones, atenciones y suscripciones según el perfil del usuario." "Kotlin Multiplatform / Jetpack Compose (Android)" {
+            mobile = container "Aplicación móvil" "Gestiona animales, vinculaciones, atenciones y suscripciones según el perfil del usuario." "Kotlin / Jetpack Compose (Android)" {
                 tags "Mobile"
             }
 
