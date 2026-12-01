@@ -56,7 +56,7 @@
 </table>
 
 <p class="cover-period"><strong>Período 2026-02</strong></p>
-<p class="cover-period"><strong>Octubre, 2026</strong></p>
+<p class="cover-period"><strong>Noviembre, 2026</strong></p>
 
 </div>
 
@@ -100,6 +100,8 @@ El equipo organiza la elaboración del informe mediante ramas de trabajo y Pull 
 | Montes Zamora, Edgar Alexander Mauricio | Comprobación del backend público y recopilación de evidencias de Render, previstas para el cierre de TB1.           |
 
 ### AV2
+
+La tabla de responsabilidades detalla la distribución del trabajo. Los aportes registrados en GitHub se documentan en la sección 4.2.2.9.
 
 | Integrante                              | Responsabilidad asignada en AV2                                                                                                                                 |
 | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
