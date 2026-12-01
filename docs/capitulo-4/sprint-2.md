@@ -56,7 +56,9 @@ Las tareas permiten gestionar el ganado y coordinar la atención mediante un ví
 | US08          | Consultar agenda de visitas y controles | S2-T09  | Recuperar la agenda y las próximas visitas del ganadero.            | —                  | Justinn     | To-Review |
 | SP02          | Validar notificaciones en Android e iOS | S2-T10  | Investigar los requisitos y límites de notificación por plataforma. | —                  | Edgar       | To-do     |
 
-To-Review identifica las tareas implementadas que continúan en revisión de aceptación. To-do identifica la investigación de notificaciones por plataforma.
+La tabla conserva los estados registrados durante el Sprint Review. Los 29 puntos corresponden a la planificación. Los resultados observados por operación se identifican con los casos S2-E01 a S2-E12 y las figuras GAN y VET de la sección 4.2.2.6.
+
+Para US18, el criterio de aceptación se comprueba con tres consultas de animales mediante sesiones veterinarias válidas: acceso con vínculo activo, acceso después de que el ganadero revoque ese vínculo y acceso desde otra cuenta veterinaria sin vínculo. Se espera acceso solo en el primer caso. S2-E11 y S2-E12 corresponden al control de entrada de staging y de sesión.
 
 ##### 4.2.2.4. Development Evidence for Sprint Review
 
@@ -124,7 +126,7 @@ Los casos S2-E01 a S2-E12 corresponden a solicitudes directas a la API. Las capt
 
 ![GAN-01 Registro de animal: Registro de un nuevo animal, con finca, código, especie, sexo, nombre, raza y fecha de nacimiento.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/animalRegister.png)
 
-**GAN-01.** Registro de animal (US03, S2-E04). La pantalla muestra los campos del formulario de alta.
+**GAN-01.** Registro de animal (US01, S2-E04). La pantalla muestra los campos del formulario de alta.
 
 ![GAN-02 Invitación al veterinario: Envío exitoso de invitación al veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/invitation.png)
 
