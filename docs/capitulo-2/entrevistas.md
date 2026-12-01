@@ -109,7 +109,7 @@ _Evidencia de entrevista: Jose Cirineo._
 - **Distrito de residencia:** Localidad de Quiparacra - Pasco.
 - **Fecha de la entrevista:** 6 de octubre de 2026.
 - **Entrevistador:** Mauricio Montes.
-- **Enlace de la entrevista:** [Ver grabación aquí][grabacion-yonel-leon].
+- **Enlace de la entrevista:** [Ver grabación aquí][grabacion-jose-cirineo].
 - **Duración:** 08:19.
 - **Timing:** 00:00 – 08:19.
 
@@ -150,23 +150,22 @@ Respecto al seguimiento, la entrevistada indica que verifica la evolución de lo
 
 ### 2.2.3 Análisis de entrevistas
 
-Se analizaron dos entrevistas, una por segmento objetivo. Las frecuencias y porcentajes corresponden únicamente a los participantes entrevistados (**n = 1 por segmento**) y permiten identificar características iniciales para los arquetipos de ANITEC.
+Se analizaron tres entrevistas del apartado 2.2.2, dos a ganaderos y una a una veterinaria. Las frecuencias usan como denominador el número de participantes del segmento. Las proporciones describen únicamente esta muestra.
 
 #### Segmento 1: Pequeños y medianos ganaderos
 
-**Cuadro 1. Características identificadas en la entrevista a Yonel León**
+**Cuadro 1. Características identificadas en las entrevistas a Yonel León y José Cirineo**
 
-| Tipo      | Característica                       | Sustento de la entrevista                                                | Frecuencia | Porcentaje |
-| --------- | ------------------------------------ | ------------------------------------------------------------------------ | ---------- | ---------- |
-| Objetiva  | Manejo familiar de ganado            | Administra aproximadamente 40 vacunos.                                   | 1/1        | 100 %      |
-| Objetiva  | Registros manuales                   | Utiliza un cuadernillo para nacimientos, destete y controles sanitarios. | 1/1        | 100 %      |
-| Objetiva  | Acceso limitado a internet           | Cuenta con señal telefónica, pero no con acceso utilizable a internet.   | 1/1        | 100 %      |
-| Subjetiva | Dificultad para identificar becerros | Señala confusiones al manejar entre 10 y 15 becerros.                    | 1/1        | 100 %      |
-| Subjetiva | Interés en la digitalización         | Desea utilizar un sistema digital para organizar sus registros.          | 1/1        | 100 %      |
+| Característica | Sustento en las entrevistas | Frecuencia | Porcentaje |
+| --- | --- | --- | --- |
+| Crianza familiar de vacunos | Yonel reportó aproximadamente 40 vacunos y José entre 80 y 100. | 2/2 | 100 % |
+| Conectividad limitada | Yonel reportó señal telefónica sin internet utilizable y José mencionó señal celular e internet irregulares en el campo. | 2/2 | 100 % |
+| Uso de un cuaderno para el registro | Yonel describió un cuadernillo para nacimientos, destete y controles sanitarios. | 1/2 | 50 % |
+| Dificultad para identificar becerros | Yonel señaló confusiones al manejar entre 10 y 15 becerros. | 1/2 | 50 % |
+| Identificación por código y nombre | José describió la asignación de un código desde el nacimiento y el uso de nombres individuales. | 1/2 | 50 % |
+| Seguimiento diario y comunicación con el veterinario | José explicó que la familia observa la evolución del animal e informa al especialista por teléfono. | 1/2 | 50 % |
 
-_Fuente: entrevista a Yonel León, registrada en el apartado 2.2.2._
-
-Estos resultados orientan el arquetipo hacia un ganadero que necesita identificar a sus animales y consultar su información sanitaria, incluso con conectividad limitada.
+Las frecuencias cuentan menciones explícitas en los resúmenes. Las dos entrevistas respaldan diseñar la identificación individual y considerar la baja conectividad. El cuadernillo de Yonel y los códigos y nombres descritos por José ilustran prácticas distintas.
 
 #### Segmento 2: Veterinarios
 
@@ -184,6 +183,6 @@ _Fuente: entrevista a Milagros Jocelyn Rojas Navarro, registrada en el apartado 
 
 El arquetipo preliminar corresponde a una veterinaria que necesita gestionar sus visitas, consultar historiales y hacer seguimiento de tratamientos cuando la conectividad es limitada.
 
-**Conclusión general:** En las dos entrevistas (**2/2, 100 %**) se identificaron registros manuales, problemas de conectividad e interés en soluciones digitales. Estos hallazgos son preliminares y deberán contrastarse con más entrevistas antes de generalizarlos a cada segmento.
+**Conclusión general:** Las tres personas mencionaron conectividad limitada (**3/3, 100 %**). Yonel y Milagros describieron el uso de un cuaderno y expresaron interés en herramientas digitales (**2/3, 66,7 %**). José aportó evidencia sobre la identificación desde el nacimiento y la coordinación por teléfono. Estos hallazgos son descriptivos de las personas entrevistadas.
 
 </div>
