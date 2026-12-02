@@ -41,13 +41,15 @@ Se evaluaron los recorridos correspondientes a los perfiles ganadero y veterinar
 
 Los resultados se clasifican mediante los estados `Pass`, `Fail`, `Blocked` y `Not Run`, según el cumplimiento de los criterios establecidos para cada caso de prueba.
 
+La documentación combina capturas obtenidas durante las pruebas y confirmaciones de ejecución del responsable. Cuando una acción no dispone de una captura específica, se indica esta condición en el resultado correspondiente.
+
 ## 4. Evidencias de ejecución
 
 ### KQ-01. Autenticación y acceso por perfiles
 
 **Historias de usuario:** US25, US26 y US27.
 
-Se verificó el acceso a la aplicación móvil ANITEC desde un dispositivo físico Android, utilizando cuentas de prueba correspondientes a los perfiles ganadero y veterinario.
+Se evaluó el registro de una cuenta, la recepción del código de verificación por correo electrónico y el acceso a la aplicación móvil ANITEC desde un dispositivo físico Android, utilizando cuentas correspondientes a los perfiles ganadero y veterinario.
 
 #### Perfil ganadero
 
@@ -61,7 +63,17 @@ Se verificó el acceso a la aplicación móvil ANITEC desde un dispositivo físi
 
 **KQ-01B.** Perfil veterinario, 02/12/2026, versión de referencia Kotlin v1.0.3. La pantalla principal presenta las opciones de consulta de ganaderos vinculados, agenda y atención veterinaria.
 
-**Resultado observado:** Acceso correcto a las interfaces correspondientes a ambos perfiles.
+#### Verificación mediante código OTP
+
+![KQ-01. Correo de verificación OTP](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-01-otp-email.png)
+
+**KQ-01C.** Correo electrónico de verificación recibido durante el proceso de registro en ANITEC. El código OTP se encuentra oculto por motivos de seguridad.
+
+**Resultado observado:** Se recibió correctamente el correo de verificación y se accedió a las interfaces correspondientes a ambos perfiles. El responsable de la prueba confirmó el ingreso del código OTP y la finalización satisfactoria del proceso de verificación. No se dispone de una captura específica del momento de confirmación del código dentro de la aplicación.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Pass.
 
 ### KQ-02. Registro y edición de animales
 
@@ -81,7 +93,10 @@ Se evaluó el recorrido de gestión del inventario desde el perfil ganadero, con
 
 **KQ-02B.** Perfil ganadero, 02/12/2026, Kotlin v1.0.3. Consulta de la información del animal después de realizar la actualización de sus datos.
 
-**Resultado observado:** Registro y actualización de información del animal documentados mediante las capturas del recorrido.
+**Resultado observado:** Se completó el registro y la actualización de la información del animal. El responsable confirmó que el nombre modificado a QA-JUSTINN-ANIMAL-A1 se mantuvo durante las consultas posteriores y los recorridos de atención veterinaria e historial clínico.
+
+**Estado:** Pass.
+
 ### KQ-03. Registro de observaciones del animal
 
 **Historia de usuario:** US06.
@@ -95,6 +110,7 @@ Se realizó el registro de una observación sobre el estado del animal de prueba
 **Resultado observado:** La observación registrada se encuentra disponible para su consulta en la ficha del animal.
 
 **Estado:** Pass.
+
 ### KQ-04. Vinculación entre ganadero y veterinario
 
 **Historias de usuario:** US14, US15, US16 y US17.
@@ -116,11 +132,14 @@ Se evaluó el proceso de vinculación entre los perfiles ganadero y veterinario 
 **Resultado observado:** El veterinario vinculado puede consultar los animales del ganadero de prueba.
 
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Pass.
+
 ### KQ-05. Programación de visitas veterinarias
 
 **Historias de usuario:** US07 y US08.
 
-Se evaluó la programación de una visita veterinaria para una fecha posterior y su visualización desde los perfiles veterinario y ganadero.
+Se evaluó la programación y reprogramación de visitas veterinarias, así como su visualización desde los perfiles veterinario y ganadero.
 
 ![KQ-05. Agenda veterinaria](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-05-vet-agenda.png)
 
@@ -130,9 +149,12 @@ Se evaluó la programación de una visita veterinaria para una fecha posterior y
 
 **Figura KQ-05.2.** Visualización de la próxima visita desde el perfil ganadero.
 
-**Resultado observado:** La visita programada se encuentra disponible para su consulta desde ambos perfiles. La reprogramación requiere una verificación independiente.
+**Resultado observado:** La visita programada se encuentra disponible para su consulta desde ambos perfiles. El responsable de la prueba confirmó que fue posible modificar la programación de una visita existente. Las capturas documentan la consulta de la visita, aunque no se dispone de una secuencia específica de imágenes del proceso de reprogramación.
 
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Pass.
+
 ### KQ-06. Registro de atención veterinaria
 
 **Historia de usuario:** US09.
@@ -148,6 +170,7 @@ Desde el perfil veterinario se registró una atención clínica para el animal d
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass.
+
 ### KQ-07. Registro de tratamientos y vacunas
 
 **Historias de usuario:** US10 y US11.
@@ -167,6 +190,7 @@ Se evaluó el registro de un tratamiento y una vacuna asociados a la atención c
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass.
+
 ### KQ-08. Seguimiento clínico
 
 **Historia de usuario:** US12.
@@ -180,6 +204,7 @@ Se revisaron las opciones disponibles en el detalle de la atención clínica des
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Blocked.
+
 ### KQ-09. Registro y consulta de indicaciones veterinarias
 
 **Historias de usuario:** US19, US20 y US21.
@@ -201,6 +226,7 @@ Se evaluó el registro de indicaciones veterinarias relacionadas con el cuidado 
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Fail. Se verificó el registro y la consulta, pero no la edición.
+
 ### KQ-10. Consulta del historial clínico
 
 **Historia de usuario:** US13.
@@ -220,6 +246,7 @@ Se verificó la disponibilidad del historial clínico del animal de prueba desde
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass.
+
 ### KQ-11. Revocación del acceso veterinario
 
 **Historia de usuario:** US18.
@@ -233,6 +260,7 @@ El caso de prueba contempla la revocación del acceso del veterinario al inventa
 **Fecha de referencia:** 02/12/2026.
 
 **Estado:** Not Run.
+
 ### KQ-12. Baja de animales del inventario
 
 **Historia de usuario:** US05.
@@ -250,23 +278,29 @@ Se registró un segundo animal de prueba identificado como QA-JUSTINN-ANIMAL-B p
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass para el cambio de estado y filtrado.
+
 ### KQ-13. Verificación visual de formularios
 
 **Alcance:** QA-001 y QA-002.
 
-Se consideró la revisión de los componentes visuales relacionados con la autenticación y la selección de horarios dentro de los formularios de la aplicación móvil.
+Se evaluaron los componentes relacionados con la autenticación mediante OTP y la selección de horarios dentro de los formularios de la aplicación móvil.
 
 ![KQ-13. Selector de horario](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-13-time-picker.png)
 
-**Figura KQ-13.** Componente de selección de horario utilizado durante la programación de visitas veterinarias.
+**Figura KQ-13.1.** Componente de selección de horario utilizado durante la programación de visitas veterinarias.
 
-**Resultado observado:** Se utilizó la funcionalidad de programación de visitas durante las pruebas funcionales.
+![KQ-13. Horario registrado](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-05-farmer-visit.png)
 
-**Limitación:** La evidencia disponible no permite confirmar todos los criterios específicos de distribución visual del formulario OTP y edición manual de horas y minutos.
+**Figura KQ-13.2.** Visualización de la visita programada desde el perfil ganadero.
+
+**Resultado observado:** El responsable confirmó la introducción manual de las horas y minutos y el almacenamiento correcto del horario seleccionado. La programación de la visita y su consulta posterior se documentan mediante las capturas disponibles. Asimismo, se confirmó el funcionamiento del proceso de verificación mediante OTP descrito en KQ-01.
+
+**Limitación:** No se dispone de evidencia específica que permita acreditar la alineación visual de los campos OTP en el dispositivo evaluado.
 
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
-**Estado:** Blocked para la validación completa de los criterios visuales.
+**Estado:** Blocked para la validación visual completa. El funcionamiento del selector de horario fue confirmado.
+
 ### KQ-14. Filtros y navegación entre pantallas
 
 **Alcance:** QA-003, QA-004 y QA-006.
@@ -288,6 +322,7 @@ Se evaluaron los filtros disponibles en el inventario de animales y la navegaci�
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass para los filtros y controles de navegación evaluados.
+
 ### KQ-15. Idioma y accesibilidad visual
 
 **Alcance:** Configuración de idioma y tamaño de texto.
@@ -305,6 +340,7 @@ Se revisaron las opciones de configuración disponibles dentro de la aplicación
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Blocked.
+
 ### KQ-16. Comparación de interfaces con el prototipo Figma
 
 **Alcance:** Consistencia visual entre el prototipo y la aplicación Kotlin.
@@ -318,15 +354,16 @@ Durante las pruebas funcionales se obtuvieron capturas de las interfaces de aute
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Not Run.
+
 ## 5. Matriz de resultados de pruebas
 
 | ID | US o alcance | Acción | Resultado esperado | Resultado obtenido | Estado | Evidencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| KQ-01 | Autenticación | Acceder con ambos perfiles | Autenticación y acceso correctos | Acceso a ambos perfiles; registro y OTP no verificados completamente | Blocked | KQ-01 |
-| KQ-02 | Inventario | Registrar y editar animal | Datos registrados y persistentes | Registro y edición documentados; persistencia pendiente de confirmación | Blocked | KQ-02 |
+| KQ-01 | Autenticación | Registrar cuenta, verificar OTP y acceder con ambos perfiles | Autenticación y acceso correctos | Correo OTP recibido, verificación confirmada y acceso correcto | Pass | KQ-01 |
+| KQ-02 | Inventario | Registrar y editar animal | Datos registrados y persistentes | Registro, edición y permanencia de los datos confirmados | Pass | KQ-02 |
 | KQ-03 | US06 | Registrar observación | Observación disponible | Observación registrada y consultable | Pass | KQ-03 |
 | KQ-04 | US14-US17 | Vincular perfiles | Acceso al inventario autorizado | Vinculación y consulta del inventario | Pass | KQ-04 |
-| KQ-05 | US07-US08 | Programar visita | Visita disponible en ambos perfiles | Visita consultable; reprogramación no verificada | Blocked | KQ-05 |
+| KQ-05 | US07-US08 | Programar y reprogramar visita | Visita disponible y actualizable | Visita consultable y reprogramación confirmada | Pass | KQ-05 |
 | KQ-06 | US09 | Registrar atención | Atención disponible | Atención registrada y consultable | Pass | KQ-06 |
 | KQ-07 | US10-US11 | Registrar tratamiento y vacuna | Información clínica disponible | Tratamiento y vacuna registrados | Pass | KQ-07 |
 | KQ-08 | US12 | Registrar seguimiento | Seguimiento asociado a atención | Opción no identificada | Blocked | Registro textual |
@@ -334,7 +371,7 @@ Durante las pruebas funcionales se obtuvieron capturas de las interfaces de aute
 | KQ-10 | US13 | Consultar historial | Información consistente entre perfiles | Historial disponible en ambos perfiles | Pass | KQ-10 |
 | KQ-11 | US18 | Revocar acceso con sesión activa | Acceso revocado sin cerrar sesión | Prueba simultánea pendiente | Not Run | Registro textual |
 | KQ-12 | US05 | Dar de baja un animal | Cambio de estado y filtrado correcto | Animal inactivo y filtros operativos | Pass | KQ-12 |
-| KQ-13 | QA-001/002 | Revisar formularios | Campos utilizables y sin desbordes | Validación visual incompleta | Blocked | KQ-13 |
+| KQ-13 | QA-001/002 | Revisar formularios | Campos utilizables y sin desbordes | Horario validado; alineación visual OTP pendiente | Blocked | KQ-13 y KQ-05 |
 | KQ-14 | QA-003/004/006 | Aplicar filtros y navegar | Navegación y filtros correctos | Filtros y controles de retroceso operativos | Pass | KQ-14 |
 | KQ-15 | Accesibilidad | Cambiar idioma y tamaño de texto | Configuración disponible y legible | Cambio de idioma no disponible; fuente ampliada no evaluada | Blocked | KQ-15 |
 | KQ-16 | Figma | Comparar interfaces | Diferencias visuales identificadas | Comparación pendiente | Not Run | Registro textual |
@@ -343,24 +380,26 @@ Durante las pruebas funcionales se obtuvieron capturas de las interfaces de aute
 
 | Estado | Cantidad |
 | --- | ---: |
-| Pass | 7 |
+| Pass | 10 |
 | Fail | 1 |
-| Blocked | 6 |
+| Blocked | 3 |
 | Not Run | 2 |
 | Total | 16 |
 
-Las pruebas realizadas permitieron verificar funcionalidades de gestión ganadera, vinculación veterinaria, programación de visitas y registro de información clínica desde un dispositivo físico Android.
+Las pruebas realizadas permitieron verificar funcionalidades de autenticación, gestión ganadera, vinculación veterinaria, programación de visitas y registro de información clínica desde un dispositivo físico Android.
+
+Los principales problemas funcionales observados corresponden al registro de seguimientos clínicos y a la edición de indicaciones veterinarias existentes.
+
+El selector de horario presentó un funcionamiento satisfactorio según la ejecución confirmada. La clasificación de KQ-13 como Blocked corresponde exclusivamente a la validación visual pendiente de los campos OTP.
 
 Los resultados corresponden a pruebas manuales y no constituyen una certificación integral de todas las funcionalidades de la aplicación.
 
 ## 7. Limitaciones y pruebas pendientes
 
-- Validación completa del registro y verificación OTP.
-- Confirmación de persistencia de los datos editados.
-- Verificación de la reprogramación de visitas.
-- Registro de seguimientos clínicos.
+- Registro de seguimientos clínicos asociados a una atención existente.
 - Edición de indicaciones veterinarias existentes.
 - Revocación de acceso veterinario manteniendo la sesión activa.
-- Validación completa de formularios y accesibilidad.
+- Validación de la alineación visual de los campos OTP.
+- Cambio de idioma y validación de formularios con tamaño de fuente ampliado.
 - Comparación de interfaces con los prototipos Figma.
-
+- Verificación local de la huella SHA-256 del APK.
