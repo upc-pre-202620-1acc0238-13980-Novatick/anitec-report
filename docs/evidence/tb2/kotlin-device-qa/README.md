@@ -16,6 +16,18 @@
 | Tipo de prueba | QA funcional y visual en dispositivo físico |
 | Perfiles evaluados | Ganadero y veterinario |
 | Rama de trabajo | `docs/tb2-kotlin-device-qa` |
+| SHA base de Report | `3ebed17` (abreviado) |
+| Dispositivo físico | Xiaomi Redmi Note 14 Pro+ 5G |
+| Sistema operativo | Android 16 (API 36), HyperOS 3.0.307.0 |
+| Conexión utilizada | Wi-Fi |
+| Idioma del dispositivo | Español |
+| Tamaño de fuente | Pequeño |
+| Horario de ejecución | Mañana del 02/12/2026, hora de Lima |
+| Fuente de versión | [Kotlin v1.0.3](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/README.md) |
+| SHA-256 de referencia del APK | `2dcb0d14973ca5e0b9eaf347f84d02e065c4c6bbe5b7c85051fd1d6617cb1690` |
+| Verificación local del APK | No acreditada |
+| Entorno de referencia | Backend v1.0.1, Render y Neon PostgreSQL |
+| URL de referencia | https://anitec-staging.onrender.com |
 
 ## 2. Objetivo
 
