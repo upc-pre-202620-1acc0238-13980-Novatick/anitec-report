@@ -121,5 +121,20 @@ Se evaluó la programación de una visita veterinaria para una fecha posterior y
 **Resultado observado:** La visita programada se encuentra disponible para su consulta desde ambos perfiles. La reprogramación requiere una verificación independiente.
 
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+### KQ-06. Registro de atención veterinaria
+
+**Historia de usuario:** US09.
+
+Desde el perfil veterinario se registró una atención clínica para el animal de prueba QA-JUSTINN-ANIMAL-A1, indicando el motivo de consulta y la descripción de la evaluación realizada.
+
+![KQ-06. Atención veterinaria](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-06-attention.png)
+
+**Figura KQ-06.** Registro de atención clínica asociado al animal de prueba.
+
+**Resultado observado:** La atención registrada se encuentra disponible en la ficha del animal y en su historial clínico.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Pass.
 
 
