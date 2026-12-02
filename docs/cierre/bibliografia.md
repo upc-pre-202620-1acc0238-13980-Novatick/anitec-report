@@ -10,6 +10,8 @@ Ministerio de Salud. (2025, 8 de julio). *Minsa destaca labor de médicos veteri
 
 Rawlins, M. E., Adedeji, A. J., Ifende, V. I., Ijoma, S. I., Atai, R. B., Atuman, J. Y., Panzam, G., Gotom, H. W., Adamu, I. H., Musa, A. U., Sani, I. M., Adamu, P., Rani, M., Nwagbo, I. O., Gyes, J. B., Aliyu, J., Adole, J. A., Dogonyaro, B. B., Muhammad, M., & Limon, G. (2026). Development and validation of SR-DISVAXFIC: A mobile phone application for estimating the herd-level financial impact of small ruminant diseases and the potential benefits of vaccination in the field. *Preventive Veterinary Medicine, 246*, 106733. https://doi.org/10.1016/j.prevetmed.2025.106733
 
+Resti, Y., Gutierrez Reynoso, G., Probst, L., Indriasari, S., Mindara, G. P., Hakim, A., & Wurzinger, M. (2024). A review of on-farm recording tools for smallholder dairy farming in developing countries. *Tropical Animal Health and Production, 56*, 168. https://doi.org/10.1007/s11250-024-04024-9
+
 Servicio Nacional de Sanidad Agraria del Perú. (2021, 15 de marzo). *Ica: Senasa identificó a más de 11 mil animales para mejorar la rastreabilidad*. https://www.senasa.gob.pe/senasacontigo/ica-senasa-identifico-a-mas-de-11-mil-animales-para-mejorar-la-rastreabilidad/
 
 ## Métodos y técnicas de ingeniería de software

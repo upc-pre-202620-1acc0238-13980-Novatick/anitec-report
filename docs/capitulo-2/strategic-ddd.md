@@ -272,27 +272,27 @@ El EventStorming y el Context Mapping anteriores representan el diseño del domi
 
 ### 2.5.3.1. Software Architecture Context Level Diagram
 
-![C4. Contexto implementado de ANITEC](../../assets/images/software-architecture/AnitecSystemContext.svg)
+![C4. Contexto implementado de ANITEC](../../assets/images/software-architecture/AnitecSystemContext.png)
 
 El ganadero gestiona su inventario y sus vínculos. El veterinario consulta animales autorizados, organiza visitas y registra atención. Resend opera como proveedor externo de correo transaccional. La landing presenta el producto y conserva su canal web en GitHub Pages.
 
 ### 2.5.3.2. Software Architecture Container Level Diagrams
 
-![C4. Contenedores implementados de ANITEC](../../assets/images/software-architecture/AnitecContainers.svg)
+![C4. Contenedores implementados de ANITEC](../../assets/images/software-architecture/AnitecContainers.png)
 
 Android conserva los datos de sesión por separado y usa Retrofit y OkHttp para solicitudes HTTPS. La API aplica las reglas de negocio y persiste el estado mediante Spring Data JPA y PostgreSQL. La consulta sin conexión de fichas no tiene almacenamiento local implementado. Swagger UI y OpenAPI describen la API desplegada.
 
 ### 2.5.3.3. Software Architecture Deployment Diagrams
 
-![C4. Despliegue académico implementado de ANITEC](../../assets/images/software-architecture/AnitecDeployment.svg)
+![C4. Despliegue académico implementado de ANITEC](../../assets/images/software-architecture/AnitecDeployment.png)
 
 La APK firmada se ejecuta en un dispositivo Android. El identificador histórico `anitec-staging` corresponde al backend académico actualmente desplegado en Render. La base de este incremento está en Neon. Las capturas de PostgreSQL en Render del Sprint 2 corresponden al avance histórico. [API v1](https://anitec-staging.onrender.com/api/v1/) · [Swagger](https://anitec-staging.onrender.com/api-docs/) · [OpenAPI publicado](https://anitec-staging.onrender.com/v3/api-docs).
 
 ### 2.5.3.4. Software Architecture Component Diagrams
 
-![C4. Componentes implementados de Android y API](../../assets/images/software-architecture/AnitecAndroidComponents.svg)
+![C4. Componentes implementados de Android y API](../../assets/images/software-architecture/AnitecAndroidComponents.png)
 
-![C4. Componentes de la API](../../assets/images/software-architecture/AnitecApiComponents.svg)
+![C4. Componentes de la API](../../assets/images/software-architecture/AnitecApiComponents.png)
 
 Las pantallas Compose llaman a ViewModels y repositorios. El servidor organiza responsabilidad funcional por contexto y separa interfaces, aplicación, dominio e infraestructura. En operaciones veterinarias, el permiso se comprueba en el backend. Las referencias del diseño táctico amplían el modelo y pueden incluir componentes propuestos.
 
