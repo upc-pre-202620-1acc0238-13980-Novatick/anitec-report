@@ -95,6 +95,8 @@ La conexión entre el backend y las pantallas móviles permanece pendiente.
 
 ##### 4.2.1.5. Testing Suite Evidence for Sprint Review
 
+El Sprint 1 conserva su evidencia manual contemporánea. Los resultados automatizados del TF para identidad y ganado se indican en 4.2.3.1 con sus versiones, sin trasladar esos resultados al cierre histórico del Sprint 1.
+
 ###### Landing Page
 
 Se realizaron pruebas manuales sobre la landing page publicada, utilizando una vista de escritorio y una vista móvil simulada en el navegador.

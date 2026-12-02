@@ -232,6 +232,10 @@ La clave staging se proporciona por un canal privado y se introduce en el formul
 
 Las operaciones de negocio requieren una sesión y los permisos del perfil. El ganadero autoriza la vinculación y el veterinario consulta únicamente la información habilitada por ese vínculo. El cierre de sesión utiliza el servicio de autenticación y el almacenamiento privado de la aplicación.
 
+##### Despliegue y contrato para el TF
+
+El backend académico v1.0.1 se aloja en Render con PostgreSQL 18.7 en Neon, veinte migraciones Flyway y correo transaccional de Resend. Se mantiene la URL histórica [API v1](https://anitec-staging.onrender.com/api/v1/). [Swagger UI](https://anitec-staging.onrender.com/api-docs/) y el [contrato OpenAPI](https://anitec-staging.onrender.com/v3/api-docs) describen endpoints y seguridad Bearer. La aplicación Kotlin en Android se distribuye por APK firmada. GitHub Actions compila y verifica Backend y Android por separado. Flutter consume el mismo contrato como cliente proyectado, con implementación y evidencia pendientes.
+
 ##### Comprobaciones del incremento
 
 - Se verificó el acceso al backend de staging desde un entorno externo y el rechazo de claves ausentes o incorrectas.
@@ -240,6 +244,6 @@ Las operaciones de negocio requieren una sesión y los permisos del perfil. El g
 - Se comprobó el envío y aceptación de una invitación y la consulta de la vinculación entre los perfiles.
 - Se programó una visita desde el perfil veterinario y se recuperó el mismo registro en la agenda y en las próximas visitas del ganadero.
 
-Estas comprobaciones se realizaron mediante solicitudes a la API. No equivalen a una nueva compilación Android ni a una revisión visual del emulador. Las instrucciones y pruebas automatizadas disponibles se detallan en el Sprint 2 y en el README del repositorio móvil.
+Estas comprobaciones se realizaron mediante solicitudes a la API. El Sprint 2 presenta por separado las capturas de Android de ganadero y veterinario, con los recorridos que muestra cada figura. El README móvil documenta la configuración de compilación.
 
 Los enlaces del código, del servicio de evaluación y del contrato OpenAPI se reúnen en los anexos. Las capturas de solicitudes y respuestas de ejemplo se presentan en la documentación de servicios del Sprint 2.

@@ -30,7 +30,7 @@ jobs:
           root = Path.cwd().resolve()
           order_file = root / "report-order.txt"
           build_dir = root / "build"
-          output_file = build_dir / "ANITEC-develop.md"
+          output_file = build_dir / "ANITEC-TF-Preliminar.md"
 
           build_dir.mkdir(exist_ok=True)
 
@@ -114,6 +114,34 @@ jobs:
 
               return None
 
+          sources = {
+              relative_file: (root / relative_file).read_text(encoding="utf-8")
+              for relative_file in files
+          }
+          toc_link_pattern = re.compile(
+              r'\]\((docs/[^)#]+\.md)(?:#([^)]*))?\)'
+          )
+          heading_pattern = re.compile(r'^#{1,6} +([^\n]+)$', re.MULTILINE)
+
+          def heading_slug(title):
+              clean = re.sub(r'[^\w\- ]', '', title.strip().lower())
+              return clean.replace(' ', '-')
+
+          toc_targets = {}
+          for target, fragment in toc_link_pattern.findall(sources["README.md"]):
+              if target not in sources:
+                  raise ValueError(f"El índice apunta fuera de report-order.txt: {target}")
+              title_match = next(
+                  (heading for heading in heading_pattern.finditer(sources[target])
+                   if not fragment or heading_slug(heading.group(1)) == unquote(fragment)),
+                  None
+              )
+              if title_match is None:
+                  raise ValueError(f"Encabezado del índice no encontrado: {target}#{fragment}")
+              stem = str(Path(target).with_suffix("")).replace("/", "-")
+              anchor = f"report-{stem}-{heading_slug(title_match.group(1))}"
+              toc_targets[target, fragment] = (anchor, title_match.start())
+
           for relative_file in files:
               source = root / relative_file
 
@@ -130,12 +158,23 @@ jobs:
                       '\n\n<div class="page-break"></div>\n\n'
                   )
 
-              content = source.read_text(encoding="utf-8")
+              content = sources[relative_file]
+              anchors = {
+                  (anchor, position)
+                  for (target, _), (anchor, position) in toc_targets.items()
+                  if target == relative_file
+              }
+              for anchor, position in sorted(anchors, key=lambda entry: entry[1], reverse=True):
+                  content = content[:position] + f'<div id="{anchor}"></div>\n\n' + content[position:]
               source_directory = source.parent
 
               # El README contiene portada y secciones preliminares.
               # Estas secciones comenzarán en una nueva página.
               if relative_file == "README.md":
+                  content = toc_link_pattern.sub(
+                      lambda match: f'](#{toc_targets[match[1], match[2] or ""][0]})',
+                      content
+                  )
                   preliminar_titles = [
                       "Registro de Versiones del Informe",
                       "Project Report Collaboration Insights",
@@ -215,6 +254,7 @@ jobs:
               print("\nADVERTENCIA: imágenes que no pudieron encontrarse:")
               for image in missing_images:
                   print(f" - {image}")
+              raise SystemExit("Faltan imágenes en el informe")
           PY
 
       - name: Create PDF styles
@@ -445,24 +485,24 @@ jobs:
 
       - name: Generate HTML
         run: |
-          pandoc build/ANITEC-develop.md \
+          pandoc build/ANITEC-TF-Preliminar.md \
             --from=gfm+raw_html \
             --standalone \
             --resource-path=. \
-            --embed-resources \
+            --self-contained \
             --css=build/report.css \
             --metadata pagetitle="ANITEC - Informe del Trabajo Final" \
-            -o build/ANITEC-develop.html
+            -o build/ANITEC-TF-Preliminar.html
 
       - name: Generate PDF
         run: |
           weasyprint \
-            build/ANITEC-develop.html \
-            build/ANITEC-develop.pdf
+            build/ANITEC-TF-Preliminar.html \
+            build/ANITEC-TF-Preliminar.pdf
 
       - name: Upload PDF
         uses: actions/upload-artifact@v4
         with:
-          name: ANITEC-develop
-          path: build/ANITEC-develop.pdf
+          name: ANITEC-TF-Preliminar
+          path: build/ANITEC-TF-Preliminar.pdf
           retention-days: 7

@@ -1,0 +1,24 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName "Arial"
+skinparam defaultFontSize 15
+skinparam ArrowColor #235643
+skinparam componentBackgroundColor #E8F4ED
+skinparam componentBorderColor #235643
+skinparam rectangleBorderColor #235643
+skinparam wrapWidth 205
+node "Teléfono Android" {
+  artifact "APK firmada\nKotlin v1.0.3" as apk
+}
+node "Render" {
+  artifact "API académica v1.0.1\nanitec-staging.onrender.com" as api
+}
+node "Neon" {
+  database "PostgreSQL 18.7\nFlyway V1 a V20" as db
+}
+cloud "Resend" as mail
+apk --> api : HTTPS REST
+api --> db : PostgreSQL / TLS
+api --> mail : HTTPS
+@enduml

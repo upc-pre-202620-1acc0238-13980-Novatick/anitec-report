@@ -75,4 +75,8 @@ Estos registros servirán para la evaluación posterior de la experiencia de uso
 
 #### 4.3.2. Registro de Entrevistas
 
+Pendiente de consolidar con el equipo. Para cada sesión, documentar perfil, fecha, versión, tareas, resultados observados y fuente autorizada.
+
 #### 4.3.3. Evaluaciones según heurísticas
+
+Pendiente de incorporar hallazgos identificados durante la evaluación con usuarios y su prioridad. El QA técnico de 4.2.3 se registra por separado.

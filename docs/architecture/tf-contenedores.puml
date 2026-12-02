@@ -1,0 +1,22 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName "Arial"
+skinparam defaultFontSize 15
+skinparam ArrowColor #235643
+skinparam componentBackgroundColor #E8F4ED
+skinparam componentBorderColor #235643
+skinparam rectangleBorderColor #235643
+skinparam wrapWidth 205
+actor "Ganadero / Veterinario" as user
+rectangle "ANITEC" {
+  component "App Android\nKotlin + Jetpack Compose" as app
+  component "API REST + Swagger\nJava + Spring Boot" as api
+  database "Base central\nPostgreSQL" as db
+}
+cloud "Resend" as resend
+user --> app : utiliza
+app --> api : HTTPS / JSON
+api --> db : JPA / Flyway
+api --> resend : HTTPS
+@enduml

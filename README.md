@@ -9,7 +9,7 @@
 <p class="cover-main"><strong>Aplicaciones para Dispositivos Móviles</strong></p>
 
 <p class="cover-label"><strong>NRC</strong></p>
-<p class="cover-main"><strong>7630</strong></p>
+<p class="cover-main"><strong>Pendiente de confirmación académica</strong></p>
 
 <p class="cover-label"><strong>Docente</strong></p>
 <p class="cover-main"><strong>Mayta Guillermo, Jorge Luis</strong></p>
@@ -56,7 +56,7 @@
 </table>
 
 <p class="cover-period"><strong>Período 2026-02</strong></p>
-<p class="cover-period"><strong>Octubre, 2026</strong></p>
+<p class="cover-period"><strong>Preliminar del 2 de diciembre de 2026</strong></p>
 
 </div>
 
@@ -70,6 +70,9 @@
 | 0.4     | 07/10/2026 | Equipo NOVATICK | Incorporación del diseño UI/UX, documentación del Sprint 1, evidencias de la landing page y pruebas locales del backend. Actualización del Student Outcome para TB1.          |
 | 0.5     | 13/11/2026 | Equipo NOVATICK | Documentación del Sprint 2 para AV2, actualización de configuración, aporte individual al Student Outcome, conclusiones y anexos.                                             |
 | 0.6     | 13/11/2026 | Equipo NOVATICK | Incorporación de evidencias del despliegue de ANITEC en Render, actualización del Sprint 2, Project Report Collaboration Insights, Student Outcome 7 y documentación Android. |
+| 0.7 preliminar | 02/12/2026 | Equipo NOVATICK | Consolidación de CI, trazabilidad del Sprint 2, arquitectura del incremento y evidencias Android. |
+
+La portada del AV2 y el nombre del archivo entregado indican NRC distintos. La fecha de la portada de este documento identifica la revisión preliminar. La identificación académica definitiva se completará con la ficha del curso.
 
 Organización en GitHub: [NOVATICK](https://github.com/upc-pre-202620-1acc0238-13980-Novatick)
 
@@ -100,6 +103,8 @@ El equipo organiza la elaboración del informe mediante ramas de trabajo y Pull 
 | Montes Zamora, Edgar Alexander Mauricio | Comprobación del backend público y recopilación de evidencias de Render, previstas para el cierre de TB1.           |
 
 ### AV2
+
+La tabla de responsabilidades detalla la distribución del trabajo. Para el TF se distinguen autoría, revisión, pruebas e integración según la evidencia. Los aportes registrados en GitHub se documentan en la sección 4.2.2.9.
 
 | Integrante                              | Responsabilidad asignada en AV2                                                                                                                                 |
 | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -187,6 +192,7 @@ Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una ra
       - [4.2.2.7. Services Documentation Evidence for Sprint Review](docs/capitulo-4/sprint-2.md#4227-services-documentation-evidence-for-sprint-review)
       - [4.2.2.8. Software Deployment Evidence for Sprint Review](docs/capitulo-4/sprint-2.md#4228-software-deployment-evidence-for-sprint-review)
       - [4.2.2.9. Team Collaboration Insights during Sprint](docs/capitulo-4/sprint-2.md#4229-team-collaboration-insights-during-sprint)
+  - [4.2.3. Incremento técnico posterior a AV2](docs/capitulo-4/incremento-tf.md)
   - [4.3. Validation Interviews](docs/capitulo-4/validation-interviews.md)
     - [4.3.1. Diseño de Entrevistas](docs/capitulo-4/validation-interviews.md#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](docs/capitulo-4/validation-interviews.md#432-registro-de-entrevistas)

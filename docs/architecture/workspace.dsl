@@ -1,3 +1,4 @@
+// Modelo conceptual de AV2. Para la implementación TF, véanse las fuentes tf-*.puml.
 workspace "ANITEC - Arquitectura de software" "Diagramas de contexto y contenedores de ANITEC." {
 
     !impliedRelationships false
@@ -8,7 +9,7 @@ workspace "ANITEC - Arquitectura de software" "Diagramas de contexto y contenedo
         anitec = softwareSystem "ANITEC" "Aplicación de gestión ganadera y apoyo veterinario." {
             tags "ANITEC"
 
-            mobile = container "Aplicación móvil" "Aplicación para Android e iOS que permite gestionar animales, vinculaciones, visitas, atenciones y suscripciones según el perfil del usuario." "Kotlin Multiplatform / Jetpack Compose (Android)" {
+            mobile = container "Aplicación móvil" "Aplicación para Android que permite gestionar animales, vinculaciones, visitas, atenciones y suscripciones según el perfil del usuario." "Kotlin / Jetpack Compose (Android)" {
                 tags "Mobile"
             }
             localDb = container "Base de datos local del dispositivo" "Conserva por cuenta el inventario, las fichas consultadas, las últimas atenciones e indicaciones y la agenda descargada, con su fecha de actualización, para consulta sin conexión." "SQLite" {
@@ -65,7 +66,7 @@ workspace "ANITEC - Arquitectura de software" "Diagramas de contexto y contenedo
             autoLayout tb
 
             title "ANITEC - Diagrama de contenedores"
-            description "Aplicación Kotlin Multiplatform para Android e iOS, almacenamiento local, API REST con Spring Boot, base de datos central e integraciones externas."
+            description "Cliente Android con Kotlin y Jetpack Compose, API REST con Spring Boot, base de datos central e integraciones externas. El diseño contempla almacenamiento local para consulta."
         }
 
         styles {

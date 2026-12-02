@@ -37,7 +37,7 @@ La coordinación del Sprint 2 se distribuye entre gestión del ganado, vinculaci
 | Mauricio Silva, Ghiou Justinn           | Justinn2006     | C                  | C                       | L                | C                    | C                        |
 | Montes Zamora, Edgar Alexander Mauricio | Zenkit0         | C                  | C                       | C                | L                    | C                        |
 
-L identifica al responsable de coordinar el aspecto y C al colaborador. La coordinación comprende organizar las tareas, reunir las observaciones y comunicar los resultados de la revisión.
+L identifica al responsable de coordinar el aspecto y C al colaborador. Los aportes con evidencia se documentan en 4.2.2.9. La coordinación comprende organizar las tareas, reunir las observaciones y comunicar los resultados de la revisión.
 
 ##### 4.2.2.3. Sprint Backlog 2
 
@@ -56,7 +56,46 @@ Las tareas permiten gestionar el ganado y coordinar la atención mediante un ví
 | US08          | Consultar agenda de visitas y controles | S2-T09  | Recuperar la agenda y las próximas visitas del ganadero.            | —                  | Justinn     | To-Review |
 | SP02          | Validar notificaciones en Android e iOS | S2-T10  | Investigar los requisitos y límites de notificación por plataforma. | —                  | Edgar       | To-do     |
 
-To-Review identifica las tareas implementadas que continúan en revisión de aceptación. To-do identifica la investigación de notificaciones por plataforma.
+La tabla conserva los estados registrados durante el Sprint Review. Los 29 puntos corresponden a la planificación. Los resultados observados por operación se identifican con los casos S2-E01 a S2-E12 y las figuras GAN y VET de la sección 4.2.2.6.
+
+Para US18, el criterio de aceptación se comprueba con tres consultas de animales mediante sesiones veterinarias válidas: acceso con vínculo activo, acceso después de que el ganadero revoque ese vínculo y acceso desde otra cuenta veterinaria sin vínculo. Se espera acceso solo en el primer caso. S2-E11 y S2-E12 corresponden al control de entrada de staging y de sesión.
+
+###### Cierre de aceptación del Sprint 2
+
+Los puntos proceden del Product Backlog. El estado histórico del tablero se conserva. Debajo se documenta el cierre retrospectivo con el alcance verificable de cada historia.
+
+| Ítem | Criterio y caso | Resultado comprobado | Aceptación |
+| --- | --- | --- | --- |
+| US05 · 3 | Baja y estado persistente. S2-E06. | HTTP 200 e INACTIVO. Baja implementada. | En revisión. Falta corroborar el cierre de todos los criterios, incluidos controles y confirmación de UI. |
+| US06 · 2 | Registrar y recuperar la observación. S2-E05. | HTTP 201/200. Registro implementado. | En revisión. Falta acta y respaldo del recorrido Android y sus validaciones de entrada. |
+| US14 · 5 | Enviar a veterinario habilitado, rechazar destinatario no elegible y duplicados. S2-E07 y CI v1.0.1. | HTTP 201, 422 y 409 según el caso, confirmación visible GAN-02. | Verificación técnica acreditada. Aceptación formal por confirmar. |
+| US15 · 3 | Aceptar o rechazar y actualizar el estado. S2-E07, VET-01 y QA Compose histórico. | HTTP 200 al aceptar. Rechazo cubierto con datos controlados. | En revisión. Falta respaldo del rechazo E2E. |
+| US16 · 2 | Recuperar pendientes del veterinario autenticado. S2-E07 y VET-01. | HTTP 200 con la invitación, acceso del otro rol denegado en CI. | Verificación técnica acreditada. Aceptación formal por confirmar. |
+| US17 · 2 | Mostrar los vínculos y los animales permitidos. S2-E07/E08, GAN-03, VET-02/03. | HTTP 200 y vista del vínculo activo con sus animales. | Verificación del caso positivo. Aceptación formal por confirmar. |
+| US18 · 3 | Revocar y verificar denegación con sesión vigente. CI v1.0.1. | Revocación y 403 posterior verificados en integración HTTP. | Abierta hasta completar el recorrido combinado con dos ganaderos y Android. |
+| US07 · 3 | Programar visita con vínculo activo y ver su detalle. S2-E09, VET-05/06 y CI v1.0.1. | HTTP 201, detalle visible y denegación por vínculo ausente en la prueba de programación. | En revisión. Falta cierre formal de criterios y variantes de agenda. |
+| US08 · 3 | Recuperar visitas y controles de la agenda. S2-E09 y GAN-04/VET-04/06. | Coincidencia de la visita en ambos perfiles. | En revisión. Falta evidencia histórica de agenda con controles y cierre formal. |
+| SP02 · 3 | Validar avisos en Android e iOS, en primer y segundo plano. | Investigación pendiente. | Abierta. |
+
+**Balance.** 29 puntos planificados. Las nueve historias funcionales, equivalentes a 26 puntos previstos, tienen implementación y evidencia de al menos un escenario. Los 3 puntos de SP02 siguen pendientes. La evidencia disponible acredita 0 puntos con **aceptación formal registrada**. El total real de puntos completados queda sin determinar hasta el acta de revisión.
+
+**Retrospectiva técnica.** Las verificaciones de API se registraron con resultados concretos. Faltó vincular la evidencia móvil con versión y entorno, y documentar la aceptación por criterio. En el siguiente cierre, cada historia deberá acompañarse de identificador de ejecución, canal de prueba, resultado y decisión del equipo.
+
+###### US18 · Revocación y autorización veterinaria
+
+El contrato define `GET /animals/{animalId}` y `DELETE /vet-links/{linkId}` bajo `/api/v1`. Se documenta el acceso a datos, manteniendo una sesión veterinaria válida. [OpenAPI v1.0.1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/docs/api/openapi.yaml) · [Prueba de integración ejecutada](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/test/java/com/anitec/backend/SmokeTests.java#L413).
+
+| Paso | Evidencia disponible o por obtener |
+| --- | --- |
+| 1. Veterinario inicia sesión antes de vincularse. | El fixture autenticado de CI proporciona una sesión válida y se reutiliza en el mismo recorrido. |
+| 2. Consulta un animal del ganadero sin vínculo. | Debe devolver 403. Pendiente adjuntar el resultado específico de lectura **antes** de aceptar la invitación. |
+| 3. Ganadero envía y veterinario acepta. | POST 201 y PUT 200 en CI y S2-E07. VET-01 da contexto de la interfaz. |
+| 4. Veterinario consulta el animal permitido. | GET 200 y el inventario contiene el animal vinculado en CI. S2-E08 y VET-03 respaldan el caso positivo. |
+| 5. Consulta el animal de un segundo ganadero sin vínculo. | Debe devolver 403 y no figurar en el listado. Pendiente el resultado explícito para este par durante el recorrido. |
+| 6. Ganadero revoca el vínculo. | DELETE 200, repetición idempotente y liberación de cupo en CI. Hay cobertura Compose del diálogo con repositorio controlado. |
+| 7. Veterinario vuelve a consultar con la misma sesión. | GET del animal devuelve 403 y el inventario queda vacío en CI. Falta el recorrido equivalente en la APK y acreditar que la sesión sigue operativa con una lectura de perfil 200. |
+
+Para Backend queda pendiente adjuntar una traza sanitizada con dos ganaderos, un veterinario, los pasos 2 y 5 y el control de sesión al final. Para Kotlin queda pendiente la secuencia de envío, aceptación, lectura, revocación y recarga con la APK identificada y evidencia del laboratorio autorizado. Los 401 sin JWT y los 403 de la antigua barrera staging no verifican la pérdida de permisos de negocio.
 
 ##### 4.2.2.4. Development Evidence for Sprint Review
 
@@ -93,7 +132,7 @@ Pruebas Android: [src/test](https://github.com/upc-pre-202620-1acc0238-13980-Nov
 | anitec-mobile-app-kotlin | main    | [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb) | test(linking): cover contracts, account isolation and bilingual Compose flows | —                   | 11/11/2026   |
 | anitec-platform          | develop | [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9)          | test(mvp): validate integrated backend acceptance flows                       | —                   | 06/11/2026   |
 
-La suite versionada utiliza Kotlin/JUnit y Java/JUnit. La ejecución reportada en este sprint corresponde a las pruebas por API de la sección siguiente; no se presenta una nueva ejecución de la suite Android.
+El inventario identifica el código de pruebas versionado. Los conteos de ejecución verificables para las versiones del TF están en 4.2.3.1. Los casos HTTP y las capturas AV2 de la sección siguiente se registran por separado.
 
 ##### 4.2.2.6. Execution Evidence for Sprint Review
 
@@ -116,33 +155,55 @@ Se realizaron solicitudes contra `https://anitec-staging.onrender.com/api/v1/` c
 
 En el registro, `emailDelivery: UNCONFIRMED` indicó que el servidor no confirmaba la entrega en esa respuesta. Posteriormente se recibieron ambos correos y se completó la verificación. El reenvío solicitado antes del plazo permitido respondió 429 con `RESEND_COOLDOWN`.
 
-Estas comprobaciones corresponden a la API y no incluyen pruebas de interfaz en Android ni entrevistas con usuarios.
+Los casos S2-E01 a S2-E12 corresponden a solicitudes directas a la API. Las capturas siguientes documentan las pantallas observadas en Android.
 
-### Android Execution Evidence
+###### Android Execution Evidence
 
-#### Perfil Ganadero:
+Fuente GAN-01 a VET-06: capturas del AV2 incorporadas al informe en los commits 03f0094 y b6a83e1. El SHA de la APK, su variante y el destino del backend no quedaron registrados en cada figura. Se cubrieron datos de identificación visibles. Los casos S2-E citados son correlaciones funcionales con la API registrada por separado.
+
+###### Perfil Ganadero
 
 ![GAN-01 Registro de animal: Registro de un nuevo animal, con finca, código, especie, sexo, nombre, raza y fecha de nacimiento.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/animalRegister.png)
 
-![GAN-02 Invitación al veterinario: Envío exitoso de invitación al veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/invitation.png)
+**GAN-01.** Registro de animal (US01, S2-E04). La pantalla muestra los campos del formulario de alta.
+
+![GAN-02 Invitación al veterinario: Formulario para enviar una invitación al veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/invitation.png)
+
+**GAN-02.** Envío de invitación (US14, S2-E07). El formulario muestra el correo de destino y el aviso de que el vínculo queda pendiente de aceptación. La creación de la invitación se acredita en S2-E07.
 
 ![GAN-03 Veterinario vinculado: Veterinario vinculado a la cuenta del ganadero.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/vinculation.png)
 
+**GAN-03.** Consulta del vínculo (US17, S2-E07). La pantalla del ganadero muestra al veterinario vinculado.
+
 ![GAN-04 Consulta de próximas visitas: Pantalla principal del ganadero, mostrando un animal activo y una próxima visita programada.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/scheduled_appointment.png)
 
-#### Perfil Ganadero:
+**GAN-04.** Próximas visitas (US08, S2-E09). El inicio del ganadero muestra una visita programada.
+
+###### Perfil Veterinario
 
 ![VET-01 Recepción de invitación: Recepción de la invitación enviada por el ganadero y opciones para aceptarla o rechazarla.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/receiptOfInvitation.png)
 
+**VET-01.** Consulta de invitación (US16 y US15, S2-E07). Se muestran la invitación recibida y las acciones de aceptar y rechazar.
+
 ![VET-02 Consulta de ganaderos vinculados: Consulta de ganaderos vinculados.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/consultLinkeds.png)
+
+**VET-02.** Consulta de ganaderos vinculados (US17, S2-E08). El listado muestra un ganadero vinculado.
 
 ![VET-03 Consulta de animales autorizados: Consulta de los animales autorizados del ganadero.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/authorizedAnimals.png)
 
+**VET-03.** Consulta de animales autorizados (US17, S2-E08). Se muestran los animales del ganadero vinculado.
+
 ![VET-04 Panel principal: Panel principal del veterinario con un ganadero vinculado y una visita programada.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/principalPanel.png)
+
+**VET-04.** Resumen veterinario (US08 y US17, S2-E08 y S2-E09). El panel muestra un ganadero vinculado y una visita programada.
 
 ![VET-05 Programación de visita: Formulario para programar una visita, seleccionando ganadero, animal, motivo, fecha y hora.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/formularyToProgram.png)
 
+**VET-05.** Programación de visita (US07, S2-E09). El formulario muestra ganadero, animal, motivo, fecha y hora.
+
 ![VET-06 Detalle de visita: Detalle de la visita programada, con información del animal, ganadero y veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/detailsAndInfo.png)
+
+**VET-06.** Detalle de visita (US07 y US08, S2-E09). La vista muestra los datos de la visita programada y los perfiles asociados.
 
 ##### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -307,19 +368,27 @@ La siguiente captura muestra los gráficos de utilización de memoria y CPU corr
 
 ###### Validación del despliegue con la aplicación móvil
 
-La integración entre el frontend Kotlin y el backend desplegado en Render fue comprobada mediante pruebas funcionales de los segmentos GANADERO y VETERINARIO. Entre las operaciones verificadas se encuentran el registro y autenticación de usuarios, la gestión de animales, el envío y aceptación de invitaciones, la vinculación veterinaria y la programación de visitas.
-
-Asimismo, se confirmó que las visitas registradas por el veterinario podían consultarse desde la cuenta del ganadero correspondiente. Estas comprobaciones evidencian el funcionamiento integrado de los componentes principales del incremento desarrollado durante el Sprint 2.
+Las solicitudes a la API en staging cubrieron el acceso de las dos cuentas, las operaciones sobre animales, la aceptación de una invitación y la consulta de una misma visita en ambos perfiles (S2-E01–S2-E10). Las figuras GAN-01–GAN-04 y VET-01–VET-06 muestran el alcance observado desde Android: formularios y pantallas de vinculación y visitas en ambos perfiles.
 
 El frontend Android fue publicado en la rama `main` del repositorio `anitec-mobile-app-kotlin`, bajo la etiqueta `v0.2.0-tb2`. Su variante `alpha` utiliza el backend desplegado en Render, manteniendo los mecanismos de autenticación y protección del entorno de staging.
 
-En conclusión, el despliegue realizado permitió disponer de un entorno remoto de evaluación para ANITEC, integrando la aplicación móvil, los servicios del backend y la persistencia de información mediante PostgreSQL. Las evidencias presentadas respaldan la disponibilidad de los componentes desplegados y las pruebas funcionales efectuadas durante el Sprint Review.
+En conclusión, el despliegue realizado permitió disponer de un entorno remoto de evaluación para ANITEC, integrando la aplicación móvil, los servicios del backend y la persistencia de información mediante PostgreSQL. Las figuras DR01–DR03 respaldan el despliegue. Los casos S2-E01–S2-E12 y las capturas Android documentan los resultados por canal.
 
 ##### 4.2.2.9. Team Collaboration Insights during Sprint
 
-El historial permite seguir la separación de cambios de ganado, vinculación, visitas y documentación técnica. La integración móvil se encuentra en `main`; el backend actualizado se consulta en `develop`. No se atribuye el contenido de todos los commits a quien integra una rama: se distinguen la autoría del cambio y la operación de merge.
+El historial distingue cambios funcionales, pruebas, documentación y operaciones de integración. Los nombres de la tabla corresponden a la autoría registrada en GitHub.
 
-Las contribuciones pueden revisarse en los historiales de [Android](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commits/main/) y [backend](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commits/develop/). La actualización documental del Equipo NOVATICK relaciona estos cambios con el Sprint 2 y con los resultados del recorrido de evaluación. La matriz distribuye la coordinación de la revisión y el cierre entre los cinco integrantes.
+| Integrante y cuenta verificada | Repositorio · aporte | Historia o alcance | Evidencia y resultado |
+| --- | --- | --- | --- |
+| Jorge Brayan Ayala Fernández · jorgeayaladev | Report · autoría documental. | Backlog, estimación e Impact Mapping. | [a0e1cf0](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/a0e1cf0), [890db99](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/890db99). Se registraron historias y estimaciones. |
+| Johan Yonel León Morales · TheCap213 | Kotlin · desarrollo y pruebas. | US05, US06, US07, US08 y US14–US18. | [a4a74cf](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/a4a74cf), [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb), [9c92f5f](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/9c92f5f). Vinculación, navegación, programación y cobertura automatizada. |
+| Johan Yonel León Morales · TheCap213 | Platform · pruebas. | US07 y US08; aceptación integrada del MVP. | [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9), [1bb9787](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/1bb9787). Pruebas y consulta de próximas visitas. |
+| Johan Yonel León Morales · TheCap213 | Report · consolidación documental. | Despliegue y resultados del Sprint 2. | [4ab3556](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4ab3556), [dc37aeb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/dc37aeb). Evidencias de Render y ajustes al Student Outcome. |
+| Richard Enrique Lozano León · Richard Lozano | Report · documentación y recopilación. | US05–US08, US14–US18 y colaboración. | [c7cb511](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c7cb511), [4473d98](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4473d98), [ac0262c](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ac0262c). Casos y capturas de servicios, registro del video de equipo. |
+| Ghiou Justinn Mauricio Silva · Justinn2006 | Report · implementación del flujo documental. | Portada y generación de PDF. | [ff9b6dc](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ff9b6dc), [77b790d](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/77b790d). Ajustes al generador y presentación. |
+| Edgar Alexander Mauricio Montes Zamora · Zenkit0 | Report · aporte de capturas e integración. | US07, US08, US14–US17. | [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094), [b6a83e1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/b6a83e1), [PR 37](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/37). Se incorporaron capturas de ambos roles. La integración se registra por separado de la autoría. |
+
+Las responsabilidades de 4.2.2.2 documentan la coordinación prevista. Para acreditar actividades adicionales, Jorge aportará evidencia de revisiones de servicios; Johan, registros de ejecución o coordinación que falten; Richard, fuentes de las capturas y de su revisión; Justinn, pruebas de agenda o contraste con Figma; Edgar, constancias de revisión de Render y PostgreSQL. Los registros deben identificar actividad, fecha, versión y resultado.
 
 ###### Video About-the-Team
 
@@ -341,6 +410,6 @@ El video reúne cinco intervenciones ante cámara de los integrantes del Equipo 
 
 **Microsoft Stream**
 
-[Video About-the-Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241d990_upc_edu_pe/IQCIJtzli2BQRKeKsM1A_p_RAQqAsUxotwnFTxwQAjjqdEw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fCwkFB)
+**Video About-the-Team**
 
 </div>

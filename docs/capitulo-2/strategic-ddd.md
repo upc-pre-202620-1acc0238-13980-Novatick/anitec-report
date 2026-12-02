@@ -264,36 +264,36 @@ Estas integraciones se representan mediante relaciones U/D, sin asignar Customer
 
 ## 2.5.3. Software Architecture
 
-La arquitectura de ANITEC se representa mediante el modelo C4. Los diagramas de contexto y contenedores describen los usuarios, los servicios externos y los principales elementos de software que conforman la aplicación móvil y su backend.
+#### Arquitectura implementada para el TF
+
+El incremento publicado utiliza Android nativo con Kotlin y Jetpack Compose, API REST en Java 21 y Spring Boot, y PostgreSQL 18.7 en Neon. Render aloja la API académica. Flyway conserva veinte migraciones aplicadas (V1–V20). Resend entrega correos de verificación e invitación. La aplicación consume JSON por HTTPS y el servidor verifica JWT, sesión, rol, propiedad y vinculación vigente. GitHub Actions ejecuta los flujos de compilación y pruebas.
+
+El EventStorming y el Context Mapping anteriores representan el diseño del dominio. En el incremento publicado, los pagos son simulados y las indicaciones se consultan en la aplicación. Stripe, Firebase Cloud Messaging, la consulta offline y un cliente iOS permanecen como propuestas históricas. La segunda aplicación prevista utiliza Flutter y Dart para Android y compartirá el contrato REST. Su implementación y verificación quedan pendientes.
 
 ### 2.5.3.1. Software Architecture Context Level Diagram
 
-![Diagrama de contexto del sistema ANITEC](../../assets/images/software-architecture/01-anitec-system-context.png)
+![C4. Contexto implementado de ANITEC](../../assets/images/software-architecture/tf-contexto.svg)
 
-El diagrama presenta la interacción de ANITEC con sus dos perfiles de usuario. El ganadero administra sus animales, registra observaciones, autoriza el acceso de veterinarios y consulta las atenciones e indicaciones. El veterinario gestiona sus vinculaciones, programa visitas y controles y registra la atención de los animales autorizados. Ambos perfiles pueden administrar su suscripción.
-
-ANITEC se integra con Stripe para gestionar pagos y suscripciones en modo de prueba, con Resend para enviar correos de verificación e invitaciones y con Firebase Cloud Messaging para notificar nuevas indicaciones y sus actualizaciones.
+El ganadero gestiona su inventario y sus vínculos. El veterinario consulta animales autorizados, organiza visitas y registra atención. Resend opera como proveedor externo de correo transaccional. La landing presenta el producto y conserva su canal web en GitHub Pages.
 
 ### 2.5.3.2. Software Architecture Container Level Diagrams
 
-![Diagrama de contenedores de ANITEC](../../assets/images/software-architecture/02-anitec-container-diagram.png)
+![C4. Contenedores implementados de ANITEC](../../assets/images/software-architecture/tf-contenedores.svg)
 
-La aplicación móvil utiliza Kotlin Multiplatform. Se adopta Kotlin Multiplatform para compartir lógica entre Android e iOS y Jetpack Compose para la interfaz Android. Si se comparte también la interfaz con iOS, se utiliza Compose Multiplatform. Las evidencias del sprint identifican las plataformas efectivamente probadas. Se comunicará mediante HTTPS y JSON con una API REST implementada en Java y Spring Boot. Esta API concentrará las reglas de negocio y los permisos, organizados en los módulos de identidad y acceso, gestión del ganado, vinculación veterinaria, atención veterinaria y suscripciones. La información central se almacenará en PostgreSQL mediante Spring Data JPA e Hibernate.
-
-En cada dispositivo, SQLite conservará los datos descargados de la cuenta: inventario, fichas consultadas, últimas atenciones e indicaciones y agenda, según el perfil y sus permisos. Estos datos podrán consultarse sin conexión mostrando su fecha de actualización; las operaciones de registro y modificación requerirán internet. La API gestionará las integraciones con Stripe, Resend y Firebase Cloud Messaging, mientras la aplicación recibirá las notificaciones push.
+Android conserva los datos de sesión por separado y usa Retrofit y OkHttp para solicitudes HTTPS. La API aplica las reglas de negocio y persiste el estado mediante Spring Data JPA y PostgreSQL. La consulta sin conexión de fichas no tiene almacenamiento local implementado. Swagger UI y OpenAPI describen la API desplegada.
 
 ### 2.5.3.3. Software Architecture Deployment Diagrams
 
-![Diagrama de despliegue propuesto de ANITEC](../../assets/images/software-architecture/03-anitec-deployment-diagram.png)
+![C4. Despliegue académico implementado de ANITEC](../../assets/images/software-architecture/tf-despliegue.svg)
 
-El diagrama representa la distribución de los principales componentes de ANITEC. La aplicación móvil desarrollada en Kotlin se instalará en dispositivos Android o iOS y utilizará SQLite para almacenar información local y permitir la consulta de datos previamente descargados cuando no exista conexión a internet.
+La APK firmada se ejecuta en un dispositivo Android. El identificador histórico `anitec-staging` corresponde al backend académico actualmente desplegado en Render. La base de este incremento está en Neon. Las capturas de PostgreSQL en Render del Sprint 2 corresponden al avance histórico. [API v1](https://anitec-staging.onrender.com/api/v1/) · [Swagger](https://anitec-staging.onrender.com/api-docs/) · [OpenAPI publicado](https://anitec-staging.onrender.com/v3/api-docs).
 
-Cuando se requiera registrar o actualizar información, la aplicación se comunicará mediante internet con el backend desarrollado en Java y Spring Boot. El backend se aloja en Render y es responsable de procesar las solicitudes, validar los permisos de los usuarios y aplicar las reglas de negocio. La información principal del sistema será almacenada en una base de datos PostgreSQL.
+### 2.5.3.4. Software Architecture Component Diagrams
 
-El backend también se integrará con servicios externos como Stripe para gestionar pagos y suscripciones en modo de prueba, Resend para el envío de correos de verificación e invitaciones, y Firebase Cloud Messaging para el envío de notificaciones relacionadas con indicaciones y seguimientos veterinarios.
+![C4. Componentes implementados de Android y API](../../assets/images/software-architecture/tf-componentes.svg)
 
-Por otro lado, la landing page de ANITEC es una aplicación web estática alojada en GitHub Pages y podrá ser consultada desde cualquier navegador mediante internet.
+Las pantallas Compose llaman a ViewModels y repositorios. El servidor organiza responsabilidad funcional por contexto y separa interfaces, aplicación, dominio e infraestructura. En operaciones veterinarias, el permiso se comprueba en el backend. Las referencias del diseño táctico amplían el modelo y pueden incluir componentes propuestos.
 
-Swagger UI permite consultar la documentación de los servicios del backend y ejecutar solicitudes de prueba. La dirección pública del backend y el enlace de Swagger UI se registran con las evidencias de despliegue. PostgreSQL se aloja en Render y su conexión con el backend se comprueba en las evidencias del sprint.
+Las fuentes editables TF se conservan en `docs/architecture/` como PlantUML. Los modelos Structurizr de AV2 permanecen disponibles como antecedentes conceptuales.
 
 </div>

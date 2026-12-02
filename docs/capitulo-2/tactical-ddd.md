@@ -2,15 +2,15 @@
 
 # 2.6. Tactical-Level Domain-Driven Design
 
-El diseño táctico de ANITEC documenta las clases y relaciones de Livestock Management, Veterinary Care, Veterinary Linking, Subscriptions e Identity and Access. Comprende Kotlin Multiplatform para la aplicación móvil, Jetpack Compose para la interfaz Android y Java con Spring Boot para el backend, siguiendo las historias de usuario y el Event Storming. PostgreSQL se aloja en Render junto con el backend, y SQLite conserva las copias locales autorizadas. Swagger UI permite consultar y probar los servicios del backend.
+El diseño táctico de ANITEC documenta las clases y relaciones de Livestock Management, Veterinary Care, Veterinary Linking, Subscriptions e Identity and Access. La implementación móvil de AV2 utiliza Kotlin y Jetpack Compose en Android. El backend utiliza Java, Spring Boot y PostgreSQL. Los diagramas describen el diseño del dominio e incluyen la propuesta de almacenamiento local para consulta sin conexión.
+
+Los diagramas y contratos de este apartado son modelos de diseño. Los adaptadores para Stripe, FCM y la persistencia de fichas local permanecen como propuestas. La aplicación publicada es Android nativa. El segundo cliente previsto usa Flutter y Dart, inicialmente para Android. Véase 2.5.3.4 para los componentes implementados.
 
 ## Convenciones del diseño móvil
 
-Kotlin Multiplatform permite compartir la lógica entre Android e iOS. Jetpack Compose se utiliza en Android. Si se comparte también la interfaz con iOS, corresponde utilizar Compose Multiplatform. Los diagramas describen el diseño propuesto y las evidencias del sprint deben identificar las plataformas realmente implementadas y probadas.
+Los elementos terminados en `Page` y los formularios representan pantallas conceptuales. Su contenido se presenta mediante funciones `@Composable`, mientras el ViewModel conserva el estado y recibe las acciones del usuario. Los nombres funcionales permiten relacionar el modelo con las pantallas del cliente.
 
-Los elementos terminados en `Page` y los formularios representan pantallas conceptuales. Su contenido se presenta mediante funciones `@Composable`, mientras el ViewModel conserva el estado y recibe las acciones del usuario. Los nombres funcionales se mantienen para facilitar la trazabilidad, sin exigir que cada pantalla sea una clase con los mismos métodos que el modelo conceptual.
-
-En el código compartido se usan `String`, `Int`, `Boolean` y `List<T>`, con `?` para datos opcionales. `LocalDate` representa fechas sin hora, como el nacimiento, e `Instant` los momentos de registro, atención, vigencia y expiración. Se deben utilizar tipos temporales compatibles con Kotlin Multiplatform y convertir los valores introducidos por el usuario según la zona horaria correspondiente. Estos nombres describen el contrato de diseño, sin fijar una versión de librería no comprobada en el repositorio.
+En el modelo de diseño se usan `String`, `Int`, `Boolean` y `List<T>`, con `?` para datos opcionales. `LocalDate` representa fechas sin hora, como el nacimiento, e `Instant` los momentos de registro, atención, vigencia y expiración. Se deben utilizar tipos temporales acordes con el cliente móvil y convertir los valores introducidos por el usuario según la zona horaria correspondiente. Estos nombres describen el contrato de diseño, sin fijar una versión de librería no comprobada en el repositorio.
 
 Las operaciones de red y almacenamiento se modelan como funciones `suspend`, que permiten esperar el resultado sin bloquear la interfaz. Devuelven el tipo de resultado del contrato, o `Unit` cuando no hay un valor de retorno. Los ViewModels coordinan su ejecución. La selección concreta de librerías de red, fechas y acceso a SQLite debe coincidir con el código del proyecto.
 
@@ -122,9 +122,9 @@ Se mantienen los eventos "Observación sobre un animal registrada" y "Límite de
 
 Los usuarios se referencian por identificador. El acceso entre contextos requiere autorización y se realiza sin consultar directamente repositorios ajenos.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
-Kotlin Multiplatform representa la información y solicita operaciones. El servidor conserva la validación final de propiedad, códigos duplicados y capacidad.
+El cliente móvil representa la información y solicita operaciones. El servidor conserva la validación final de propiedad, códigos duplicados y capacidad.
 
 Los modelos móviles son inmutables (solo lectura). Usan `String` para identificadores, `Instant` para momentos de registro, `LocalDate` para la fecha de nacimiento y `?` para datos opcionales.
 
@@ -157,7 +157,7 @@ El acceso al servidor y al almacenamiento local se coordina entre las capas de a
 
 ### 2.6.1.2. Interface Layer
 
-Esta capa recibe las solicitudes del usuario y presenta sus resultados. En el servidor incluye controladores y objetos de solicitud y respuesta. En Kotlin Multiplatform, pantallas, formularios y estado de presentación. Las operaciones se delegan a Application Layer, que coordina las reglas del dominio.
+Esta capa recibe las solicitudes del usuario y presenta sus resultados. En el servidor incluye controladores y objetos de solicitud y respuesta. En el cliente móvil, pantallas, formularios y estado de presentación. Las operaciones se delegan a Application Layer, que coordina las reglas del dominio.
 
 #### API REST - Java
 
@@ -184,7 +184,7 @@ Estos objetos transportan datos entre la aplicación móvil y el servidor. Sus a
 
 `AnimalController` recibe `AnimalDataRequest` u `ObservationRequest` y devuelve `AnimalResponse` o `AnimalObservationResponse`. El inventario devuelve una lista de animales. Cada `AnimalResponse` contiene cero o más observaciones. `InventoryCapacityController` devuelve `InventoryCapacityResponse`. Los métodos `fromDomain` convierten datos sin modificar los agregados.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 Las pantallas muestran los datos y recogen acciones. `LivestockViewModel` mantiene el estado de presentación y comunica esas acciones a `LivestockApplicationService`, de Application Layer. El término ViewModel identifica la clase que prepara los datos y resultados para la interfaz.
 
@@ -253,7 +253,7 @@ Los controladores construyen estos objetos con la identidad validada del ganader
 
 `AnimalController` delega al servicio de comandos o al de consultas. `InventoryCapacityController` utiliza el de consultas. `InventoryCapacityService` accede a su repositorio y al contrato de Subscriptions. Las operaciones de escritura se delimitan como transacciones, es decir, se confirman completas o se deshacen si fallan.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 `LivestockApplicationService` coordina las acciones del ViewModel. Utiliza la sesión de la cuenta, el repositorio y las copias locales. Las operaciones de acceso se definen como funciones `suspend`.
 
@@ -311,9 +311,9 @@ Al registrar, editar, dar de baja o agregar observaciones, se bloquea primero la
 
 Spring administra las transacciones. Si falla el guardado del animal o del cupo, se deshacen ambos cambios. Los eventos se entregan después de confirmar la transacción de origen. Las revisiones permiten repetir la aplicación de un límite sin duplicar efectos. Si falla la entrega de un cambio de límite, `getOrCreate` recupera la revisión vigente de Subscriptions al consultar la capacidad o iniciar otra operación. Si no puede verificarla, informa el fallo sin autorizar nuevas altas.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
-La implementación del repositorio comunica Kotlin Multiplatform con la API. SQLite conserva únicamente las copias de consulta. Los datos de sesión permanecen en el almacenamiento seguro administrado por Identity and Access.
+El repositorio del cliente consulta la API. El diseño de persistencia local contempla SQLite para copias de consulta. Los datos de sesión permanecen en el almacenamiento seguro administrado por Identity and Access.
 
 | Clase                       | Propósito                                                                                          | Atributos principales                                               | Métodos                                                                                                                                                                                                                                                                                          |
 | --------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -339,7 +339,7 @@ El indicador de conexión no garantiza que la API responda. Los errores de comun
 
 ### 2.6.1.5. Bounded Context Software Architecture Component Level Diagrams
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 El diagrama de componentes del frontend muestra la descomposición de Livestock Management Context en Presentation, Application, Infrastructure y Domain. Presentation gestiona las pantallas y formularios relacionados con el inventario de animales; Application coordina las operaciones del módulo; Domain contiene los modelos y contratos principales; e Infrastructure implementa la comunicación con la REST API y el almacenamiento local en SQLite. El módulo también utiliza Shared para navegación, sesión y elementos comunes de la aplicación móvil.
 
@@ -355,7 +355,7 @@ El diagrama de componentes del backend representa Livestock Management Context m
 
 #### 2.6.1.6.1. Bounded Context Domain Layer Class Diagrams
 
-Aplicación móvil - Kotlin Multiplatform
+Aplicación móvil - diseño del cliente
 
 ![Livestock Management - Frontend](../../assets/images/UML%20Diagrams/Images/Livestock%20Management/Livestock%20Management%20-%20Frontend.png)
 
@@ -468,7 +468,7 @@ Repositorios y eventos
 
 Los identificadores de animales y usuarios son referencias a otros contextos. Dar de baja a un animal no elimina sus atenciones ni impide consultar el historial con autorización. Una observación del ganadero tampoco crea automáticamente una cita o atención.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 Los modelos móviles son de solo lectura. Usan `String` para identificadores, `Instant` para fechas y `?` para campos opcionales. El texto clínico se representa como `String` y el servidor valida las operaciones.
 
@@ -529,7 +529,7 @@ Las respuestas copian los atributos de las clases indicadas en Domain Layer. Los
 
 Los controladores delegan a los servicios de aplicación y transforman sus resultados autorizados. Agenda e historial devuelven listas. La confirmación de un registro no afirma que una notificación haya sido entregada al teléfono.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase                    | Propósito y atributos principales                                                                                                                                                                                                                                                        | Métodos                                                                                                                                                                                                                      |
 | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -593,7 +593,7 @@ Los comandos son inmutables y disponen de constructor y métodos de lectura. Los
 
 `CareCommandService` utiliza los agregados y repositorios. `CareQueryService` utiliza los repositorios y la autorización. `CareInstructionsChangedHandler` utiliza el contrato de notificaciones. La revocación de una vinculación impide nuevas operaciones clínicas, sin borrar ni cancelar automáticamente los registros existentes.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase o interfaz         | Propósito y atributos                                                                                                                                          | Métodos                                                                                                                                                                                                                                                                                    |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -657,7 +657,7 @@ Los eventos de indicaciones se procesan después del guardado. Los errores de no
 
 El aviso contiene una referencia a la atención y un mensaje general. No incluye contenido clínico. El registro de dispositivos respeta la cuenta activa y su cierre de sesión. La aplicación valida el acceso al abrir la referencia.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase                        | Propósito                                                                               | Atributos principales                                        | Métodos                                                                                                                                                                                                                 |
 | ---------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -683,7 +683,7 @@ SQLite no conserva credenciales ni funciona como una cola de modificaciones. Las
 
 ### 2.6.2.5. Bounded Context Software Architecture Component Level Diagrams
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 El diagrama de componentes del frontend de Veterinary Care Context se organiza en Presentation, Application, Infrastructure y Domain. Presentation gestiona la agenda, el historial y los formularios de atención veterinaria; Application coordina las consultas y registros del módulo; Domain representa citas, atenciones, tratamientos, vacunaciones e indicaciones; e Infrastructure implementa la comunicación con la REST API, el almacenamiento local en SQLite y la integración técnica con notificaciones. Shared proporciona los elementos comunes de la aplicación móvil.
 
@@ -699,7 +699,7 @@ El backend de Veterinary Care Context se descompone en Interfaces, Application, 
 
 #### 2.6.2.6.1. Bounded Context Domain Layer Class Diagrams
 
-Aplicación móvil - Kotlin Multiplatform
+Aplicación móvil - diseño del cliente
 
 ![Veterinary Care - Frontend](../../assets/images/UML%20Diagrams/Images/Veterinary%20Care/Veterinary%20Care%20-%20Frontend.png)
 
@@ -807,7 +807,7 @@ Relaciones principales
 
 No se incorporan vencimiento de invitaciones ni cancelación automática de citas. La revocación cambia la autorización consultada por Atención veterinaria, sin modificar directamente sus registros.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 El móvil utiliza modelos de lectura. Los identificadores se representan con `String`, las fechas con `Instant` y los valores opcionales con `?`. Las reglas de autorización y capacidad se aplican en el servidor.
 
@@ -847,7 +847,7 @@ Datos de entrada y salida
 
 Aceptar, rechazar y revocar requieren el identificador del recurso, sin datos de autor enviados en el formulario. Las consultas devuelven únicamente recursos del usuario autenticado. `emailAccepted` no confirma que el destinatario haya recibido o leído el correo.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase                    | Propósito y atributos                                                                                                                                                                                                                                                | Métodos                                                                                                                                              |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -910,7 +910,7 @@ Flujos de aplicación
 
 El envío de correo se realiza después de confirmar el guardado. Si Resend rechaza la solicitud o no responde, la invitación permanece pendiente y la operación informa que el correo no está confirmado. El correo no activa la vinculación.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase o interfaz            | Propósito y atributos                                                                                                                | Métodos                                                                                                                                                          |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -962,7 +962,7 @@ Así, solo una solicitud puede validar y modificar a la vez las relaciones de un
 
 Atención veterinaria utiliza `VeterinaryLinkingFacade.isActive`, compatible con `CareLinkingGateway` del apartado anterior. Una revocación confirmada hace que las nuevas comprobaciones devuelvan acceso inactivo. No se eliminan atenciones ni se cancelan citas automáticamente.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase                           | Propósito y atributos                                                                           | Métodos                                                                                                                                   |
 | ------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
@@ -977,7 +977,7 @@ Los contextos que conservan historiales o indicaciones descargadas comprueban nu
 
 ### 2.6.3.5. Bounded Context Software Architecture Component Level Diagrams
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 El frontend de Veterinary Linking Context se divide en Presentation, Application, Infrastructure y Domain. Presentation muestra los formularios de invitación, invitaciones pendientes y vinculaciones activas; Application coordina el envío, aceptación, rechazo y revocación de vinculaciones; Domain representa las invitaciones, vinculaciones y capacidad; e Infrastructure implementa la comunicación con la REST API y los servicios técnicos requeridos. Este contexto no utiliza SQLite, debido a que sus datos se consultan directamente al servidor y se mantienen durante la sesión.
 
@@ -997,7 +997,7 @@ API REST - Java
 
 ![Veterinary Linking - Backend](../../assets/images/UML%20Diagrams/Images/Veterinary%20Linking/Veterinary%20Linking%20-%20Backend.png)
 
-Aplicación móvil - Kotlin Multiplatform
+Aplicación móvil - diseño del cliente
 
 ![Veterinary Linking - Frontend](../../assets/images/UML%20Diagrams/Images/Veterinary%20Linking/Veterinary%20Linking%20-%20Frontend.png)
 
@@ -1092,7 +1092,7 @@ Repositorios y relaciones
 
 Las interfaces no tienen atributos de implementación. Cada cuenta tiene una suscripción para su único perfil. Muchas suscripciones pueden referenciar un mismo plan. `Plan` contiene un `Money` y `Subscription` contiene cero o un `PaidPeriod`. Las cuentas de Identidad y acceso se referencian por identificador, sin incorporar sus entidades al agregado.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 El móvil presenta los resultados del servidor. Los identificadores utilizan `String`, las fechas `Instant` y los campos opcionales `?`. No calcula una activación a partir de la pantalla del proveedor de pago.
 
@@ -1135,7 +1135,7 @@ Datos de entrada y salida
 
 El resultado del navegador o la pantalla de pago solo provoca una nueva consulta al servidor. No activa premium. Los fallos internos al procesar un aviso no se confirman al proveedor como si el cambio ya estuviera guardado.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase                   | Propósito y atributos                                                                                                                                                                                    | Métodos                                                                                                   |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -1205,7 +1205,7 @@ Al llegar al fin del período, una renovación no confirmada no extiende premium
 
 Los eventos se publican después del guardado. Los adaptadores de Livestock Management y Veterinary Linking convierten `allowedCapacity` en `allowedAnimals` o `allowedRanchers`, respectivamente, y conservan la revisión. Ambos contextos pueden consultar `EffectiveSubscriptionLimits` si necesitan contrastar el estado vigente.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase o interfaz                 | Propósito y atributos                                                                                                                                                        | Métodos                                                                                                      |
 | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
@@ -1237,7 +1237,7 @@ El servidor utiliza PostgreSQL y un adaptador para Stripe en modo de prueba. Est
 | `SubscriptionExpirationJob`            | Ejecutar revisiones periódicas: `handler: SubscriptionExpirationHandler`.                                  | `run`.                                                                         |
 | `SubscriptionsFacade`                  | Exponer límites a otros contextos: `queries: SubscriptionQueryService`.                                    | `getLimits(accountId, profile)`.                                               |
 
-JPA es la interfaz de persistencia de Java y se utiliza con Hibernate para relacionar los objetos con las tablas. `EntityManager` ejecuta las consultas y administra los cambios. Las credenciales de Stripe permanecen en la configuración del servidor y no se incorporan a Kotlin Multiplatform.
+JPA es la interfaz de persistencia de Java y se utiliza con Hibernate para relacionar los objetos con las tablas. `EntityManager` ejecuta las consultas y administra los cambios. Las credenciales de Stripe permanecen en la configuración del servidor y no se incorporan al cliente móvil.
 
 Clases de persistencia
 
@@ -1259,7 +1259,7 @@ El cambio de la suscripción y el registro del aviso procesado se guardan en una
 
 Los eventos hacia otros contextos se procesan después de confirmar la transacción. Si su entrega interna falla, las consultas de límites permiten recuperar la revisión vigente. Los consumidores no modifican la suscripción ni sus datos de pago.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase                                | Propósito y atributos                                                                                       | Métodos                                                                             |
 | ------------------------------------ | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
@@ -1275,7 +1275,7 @@ La integración utiliza el entorno de prueba durante el desarrollo académico. L
 
 ### 2.6.4.5. Bounded Context Software Architecture Component Level Diagrams
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 El frontend de Subscriptions Context se estructura mediante Presentation, Application, Infrastructure y Domain. Presentation muestra los planes disponibles, la suscripción actual y su vigencia; Application coordina las consultas, contratación premium y cancelación de renovación; Domain contiene los modelos de planes, precios y suscripciones; e Infrastructure implementa la comunicación con la REST API y la apertura del proceso de pago. Este contexto no requiere SQLite y utiliza Stripe en modo de prueba para el proceso de checkout.
 
@@ -1295,7 +1295,7 @@ API REST - Java
 
 ![Subscriptions - Backend](../../assets/images/UML%20Diagrams/Images/Subscriptions/Subscriptions%20-%20Backend.png)
 
-Aplicación móvil - Kotlin Multiplatform
+Aplicación móvil - diseño del cliente
 
 ![Subscriptions - Frontend](../../assets/images/UML%20Diagrams/Images/Subscriptions/Subscriptions%20-%20Frontend.png)
 
@@ -1384,7 +1384,7 @@ Repositorios y relaciones
 
 Las interfaces no tienen atributos. Una cuenta contiene una verificación actual y puede tener varias sesiones. Cada sesión pertenece a una cuenta. Reenviar un código reemplaza la verificación, pero no crea otra cuenta. Verificar el correo no inicia una sesión automáticamente.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Elemento                | Atributos                                                                                      | Métodos y propósito                                                                                                                                                                    |
 | ----------------------- | ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1422,7 +1422,7 @@ Datos de entrada y salida
 
 La verificación responde con una confirmación sin crear una sesión. El reenvío solo dirige el código al correo ya registrado y respeta los límites de solicitudes. Un código correcto de otra cuenta o de una verificación reemplazada no se acepta.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase                   | Propósito y atributos                                                                                                                                                               | Métodos                                                                                               |
 | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
@@ -1494,7 +1494,7 @@ Las operaciones de verificación bloquean la cuenta durante la comprobación y e
 
 `getIdentity` no autentica por sí solo a un usuario. Los controladores de otros contextos reciben la identidad validada por el control de acceso y comprueban después propiedad, vinculación o autoría, según corresponda.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase o interfaz             | Propósito y atributos                                                                                                                                                                            | Métodos                                                                                                                                    |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -1552,7 +1552,7 @@ Las rutas públicas de registro, verificación e inicio de sesión no requieren 
 
 `IdentityFacade.findVeterinarianByEmail` permite implementar `VeterinarianDirectoryGateway` de Veterinary Linking. El adaptador transforma `IdentityData` en `VeterinarianContact`. Los demás contextos reciben identidad y perfil, no entidades modificables de cuenta.
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 | Clase                       | Propósito y atributos                                                                                                                                   | Métodos                                                                                       |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
@@ -1574,7 +1574,7 @@ Los adaptadores `IdentitySessionAdapter`, `IdentityCareSessionAdapter`, `Identit
 
 ### 2.6.5.5. Bounded Context Software Architecture Component Level Diagrams
 
-#### Aplicación móvil - Kotlin Multiplatform
+#### Aplicación móvil - diseño del cliente
 
 El frontend de Identity and Access Context se divide en Presentation, Application, Infrastructure y Domain. Presentation contiene las interfaces para registro, verificación de correo e inicio de sesión; Application coordina las operaciones relacionadas con cuenta y sesión; Domain representa la identidad, perfil y credenciales de sesión; e Infrastructure implementa la comunicación con la REST API, el almacenamiento seguro de credenciales y la integración con las notificaciones del dispositivo. Shared proporciona navegación, sesión y elementos comunes utilizados por la aplicación móvil.
 
@@ -1593,7 +1593,7 @@ El backend de Identity and Access Context se descompone en Interfaces, Applicati
 API REST - Java
 ![Identity and Access - Backend](../../assets/images/UML%20Diagrams/Images/Identity%20and%20Access/Identity%20and%20Access%20-%20Backend.png)
 
-Aplicación móvil - Kotlin Multiplatform
+Aplicación móvil - diseño del cliente
 ![Identity and Access - Frontend](../../assets/images/UML%20Diagrams/Images/Identity%20and%20Access/Identity%20and%20Access%20-%20Frontend.png)
 
 ## 2.6.6. Modelo general de persistencia
