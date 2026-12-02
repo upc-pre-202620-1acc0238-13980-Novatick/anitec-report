@@ -255,5 +255,26 @@ Se consideró la revisión de los componentes visuales relacionados con la auten
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Blocked para la validación completa de los criterios visuales.
+### KQ-14. Filtros y navegación entre pantallas
+
+**Alcance:** QA-003, QA-004 y QA-006.
+
+Se evaluaron los filtros disponibles en el inventario de animales y la navegación entre las diferentes pantallas de los perfiles ganadero y veterinario.
+
+![KQ-14. Filtros del inventario](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-14-filters.png)
+
+**Figura KQ-14.1.** Aplicación de filtros sobre el inventario de animales.
+
+![KQ-14. Navegación de la aplicación](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-14-navigation.png)
+
+**Figura KQ-14.2.** Interfaz utilizada durante las pruebas de navegación.
+
+**Resultado observado:** Los filtros permiten consultar los animales según los criterios disponibles. Asimismo, se comprobó el funcionamiento de la navegación mediante los controles de retroceso de la aplicación y del sistema Android en ambos perfiles.
+
+**Limitación:** No se verificó específicamente el comportamiento del gesto predictivo de retroceso.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Pass para los filtros y controles de navegación evaluados.
 
 
