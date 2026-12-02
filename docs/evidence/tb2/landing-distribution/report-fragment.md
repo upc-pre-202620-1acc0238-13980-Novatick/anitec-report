@@ -24,7 +24,7 @@ La landing se sirve mediante GitHub Pages. El 2 de diciembre de 2026 se obtuvo H
 
 ### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-La documentación de Kotlin v1.0.3 identifica el paquete `pe.novatick.anitec.tf`, el código de versión 5 y la huella SHA-256 esperada. Se preparó la guía para comprobar el APK original e instalarlo en Android 7.0 o superior. El registro LD-07–LD-10 describe las condiciones de ejecución y el estado de la distribución y apertura. [Guía](installation-guide.md) · [Registro](README.md).
+La documentación de Kotlin v1.0.3 identifica el paquete `pe.novatick.anitec.tf`, el código de versión 5 y la huella SHA-256 esperada. El 2 de diciembre de 2026 se verificó que la huella SHA-256 del APK recibido coincide con la oficial. El manifiesto confirmó el paquete, la versión 1.0.3, el código 5 y API mínima 24. El registro LD-08–LD-10 describe el estado de la distribución y apertura. [Guía](installation-guide.md) · [Registro](README.md).
 
 ### 4.2.3.9. Team Collaboration Insights during Sprint
 
