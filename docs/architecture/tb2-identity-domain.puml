@@ -1,0 +1,26 @@
+@startuml
+skinparam shadowing false
+skinparam classBackgroundColor #DCEFE5
+skinparam classBorderColor #27563E
+skinparam ArrowColor #475569
+hide empty members
+class Account {
+  - id : UUID
+  - email : String
+  - passwordHash : String
+  - name : String
+  - lastName : String
+  + AccountRegistered()
+  + EmailVerified()
+  + requirePasswordCompliance()
+}
+interface AccountRepository {
+}
+interface SessionRepository {
+}
+enum EmailLanguage {
+  - tag : String
+  + tag()
+  + fromAcceptLanguage()
+}
+@enduml

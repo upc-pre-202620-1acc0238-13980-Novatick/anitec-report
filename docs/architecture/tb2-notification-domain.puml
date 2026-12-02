@@ -1,0 +1,21 @@
+@startuml
+skinparam shadowing false
+skinparam classBackgroundColor #DCEFE5
+skinparam classBorderColor #27563E
+skinparam ArrowColor #475569
+hide empty members
+class Notification {
+  - id : UUID
+  - userId : UUID
+  - type : Type
+  - title : String
+  - message : String
+  + create()
+  + restore()
+  + markRead()
+}
+interface NotificationRepository {
+}
+interface PushNotificationPort {
+}
+@enduml

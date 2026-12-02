@@ -1,0 +1,44 @@
+@startuml
+skinparam shadowing false
+skinparam classBackgroundColor #DCEFE5
+skinparam classBorderColor #27563E
+skinparam ArrowColor #475569
+hide empty members
+class Plan {
+  - id : UUID
+  - name : String
+  - profile : Role
+  - type : PlanType
+  - price : BigDecimal
+  + restore()
+  + supports()
+  + isPremium()
+}
+class Subscription {
+  - id : UUID
+  - accountId : UUID
+  - profile : Role
+  - planId : UUID
+  - planType : Plan.PlanType
+  + PremiumActivated()
+  + SubscriptionLimitChanged()
+  + PremiumExpired()
+}
+class Payment {
+  - id : UUID
+  - subscriptionId : UUID
+  - accountId : UUID
+  - planId : UUID
+  - gatewayRef : String
+  + pending()
+  + restore()
+  + applyResult()
+}
+interface PaymentGateway {
+}
+interface SubscriptionRepository {
+}
+Payment ..> Subscription : subscriptionId
+Subscription ..> Plan : planId
+Payment ..> Plan : planId
+@enduml
