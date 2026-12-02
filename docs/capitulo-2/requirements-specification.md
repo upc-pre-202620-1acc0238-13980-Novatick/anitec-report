@@ -36,7 +36,7 @@ Reglas de datos del inventario
 | Story ID    | US01                                                                                              |
 | User        | Ganadero                                                                                          |
 | Priority    | Alta                                                                                              |
-| Epic        | EP01 — Gestión del ganado                                                                         |
+| Epic        | EP01 - Gestión del ganado                                                                         |
 | Title       | Registrar animal                                                                                  |
 | Description | Como ganadero, quiero registrar mis animales para mantener un inventario organizado de mi ganado. |
 
@@ -55,7 +55,7 @@ Acceptance Criteria
 | Story ID    | US02                                                                                             |
 | User        | Ganadero                                                                                         |
 | Priority    | Alta                                                                                             |
-| Epic        | EP01 — Gestión del ganado                                                                        |
+| Epic        | EP01 - Gestión del ganado                                                                        |
 | Title       | Consultar inventario de animales                                                                 |
 | Description | Como ganadero, quiero consultar mi inventario para conocer los animales registrados y su estado. |
 
@@ -74,7 +74,7 @@ Acceptance Criteria
 | Story ID    | US03                                                                                                                   |
 | User        | Ganadero                                                                                                               |
 | Priority    | Alta                                                                                                                   |
-| Epic        | EP01 — Gestión del ganado                                                                                              |
+| Epic        | EP01 - Gestión del ganado                                                                                              |
 | Title       | Consultar ficha del animal                                                                                             |
 | Description | Como ganadero, quiero consultar la ficha de un animal para revisar sus datos y las observaciones registradas sobre él. |
 
@@ -93,7 +93,7 @@ Acceptance Criteria
 | Story ID    | US04                                                                                                            |
 | User        | Ganadero                                                                                                        |
 | Priority    | Alta                                                                                                            |
-| Epic        | EP01 — Gestión del ganado                                                                                       |
+| Epic        | EP01 - Gestión del ganado                                                                                       |
 | Title       | Actualizar datos del animal                                                                                     |
 | Description | Como ganadero, quiero actualizar los datos de mis animales para mantener información correcta en el inventario. |
 
@@ -112,7 +112,7 @@ Acceptance Criteria
 | Story ID    | US05                                                                                                                                          |
 | User        | Ganadero                                                                                                                                      |
 | Priority    | Alta                                                                                                                                          |
-| Epic        | EP01 — Gestión del ganado                                                                                                                     |
+| Epic        | EP01 - Gestión del ganado                                                                                                                     |
 | Title       | Dar de baja a un animal                                                                                                                       |
 | Description | Como ganadero, quiero retirar un animal de mi inventario activo para mantener actualizado el ganado que administro sin perder su información. |
 
@@ -131,7 +131,7 @@ Acceptance Criteria
 | Story ID    | US06                                                                                                                                            |
 | User        | Ganadero                                                                                                                                        |
 | Priority    | Alta                                                                                                                                            |
-| Epic        | EP01 — Gestión del ganado                                                                                                                       |
+| Epic        | EP01 - Gestión del ganado                                                                                                                       |
 | Title       | Registrar observación sobre un animal                                                                                                           |
 | Description | Como ganadero, quiero registrar observaciones sobre mis animales para conservar información que apoye su seguimiento y la atención veterinaria. |
 
@@ -156,7 +156,7 @@ Reglas de negocio
 | Story ID    | US07                                                                                                               |
 | User        | Veterinario                                                                                                        |
 | Priority    | Alta                                                                                                               |
-| Epic        | EP02 — Atención veterinaria                                                                                        |
+| Epic        | EP02 - Atención veterinaria                                                                                        |
 | Title       | Programar visita veterinaria                                                                                       |
 | Description | Como veterinario, quiero programar visitas para organizar la atención de los animales de los ganaderos vinculados. |
 
@@ -175,7 +175,7 @@ Acceptance Criteria
 | Story ID    | US08                                                                                              |
 | User        | Veterinario                                                                                       |
 | Priority    | Alta                                                                                              |
-| Epic        | EP02 — Atención veterinaria                                                                       |
+| Epic        | EP02 - Atención veterinaria                                                                       |
 | Title       | Consultar agenda de visitas y controles                                                           |
 | Description | Como veterinario, quiero consultar mis visitas y controles programados para organizar mi trabajo. |
 
@@ -194,7 +194,7 @@ Acceptance Criteria
 | Story ID    | US09                                                                                                                        |
 | User        | Veterinario                                                                                                                 |
 | Priority    | Alta                                                                                                                        |
-| Epic        | EP02 — Atención veterinaria                                                                                                 |
+| Epic        | EP02 - Atención veterinaria                                                                                                 |
 | Title       | Registrar atención veterinaria                                                                                              |
 | Description | Como veterinario, quiero registrar las atenciones realizadas para conservar información sobre la evaluación de cada animal. |
 
@@ -219,7 +219,7 @@ Reglas de negocio
 | Story ID    | US10                                                                                                                                |
 | User        | Veterinario                                                                                                                         |
 | Priority    | Alta                                                                                                                                |
-| Epic        | EP02 — Atención veterinaria                                                                                                         |
+| Epic        | EP02 - Atención veterinaria                                                                                                         |
 | Title       | Registrar tratamiento realizado                                                                                                     |
 | Description | Como veterinario, quiero registrar los tratamientos que aplico para conservar evidencia de las intervenciones realizadas al animal. |
 
@@ -238,7 +238,7 @@ Acceptance Criteria
 | Story ID    | US11                                                                                                                         |
 | User        | Veterinario                                                                                                                  |
 | Priority    | Alta                                                                                                                         |
-| Epic        | EP02 — Atención veterinaria                                                                                                  |
+| Epic        | EP02 - Atención veterinaria                                                                                                  |
 | Title       | Registrar vacunación aplicada                                                                                                |
 | Description | Como veterinario, quiero registrar las vacunas que aplico para mantener actualizado el historial de vacunaciones del animal. |
 
@@ -257,7 +257,7 @@ Acceptance Criteria
 | Story ID    | US12                                                                                                          |
 | User        | Veterinario                                                                                                   |
 | Priority    | Alta                                                                                                          |
-| Epic        | EP02 — Atención veterinaria                                                                                   |
+| Epic        | EP02 - Atención veterinaria                                                                                   |
 | Title       | Programar control veterinario                                                                                 |
 | Description | Como veterinario, quiero programar controles posteriores a una atención para revisar la evolución del animal. |
 
@@ -276,7 +276,7 @@ Acceptance Criteria
 | Story ID    | US13                                                                                                                                                              |
 | User        | Ganadero y veterinario                                                                                                                                            |
 | Priority    | Alta                                                                                                                                                              |
-| Epic        | EP02 — Atención veterinaria                                                                                                                                       |
+| Epic        | EP02 - Atención veterinaria                                                                                                                                       |
 | Title       | Consultar historial veterinario del animal                                                                                                                        |
 | Description | Como ganadero o veterinario autorizado, quiero consultar el historial veterinario de un animal para conocer sus atenciones y apoyar la continuidad de su cuidado. |
 
@@ -297,7 +297,7 @@ Acceptance Criteria
 | Story ID    | US14                                                                                                          |
 | User        | Ganadero                                                                                                      |
 | Priority    | Alta                                                                                                          |
-| Epic        | EP03 — Vinculación veterinaria                                                                                |
+| Epic        | EP03 - Vinculación veterinaria                                                                                |
 | Title       | Enviar invitación de vinculación                                                                              |
 | Description | Como ganadero, quiero invitar a un veterinario para autorizar su participación en el cuidado de mis animales. |
 
@@ -316,7 +316,7 @@ Acceptance Criteria
 | Story ID    | US15                                                                                               |
 | User        | Veterinario                                                                                        |
 | Priority    | Alta                                                                                               |
-| Epic        | EP03 — Vinculación veterinaria                                                                     |
+| Epic        | EP03 - Vinculación veterinaria                                                                     |
 | Title       | Responder invitación de vinculación                                                                |
 | Description | Como veterinario, quiero aceptar o rechazar una invitación para decidir con qué ganaderos trabajo. |
 
@@ -339,7 +339,7 @@ Reglas y alcance
 | Story ID    | US16                                                                                          |
 | User        | Veterinario                                                                                   |
 | Priority    | Media                                                                                         |
-| Epic        | EP03 — Vinculación veterinaria                                                                |
+| Epic        | EP03 - Vinculación veterinaria                                                                |
 | Title       | Consultar invitaciones pendientes                                                             |
 | Description | Como veterinario, quiero consultar mis invitaciones pendientes para decidir cuáles responder. |
 
@@ -356,7 +356,7 @@ Acceptance Criteria
 | Story ID    | US17                                                                                                                           |
 | User        | Ganadero y veterinario                                                                                                         |
 | Priority    | Media                                                                                                                          |
-| Epic        | EP03 — Vinculación veterinaria                                                                                                 |
+| Epic        | EP03 - Vinculación veterinaria                                                                                                 |
 | Title       | Consultar vinculaciones activas                                                                                                |
 | Description | Como ganadero o veterinario, quiero consultar mis vinculaciones activas para conocer con quién comparto información o trabajo. |
 
@@ -373,7 +373,7 @@ Acceptance Criteria
 | Story ID    | US18                                                                                                                    |
 | User        | Ganadero                                                                                                                |
 | Priority    | Alta                                                                                                                    |
-| Epic        | EP03 — Vinculación veterinaria                                                                                          |
+| Epic        | EP03 - Vinculación veterinaria                                                                                          |
 | Title       | Revocar acceso del veterinario                                                                                          |
 | Description | Como ganadero, quiero revocar la vinculación de un veterinario para retirar su acceso a la información de mis animales. |
 
@@ -398,7 +398,7 @@ Reglas y alcance
 | Story ID    | US19                                                                                                                |
 | User        | Veterinario                                                                                                         |
 | Priority    | Alta                                                                                                                |
-| Epic        | EP04 — Indicaciones de cuidado                                                                                      |
+| Epic        | EP04 - Indicaciones de cuidado                                                                                      |
 | Title       | Registrar indicaciones de cuidado                                                                                   |
 | Description | Como veterinario, quiero registrar indicaciones y avisar al ganadero para orientar el cuidado posterior del animal. |
 
@@ -417,7 +417,7 @@ Acceptance Criteria
 | Story ID    | US20                                                                                               |
 | User        | Veterinario                                                                                        |
 | Priority    | Alta                                                                                               |
-| Epic        | EP04 — Indicaciones de cuidado                                                                     |
+| Epic        | EP04 - Indicaciones de cuidado                                                                     |
 | Title       | Modificar indicaciones de cuidado                                                                  |
 | Description | Como veterinario, quiero actualizar mis indicaciones para comunicar ajustes al cuidado del animal. |
 
@@ -440,7 +440,7 @@ Reglas y alcance
 | Story ID    | US21                                                                                                                          |
 | User        | Ganadero y veterinario                                                                                                        |
 | Priority    | Alta                                                                                                                          |
-| Epic        | EP04 — Indicaciones de cuidado                                                                                                |
+| Epic        | EP04 - Indicaciones de cuidado                                                                                                |
 | Title       | Consultar indicaciones de cuidado                                                                                             |
 | Description | Como ganadero o veterinario autorizado, quiero consultar las indicaciones para conocer el cuidado recomendado para un animal. |
 
@@ -461,7 +461,7 @@ Acceptance Criteria
 | Story ID    | US22                                                                                                                           |
 | User        | Ganadero y veterinario                                                                                                         |
 | Priority    | Alta                                                                                                                           |
-| Epic        | EP05 — Suscripciones                                                                                                           |
+| Epic        | EP05 - Suscripciones                                                                                                           |
 | Title       | Consultar planes y suscripción vigente                                                                                         |
 | Description | Como ganadero o veterinario, quiero consultar los planes y mi suscripción para conocer mis límites y las opciones disponibles. |
 
@@ -484,7 +484,7 @@ Reglas y alcance
 | Story ID    | US23                                                                                                     |
 | User        | Ganadero y veterinario                                                                                   |
 | Priority    | Alta                                                                                                     |
-| Epic        | EP05 — Suscripciones                                                                                     |
+| Epic        | EP05 - Suscripciones                                                                                     |
 | Title       | Contratar suscripción premium                                                                            |
 | Description | Como ganadero o veterinario, quiero contratar premium para ampliar la capacidad disponible en mi perfil. |
 
@@ -507,7 +507,7 @@ Reglas y alcance
 | Story ID    | US24                                                                                                                    |
 | User        | Ganadero y veterinario                                                                                                  |
 | Priority    | Alta                                                                                                                    |
-| Epic        | EP05 — Suscripciones                                                                                                    |
+| Epic        | EP05 - Suscripciones                                                                                                    |
 | Title       | Cancelar renovación de suscripción                                                                                      |
 | Description | Como ganadero o veterinario, quiero cancelar la renovación para evitar nuevos cobros al terminar el período contratado. |
 
@@ -532,7 +532,7 @@ Reglas y alcance
 | Story ID    | US25                                                                                                                      |
 | User        | Ganadero y veterinario                                                                                                    |
 | Priority    | Alta                                                                                                                      |
-| Epic        | EP06 — Identidad y acceso                                                                                                 |
+| Epic        | EP06 - Identidad y acceso                                                                                                 |
 | Title       | Registrar cuenta                                                                                                          |
 | Description | Como ganadero o veterinario, quiero crear una cuenta para acceder a las funciones de ANITEC correspondientes a mi perfil. |
 
@@ -555,7 +555,7 @@ Reglas y alcance
 | Story ID    | US26                                                                                                                          |
 | User        | Ganadero y veterinario                                                                                                        |
 | Priority    | Alta                                                                                                                          |
-| Epic        | EP06 — Identidad y acceso                                                                                                     |
+| Epic        | EP06 - Identidad y acceso                                                                                                     |
 | Title       | Verificar correo electrónico                                                                                                  |
 | Description | Como ganadero o veterinario, quiero verificar mi correo para confirmar que puedo acceder a la dirección asociada a mi cuenta. |
 
@@ -578,7 +578,7 @@ Reglas y alcance
 | Story ID    | US27                                                                                                                                               |
 | User        | Ganadero y veterinario                                                                                                                             |
 | Priority    | Alta                                                                                                                                               |
-| Epic        | EP06 — Identidad y acceso                                                                                                                          |
+| Epic        | EP06 - Identidad y acceso                                                                                                                          |
 | Title       | Iniciar sesión                                                                                                                                     |
 | Description | Como ganadero o veterinario, quiero iniciar sesión y mantener el acceso en mi dispositivo para utilizar ANITEC sin identificarme en cada apertura. |
 
@@ -601,7 +601,7 @@ Reglas y alcance
 | Story ID    | US28                                                                                                          |
 | User        | Ganadero y veterinario                                                                                        |
 | Priority    | Alta                                                                                                          |
-| Epic        | EP06 — Identidad y acceso                                                                                     |
+| Epic        | EP06 - Identidad y acceso                                                                                     |
 | Title       | Cerrar sesión                                                                                                 |
 | Description | Como ganadero o veterinario, quiero cerrar mi sesión para retirar el acceso a mi cuenta desde el dispositivo. |
 
@@ -626,7 +626,7 @@ Reglas y alcance
 | Story ID    | US29                                                                                                                                                   |
 | User        | Ganadero y veterinario                                                                                                                                 |
 | Priority    | Media                                                                                                                                                  |
-| Epic        | EP02 — Atención veterinaria                                                                                                                            |
+| Epic        | EP02 - Atención veterinaria                                                                                                                            |
 | Title       | Consultar información sin conexión                                                                                                                     |
 | Description | Como ganadero o veterinario, quiero consultar información previamente descargada para disponer de referencias durante una interrupción de la conexión. |
 
@@ -653,7 +653,7 @@ Reglas y alcance
 | Story ID    | US30                                                                                                                   |
 | User        | Visitante                                                                                                              |
 | Priority    | Media                                                                                                                  |
-| Epic        | EP07 — Presentación de ANITEC                                                                                          |
+| Epic        | EP07 - Presentación de ANITEC                                                                                          |
 | Title       | Consultar presentación de ANITEC                                                                                       |
 | Description | Como visitante, quiero conocer las funciones de ANITEC y dónde descargarla para evaluar si responde a mis necesidades. |
 
@@ -672,7 +672,7 @@ Acceptance Criteria
 | Story ID    | TS01                                                                                                                                                    |
 | User        | Developer                                                                                                                                               |
 | Priority    | Alta                                                                                                                                                    |
-| Epic        | EP06 — Identidad y acceso                                                                                                                               |
+| Epic        | EP06 - Identidad y acceso                                                                                                                               |
 | Title       | Proveer operaciones de la API con control de acceso                                                                                                     |
 | Description | Como desarrollador, quiero disponer de operaciones documentadas de la API REST para conectar la aplicación móvil con las reglas y permisos del sistema. |
 
@@ -695,7 +695,7 @@ Reglas y alcance
 | Story ID    | TS02                                                                                                                                                    |
 | User        | Developer                                                                                                                                               |
 | Priority    | Alta                                                                                                                                                    |
-| Epic        | EP05 — Suscripciones                                                                                                                                    |
+| Epic        | EP05 - Suscripciones                                                                                                                                    |
 | Title       | Procesar cambios de suscripción de forma consistente                                                                                                    |
 | Description | Como desarrollador, quiero procesar las confirmaciones y la vigencia de las suscripciones para mantener correctos los estados y límites de cada perfil. |
 
@@ -718,7 +718,7 @@ Reglas y alcance
 | Story ID    | TS03                                                                                                                                                        |
 | User        | Developer                                                                                                                                                   |
 | Priority    | Alta                                                                                                                                                        |
-| Epic        | EP02 — Atención veterinaria                                                                                                                                 |
+| Epic        | EP02 - Atención veterinaria                                                                                                                                 |
 | Title       | Mantener copias locales separadas por cuenta                                                                                                                |
 | Description | Como desarrollador, quiero almacenar los datos de consulta por cuenta para ofrecer acceso sin conexión y evitar que se mezclen datos de distintos usuarios. |
 
@@ -743,7 +743,7 @@ Reglas y alcance
 | Story ID    | SP01                                                                                                                                       |
 | User        | Developer                                                                                                                                  |
 | Priority    | Alta                                                                                                                                       |
-| Epic        | EP05 — Suscripciones                                                                                                                       |
+| Epic        | EP05 - Suscripciones                                                                                                                       |
 | Title       | Validar integración de pagos y suscripciones                                                                                               |
 | Description | Como desarrollador, quiero investigar la integración de pagos para definir cómo contratar, cancelar y comprobar la vigencia de los planes. |
 
@@ -766,7 +766,7 @@ Condiciones de cierre
 | Story ID    | SP02                                                                                                                                             |
 | User        | Developer                                                                                                                                        |
 | Priority    | Alta                                                                                                                                             |
-| Epic        | EP04 — Indicaciones de cuidado                                                                                                                   |
+| Epic        | EP04 - Indicaciones de cuidado                                                                                                                   |
 | Title       | Validar notificaciones en Android e iOS                                                                                                          |
 | Description | Como desarrollador, quiero comprobar el envío y la recepción de notificaciones para definir la integración de avisos de indicaciones de cuidado. |
 
@@ -790,10 +790,10 @@ El Impact Mapping de ANITEC se estructura en torno a cuatro Business Goals deriv
 
 | Business Goal                 | Meta                                 | User Personas          | Cantidad de US |
 | ----------------------------- | ------------------------------------ | ---------------------- | -------------- |
-| BG1 — Adopción inicial        | 200 ganaderos activos en 6 meses     | Carlos                 | 5              |
-| BG2 — Uso recurrente          | 60% con info actualizada en 4 meses  | Carlos, Dra. Valentina | 10             |
-| BG3 — Coordinación sanitaria  | 100 vinculaciones activas en 6 meses | Carlos, Dra. Valentina | 6              |
-| BG4 — Monetización sostenible | 50 suscripciones premium en 1 año    | Carlos, Dra. Valentina | 3 + TS02       |
+| BG1 - Adopción inicial        | 200 ganaderos activos en 6 meses     | Carlos                 | 5              |
+| BG2 - Uso recurrente          | 60% con info actualizada en 4 meses  | Carlos, Dra. Valentina | 10             |
+| BG3 - Coordinación sanitaria  | 100 vinculaciones activas en 6 meses | Carlos, Dra. Valentina | 6              |
+| BG4 - Monetización sostenible | 50 suscripciones premium en 1 año    | Carlos, Dra. Valentina | 3 + TS02       |
 
 ## 2.4.3. Product Backlog
 

@@ -51,25 +51,25 @@ Todas las horas de esta tabla son estimaciones retrospectivas para planificació
 | User Story ID | Title | Task ID | Title / Description | Estimation (Hours) | Assigned To | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | US05 | Dar de baja a un animal | S2-T01 | Integrar baja lógica y recuperar el estado del animal. | 6 | Jorge | To-Review (histórico) |
-| US05 | Dar de baja a un animal | S2-R11 | Verificar persistencia de INACTIVO con S2-E06 y contrastar el diálogo Android. | 4 | Justinn (cierre TB2) | API histórica acreditada |
+| US05 | Dar de baja a un animal | S2-R11 | Verificar persistencia de INACTIVO con S2-E06 y contrastar el diálogo Android. | 4 | Justinn (cierre TB2) | Baja y filtros observados (KQ-12) |
 | US06 | Registrar observación sobre un animal | S2-T02 | Registrar y recuperar observaciones del animal. | 5 | Jorge | To-Review (histórico) |
 | US06 | Registrar observación sobre un animal | S2-R12 | Revisar entradas inválidas en API y reunir evidencia del caso positivo. | 4 | Jorge (cierre TB2) | S2-E05 acredita creación y consulta |
 | US14 | Enviar invitación de vinculación | S2-T03 | Enviar la invitación al correo del veterinario. | 6 | Johan | To-Review (histórico) |
 | US14 | Enviar invitación de vinculación | S2-R13 | Integrar solicitud móvil y contrastar el resultado con S2-E07 y GAN-02. | 6 | Johan | Integración y caso positivo acreditados |
 | US14 | Enviar invitación de vinculación | S2-R14 | Verificar destinatario no elegible y duplicados en Backend. | 4 | Jorge (cierre TB2) | Cobertura CI previa |
 | US15 | Responder invitación de vinculación | S2-T04 | Procesar la respuesta y habilitar el vínculo cuando se acepta. | 6 | Johan | To-Review (histórico) |
-| US15 | Responder invitación de vinculación | S2-R15 | Revisar la respuesta de rechazo y el cambio visible de estado. | 5 | Justinn (cierre TB2) | Aceptación técnica previa del caso positivo |
+| US15 | Responder invitación de vinculación | S2-R15 | Revisar la respuesta de rechazo y el cambio visible de estado. | 5 | Justinn (cierre TB2) | Aceptación observada (KQ-04) |
 | US16 | Consultar invitaciones pendientes | S2-T05 | Consultar invitaciones del veterinario autenticado. | 5 | Johan | To-Review (histórico) |
 | US16 | Consultar invitaciones pendientes | S2-R16 | Contrastar la lista de pendientes y la restricción por rol. | 4 | Jorge (cierre TB2) | API y CI previos |
 | US17 | Consultar vinculaciones activas | S2-T06 | Consultar vinculaciones, ganaderos y animales autorizados. | 6 | Johan | To-Review (histórico) |
 | US17 | Consultar vinculaciones activas | S2-R17 | Verificar aislamiento entre ganaderos en inventario y detalle. | 6 | Jorge (cierre TB2) | Caso positivo acreditado |
 | US18 | Revocar acceso del veterinario | S2-T07 | Integrar revocación y comprobar pérdida de acceso. | 6 | Johan | To-Review (histórico) |
 | US18 | Revocar acceso del veterinario | S2-R18 | Revisar acceso antes y después de revocar con sesión vigente y dos ganaderos. | 6 | Jorge (cierre TB2) | CI previo cubre revocación y 403 posterior |
-| US18 | Revocar acceso del veterinario | S2-R19 | Validar el recorrido móvil completo de accesos y recarga en APK. | 6 | Justinn (cierre TB2) | Asignada |
+| US18 | Revocar acceso del veterinario | S2-R19 | Validar el recorrido móvil completo de accesos y recarga en APK. | 6 | Justinn (cierre TB2) | Pendiente con sesión activa (KQ-11) |
 | US07 | Programar visita veterinaria | S2-T08 | Crear visita para un animal del ganadero vinculado. | 6 | Justinn | To-Review (histórico) |
 | US07 | Programar visita veterinaria | S2-R20 | Contrastar visita creada y detalle con S2-E09 y VET-05/06. | 4 | Johan | Caso positivo acreditado |
 | US08 | Consultar agenda de visitas y controles | S2-T09 | Recuperar agenda y próximas visitas del ganadero. | 6 | Justinn | To-Review (histórico) |
-| US08 | Consultar agenda de visitas y controles | S2-R21 | Contrastar agenda de ambos perfiles, con una variante de control. | 5 | Justinn (cierre TB2) | Visita visible en ambos perfiles |
+| US08 | Consultar agenda de visitas y controles | S2-R21 | Contrastar agenda de ambos perfiles, con una variante de control. | 5 | Justinn (cierre TB2) | Visita visible en ambos perfiles (KQ-05) |
 | SP02 | Validar notificaciones en Android e iOS | S2-T10 | Investigar requisitos y límites de notificación por plataforma. | 5 | Edgar | To-do (histórico) |
 | SP02 | Validar notificaciones en Android e iOS | S2-R22 | Definir escenarios de primer y segundo plano para Android e iOS. | 4 | Sin registro histórico | Sin cierre registrado |
 | Transversal | Trabajo del incremento | S2-R23 | Organizar los resultados API y la trazabilidad S2-E01 a S2-E12. | 6 | Richard | Documentación acreditada |
@@ -79,6 +79,8 @@ Todas las horas de esta tabla son estimaciones retrospectivas para planificació
 Los **29 puntos** corresponden al alcance planificado. Los hitos técnicos históricos y las actividades asignadas para el TB2 aparecen en Status. La decisión de aceptación se registra por historia.
 
 ###### Cierre de aceptación del Sprint 2
+
+La revisión en dispositivo documentó baja y filtros (KQ-12), observaciones (KQ-03), invitación y vínculo activo (KQ-04) y la visita visible en ambos perfiles (KQ-05). La revocación con la misma sesión veterinaria (KQ-11) quedó pendiente. Se conservan los 29 puntos planificados. La aceptación formal se documenta por separado. [Matriz y capturas de Justinn](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/c1b67f1452e0c0552200c19d89699f0451cd938b/docs/evidence/tb2/kotlin-device-qa/README.md).
 
 Los puntos proceden del Product Backlog. El estado histórico del tablero se conserva. Debajo se documenta el cierre retrospectivo con el alcance verificable de cada historia.
 
@@ -121,12 +123,12 @@ La implementación Android incorpora edición y baja de animales, observaciones,
 
 | Repository               | Branch  | Commit Id                                                                                                    | Commit Message                                                           | Commit Message Body | Committed on |
 | ------------------------ | ------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------- | ------------ |
-| anitec-mobile-app-kotlin | main    | [0bd45fd](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/0bd45fd) | feat(livestock): edit and deactivate animals in Kotlin                   | —                   | 10/11/2026   |
-| anitec-mobile-app-kotlin | main    | [4426451](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/4426451) | feat(livestock): add rancher animal observations                         | —                   | 11/11/2026   |
-| anitec-mobile-app-kotlin | main    | [a4a74cf](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/a4a74cf) | feat(linking): integrate invitations and veterinary links for both roles | —                   | 11/11/2026   |
-| anitec-mobile-app-kotlin | main    | [9c92f5f](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/9c92f5f) | feat(visits): implement veterinary scheduling agenda and visit details   | —                   | 12/11/2026   |
-| anitec-mobile-app-kotlin | main    | [47a29fd](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/47a29fd) | feat(visits): connect rancher upcoming visits and read-only details      | —                   | 12/11/2026   |
-| anitec-platform          | develop | [1bb9787](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/1bb9787)          | feat(care): expose farmer upcoming visits                                | —                   | 12/11/2026   |
+| anitec-mobile-app-kotlin | main    | [0bd45fd](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/0bd45fd) | feat(livestock): edit and deactivate animals in Kotlin                   | -                   | 10/11/2026   |
+| anitec-mobile-app-kotlin | main    | [4426451](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/4426451) | feat(livestock): add rancher animal observations                         | -                   | 11/11/2026   |
+| anitec-mobile-app-kotlin | main    | [a4a74cf](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/a4a74cf) | feat(linking): integrate invitations and veterinary links for both roles | -                   | 11/11/2026   |
+| anitec-mobile-app-kotlin | main    | [9c92f5f](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/9c92f5f) | feat(visits): implement veterinary scheduling agenda and visit details   | -                   | 12/11/2026   |
+| anitec-mobile-app-kotlin | main    | [47a29fd](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/47a29fd) | feat(visits): connect rancher upcoming visits and read-only details      | -                   | 12/11/2026   |
+| anitec-platform          | develop | [1bb9787](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/1bb9787)          | feat(care): expose farmer upcoming visits                                | -                   | 12/11/2026   |
 
 La revisión Android toma como referencia `main`, commit `7492073`. Las funciones clínicas en desarrollo fuera de esa referencia no forman parte del incremento evaluado.
 
@@ -147,8 +149,8 @@ Pruebas Android: [src/test](https://github.com/upc-pre-202620-1acc0238-13980-Nov
 
 | Repository               | Branch  | Commit Id                                                                                                    | Commit Message                                                                | Commit Message Body | Committed on |
 | ------------------------ | ------- | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------- | ------------------- | ------------ |
-| anitec-mobile-app-kotlin | main    | [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb) | test(linking): cover contracts, account isolation and bilingual Compose flows | —                   | 11/11/2026   |
-| anitec-platform          | develop | [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9)          | test(mvp): validate integrated backend acceptance flows                       | —                   | 06/11/2026   |
+| anitec-mobile-app-kotlin | main    | [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb) | test(linking): cover contracts, account isolation and bilingual Compose flows | -                   | 11/11/2026   |
+| anitec-platform          | develop | [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9)          | test(mvp): validate integrated backend acceptance flows                       | -                   | 06/11/2026   |
 
 El inventario identifica el código de pruebas versionado. Los conteos de ejecución verificables para las versiones del TF están en 4.2.3.5. Los casos HTTP y las capturas AV2 de la sección siguiente se registran por separado.
 

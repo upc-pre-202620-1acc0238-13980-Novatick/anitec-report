@@ -34,11 +34,11 @@ El registro histórico concentra la API y despliegue en Jorge, la landing en Ric
 
 | Team Member | GitHub Username | Landing | API e inventario | Diseño y móvil | Informe |
 | --- | --- | --- | --- | --- | --- |
-| Jorge Brayan Ayala Fernández | jorgeayaladev | — | L | C | — |
-| Johan Yonel León Morales | TheCap213 | — | — | L | L |
-| Richard Enrique Lozano León | AikoLz | L | — | — | C |
-| Ghiou Justinn Mauricio Silva | Justinn2006 | — | — | C* | — |
-| Edgar Alexander Mauricio Montes Zamora | Zenkit0 | — | C* | — | — |
+| Jorge Brayan Ayala Fernández | jorgeayaladev | - | L | C | - |
+| Johan Yonel León Morales | TheCap213 | - | - | L | L |
+| Richard Enrique Lozano León | AikoLz | L | - | - | C |
+| Ghiou Justinn Mauricio Silva | Justinn2006 | - | - | C* | - |
+| Edgar Alexander Mauricio Montes Zamora | Zenkit0 | - | C* | - | - |
 
 </div>
 
@@ -55,7 +55,7 @@ Todas las horas de esta tabla son estimaciones retrospectivas para planificació
 | User Story ID | Title | Task ID | Title / Description | Estimation (Hours) | Assigned To | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | US30 | Consultar presentación de ANITEC | T01 | Implementar y publicar la landing page. | 6 | Richard | Publicación acreditada |
-| US30 | Consultar presentación de ANITEC | T02 | Documentar navegación, enlaces y adaptación móvil. | 4 | Johan | Evidencia documentada |
+| US30 | Consultar presentación de ANITEC | T02 | Documentar navegación, enlaces y adaptación móvil. | 4 | Johan | Evidencia histórica. QA TB2 en 4.2.1.5 |
 | US25 | Registrar cuenta | T03 | Implementar registro de cuenta. T03 también abarcaba US26. | 6 | Jorge | Código disponible |
 | US26 | Verificar correo electrónico | S1-R16 | Separar verificación de correo y sus escenarios de revisión. | 6 | Jorge (propuesta) | Validación por acreditar |
 | US27 | Iniciar sesión | T04 | Implementar inicio de sesión. T04 también abarcaba US28. | 5 | Jorge | Inicio comprobado |
@@ -188,6 +188,27 @@ La solicitud sin autenticación fue rechazada con una respuesta 401.
 ![BE05 - Rechazo de una consulta sin autenticación](../../assets/images/capitulo-4/sprint-1/backend/backend-access-denied-test.png)
 
 La evidencia BE06 se presenta en el apartado 4.2.1.8. Estas pruebas comprueban las operaciones indicadas y no incluyen la integración con la aplicación móvil.
+
+###### Revisión TB2 de la landing pública
+
+El 2 de diciembre de 2026, Richard Lozano verificó la landing de ANITEC en Chrome de escritorio y registró vistas desde un celular. En la revisión documental se confirmó HTTP 200, contenido en español y las anclas principales.
+
+| Caso | Estado | Alcance observado |
+| --- | --- | --- |
+| LD-01 | Aprobado | Carga inicial y recursos principales visibles. |
+| LD-02 | Parcial | Inicio y Sobre ANITEC visibles en móvil. Quedan por comprobar las dimensiones efectivas, el desplazamiento y el menú. |
+| LD-03 | Pendiente | Sin ejecución en tablet acreditada. |
+| LD-04 | Fallido | Las anclas verificadas funcionan. Contacto muestra indisponibilidad y no se observó control de descarga. |
+| LD-05 | Fallido | La página abre en español y carece de selector visible. La sesión original no acredita el idioma de Chrome. |
+| LD-06 | Aprobado en alcance limitado | Foco en el enlace de salto y el logotipo, y activación del salto con teclado. |
+
+<figure style="text-align:center;">
+  <img src="../../assets/images/capitulo-4/tb2/landing-distribution/landing-mobile-about.webp" alt="Inicio de ANITEC en móvil" style="display:inline-block;width:auto;height:77mm;margin:0 2mm;" />
+  <img src="../../assets/images/capitulo-4/tb2/landing-distribution/landing-mobile-home.webp" alt="Sección Sobre ANITEC en móvil" style="display:inline-block;width:auto;height:77mm;margin:0 2mm;" />
+  <figcaption>Landing de ANITEC en móvil. Izquierda, inicio. Derecha, Sobre ANITEC. Capturas de Richard Lozano, 02/12/2026.</figcaption>
+</figure>
+
+[Registro de Richard](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/14871b71ce7a6dc1b60b31661d458a5d13dfd852/docs/evidence/tb2/landing-distribution/README.md).
 
 ##### 4.2.1.6. Execution Evidence for Sprint Review
 
