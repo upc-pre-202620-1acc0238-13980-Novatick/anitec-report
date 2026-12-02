@@ -306,4 +306,49 @@ Durante las pruebas funcionales se obtuvieron capturas de las interfaces de aute
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Not Run.
+## 5. Matriz de resultados de pruebas
+
+| ID | US o alcance | Acción | Resultado esperado | Resultado obtenido | Estado | Evidencia |
+| --- | --- | --- | --- | --- | --- | --- |
+| KQ-01 | Autenticación | Acceder con ambos perfiles | Autenticación y acceso correctos | Acceso a ambos perfiles; registro y OTP no verificados completamente | Blocked | KQ-01 |
+| KQ-02 | Inventario | Registrar y editar animal | Datos registrados y persistentes | Registro y edición documentados; persistencia pendiente de confirmación | Blocked | KQ-02 |
+| KQ-03 | US06 | Registrar observación | Observación disponible | Observación registrada y consultable | Pass | KQ-03 |
+| KQ-04 | US14-US17 | Vincular perfiles | Acceso al inventario autorizado | Vinculación y consulta del inventario | Pass | KQ-04 |
+| KQ-05 | US07-US08 | Programar visita | Visita disponible en ambos perfiles | Visita consultable; reprogramación no verificada | Blocked | KQ-05 |
+| KQ-06 | US09 | Registrar atención | Atención disponible | Atención registrada y consultable | Pass | KQ-06 |
+| KQ-07 | US10-US11 | Registrar tratamiento y vacuna | Información clínica disponible | Tratamiento y vacuna registrados | Pass | KQ-07 |
+| KQ-08 | US12 | Registrar seguimiento | Seguimiento asociado a atención | Opción no identificada | Blocked | Registro textual |
+| KQ-09 | US19-US21 | Crear, editar y consultar indicaciones | Operaciones disponibles | Registro y consulta correctos; edición no disponible | Fail | KQ-09 |
+| KQ-10 | US13 | Consultar historial | Información consistente entre perfiles | Historial disponible en ambos perfiles | Pass | KQ-10 |
+| KQ-11 | US18 | Revocar acceso con sesión activa | Acceso revocado sin cerrar sesión | Prueba simultánea pendiente | Not Run | Registro textual |
+| KQ-12 | US05 | Dar de baja un animal | Cambio de estado y filtrado correcto | Animal inactivo y filtros operativos | Pass | KQ-12 |
+| KQ-13 | QA-001/002 | Revisar formularios | Campos utilizables y sin desbordes | Validación visual incompleta | Blocked | KQ-13 |
+| KQ-14 | QA-003/004/006 | Aplicar filtros y navegar | Navegación y filtros correctos | Filtros y controles de retroceso operativos | Pass | KQ-14 |
+| KQ-15 | Accesibilidad | Cambiar idioma y tamaño de texto | Configuración disponible y legible | Cambio de idioma no disponible; fuente ampliada no evaluada | Blocked | KQ-15 |
+| KQ-16 | Figma | Comparar interfaces | Diferencias visuales identificadas | Comparación pendiente | Not Run | Registro textual |
+
+## 6. Resumen de resultados
+
+| Estado | Cantidad |
+| --- | ---: |
+| Pass | 7 |
+| Fail | 1 |
+| Blocked | 6 |
+| Not Run | 2 |
+| Total | 16 |
+
+Las pruebas realizadas permitieron verificar funcionalidades de gestión ganadera, vinculación veterinaria, programación de visitas y registro de información clínica desde un dispositivo físico Android.
+
+Los resultados corresponden a pruebas manuales y no constituyen una certificación integral de todas las funcionalidades de la aplicación.
+
+## 7. Limitaciones y pruebas pendientes
+
+- Validación completa del registro y verificación OTP.
+- Confirmación de persistencia de los datos editados.
+- Verificación de la reprogramación de visitas.
+- Registro de seguimientos clínicos.
+- Edición de indicaciones veterinarias existentes.
+- Revocación de acceso veterinario manteniendo la sesión activa.
+- Validación completa de formularios y accesibilidad.
+- Comparación de interfaces con los prototipos Figma.
 
