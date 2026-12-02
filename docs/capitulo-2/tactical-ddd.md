@@ -270,7 +270,7 @@ Planes, suscripciones y pagos de prueba se gestionan en el backend. Los cambios 
 | `subscriptions_plans` | `id uuid`, `name character varying(50)`, `profile character varying(20)`, `plan_type character varying(20)`, `price numeric(10,2)` | `PK (id)`; CHECK: `subscriptions_plans_plan_type_check`, `subscriptions_plans_profile_check` |
 | `subscriptions_subscriptions` | `id uuid`, `account_id uuid`, `profile character varying(20)`, `plan_id uuid`, `plan_type character varying(20)` | `UNIQUE (account_id)`; `PK (id)`; `FK (plan_id) → subscriptions_plans(id)`; CHECK: `subscriptions_subscriptions_plan_type_check`, `subscriptions_subscriptions_profile_check`, `subscriptions_subscriptions_status_check` |
 
-<figure class="database-figure">
+<figure class="database-medium">
   <img src="../../assets/images/database/v20/v20-subscriptions.svg" alt="Diagrama PostgreSQL V20 de Subscriptions" />
   <figcaption><strong>Subscriptions · PostgreSQL V20.</strong> 3 tablas y 2 FK. El pago conserva el identificador lógico del plan. La suscripción lo vincula mediante FK.</figcaption>
 </figure>

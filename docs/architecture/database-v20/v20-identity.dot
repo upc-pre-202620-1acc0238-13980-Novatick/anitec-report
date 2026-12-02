@@ -15,7 +15,7 @@ digraph schema {
   identity_accounts -> identity_password_recovery [dir=forward, arrowhead=vee, arrowsize=0.5, label="account_id → id\n1 / 0..1\nON DELETE CASCADE"];
   identity_accounts -> identity_refresh_tokens [dir=forward, arrowhead=vee, arrowsize=0.5, label="account_id → id\n1 / 0..*\nON DELETE CASCADE"];
   identity_sessions -> identity_session_tokens [dir=forward, arrowhead=vee, arrowsize=0.5, label="session_id → id\n1 / 0..*\nON DELETE CASCADE", constraint=false];
-  identity_session_tokens -> identity_session_tokens [dir=forward, arrowhead=vee, arrowsize=0.5, label="session_id, successor_digest → session_id, token_digest\n0..1 / 0..1", constraint=false];
+  identity_session_tokens -> identity_session_tokens [dir=forward, arrowhead=vee, arrowsize=0.5, label="(session_id, successor_digest)\n→ (session_id, token_digest)\n0..1 / 0..1", constraint=false];
   identity_accounts -> identity_sessions [dir=forward, arrowhead=vee, arrowsize=0.5, label="account_id → id\n1 / 0..*\nON DELETE CASCADE"];
   { rank=same; identity_email_delivery_gate; identity_accounts; identity_email_outbox; }
   identity_email_delivery_gate -> identity_accounts -> identity_email_outbox [style=invis, weight=100];

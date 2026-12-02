@@ -377,6 +377,52 @@ jobs:
             color: #334155;
           }
 
+          @page sprint-backlog {
+            size: A4 landscape;
+            margin: 12mm 14mm;
+          }
+
+          .sprint-backlog {
+            page: sprint-backlog;
+            break-after: page;
+          }
+
+          .sprint-backlog table {
+            table-layout: fixed;
+            font-size: 9pt;
+          }
+
+          .sprint-roster table {
+            font-size: 9pt;
+          }
+
+          .sprint-roster th:first-child { width: 29%; }
+          .sprint-roster th:nth-child(2) { width: 17%; }
+
+          .sprint-backlog thead {
+            display: table-header-group;
+          }
+
+          .sprint-backlog tr,
+          .sprint-roster tr {
+            break-inside: avoid;
+          }
+
+          .sprint-backlog th,
+          .sprint-backlog td {
+            box-sizing: border-box;
+            padding: 3px 5px;
+            vertical-align: top;
+          }
+
+          .sprint-backlog th:nth-child(1) { width: 8%; }
+          .sprint-backlog th:nth-child(2) { width: 16%; }
+          .sprint-backlog th:nth-child(3) { width: 8%; }
+          .sprint-backlog th:nth-child(4) { width: 28%; }
+          .sprint-backlog th:nth-child(5) { width: 8%; }
+          .sprint-backlog th:nth-child(6) { width: 11%; }
+          .sprint-backlog th:nth-child(7) { width: 14%; }
+
           @page database {
             size: A3 landscape;
             margin: 14mm 16mm;
