@@ -265,9 +265,9 @@ Se evaluaron los filtros disponibles en el inventario de animales y la navegaci�
 
 **Figura KQ-14.1.** Aplicación de filtros sobre el inventario de animales.
 
-![KQ-14. Navegación de la aplicación](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-14-navigation.png)
+![KQ-14. Filtros del perfil veterinario](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-14-vet-filters.png)
 
-**Figura KQ-14.2.** Interfaz utilizada durante las pruebas de navegación.
+**Figura KQ-14.2.** Aplicación de filtros del inventario desde el perfil veterinario.
 
 **Resultado observado:** Los filtros permiten consultar los animales según los criterios disponibles. Asimismo, se comprobó el funcionamiento de la navegación mediante los controles de retroceso de la aplicación y del sistema Android en ambos perfiles.
 
@@ -282,6 +282,10 @@ Se evaluaron los filtros disponibles en el inventario de animales y la navegaci�
 
 Se revisaron las opciones de configuración disponibles dentro de la aplicación móvil para identificar funcionalidades relacionadas con el idioma y la accesibilidad visual.
 
+![KQ-15. Configuración de la cuenta](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-15-account-limitation.png)
+
+**Figura KQ-15.** Pantalla de configuración de la cuenta desde el perfil veterinario, donde no se identificó una opción para cambiar el idioma de la aplicación.
+
 **Resultado observado:** No se identificó una opción funcional para cambiar el idioma de la aplicación desde la configuración del perfil.
 
 **Limitación:** No se completó la prueba de cambio de idioma ni la validación de formularios con un tamaño de fuente ampliado desde la configuración de Android.
@@ -289,5 +293,4 @@ Se revisaron las opciones de configuración disponibles dentro de la aplicación
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Blocked.
-
 
