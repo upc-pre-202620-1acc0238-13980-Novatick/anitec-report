@@ -158,6 +158,67 @@ Las tres figuras proceden del paquete QA Kotlin v1.0.3 conservado para el TF. En
 **QA-03.** Android, pantalla común (QA-007, restauración de sesión relacionada con US27). El estado de error de red controlado muestra la acción Reintentar.
 
 
+### Pruebas de conectividad Android (Kotlin)
+
+Se realizaron pruebas de conectividad sobre la aplicación móvil ANITEC para observar su comportamiento ante diferentes condiciones de red. Los escenarios contemplaron una conexión estable, interrupciones durante la interacción, ausencia de conectividad y recuperación del servicio. Las evidencias corresponden a ejecuciones manuales realizadas en un dispositivo Android con datos de prueba autorizados.
+
+**CQ-01. Conexión estable**
+
+Se verificó el acceso a la aplicación y la consulta del inventario y la ficha de un animal mediante una conexión Wi-Fi estable.
+
+**Figura CQ-01.** Consulta del inventario y ficha del animal con conexión estable.
+
+![CQ-01. Conexión estable](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-01-stable.png)
+
+**CQ-02. Interrupción y recuperación de conexión**
+
+Se interrumpió manualmente la conectividad mientras la aplicación permanecía abierta y se observó su comportamiento durante el intento de actualización. Posteriormente, se restableció la conexión para comprobar la recuperación.
+
+**Figura CQ-02.** Estado de la aplicación durante la interrupción de conectividad. 
+
+![CQ-02. Interrupción de conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-02-interrupted.png)
+
+**Figura CQ-02-A.** Estado de la aplicación después de restablecer la conexión. 
+
+![CQ-02. Recuperación de conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-02-recovered.png)
+
+
+
+**CQ-03. Modo avión**
+
+Se activó el modo avión y se verificó el comportamiento de la aplicación al intentar consultar la información de un animal sin conexión a internet.
+
+**Figura CQ-03.** Consulta de información con el dispositivo en modo avión. 
+
+![CQ-03. Modo avión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-03-airplane.png)
+
+
+**CQ-04. Inicio de la aplicación sin conexión**
+
+Con el modo avión activado, se cerró completamente la aplicación y se volvió a iniciar para observar el comportamiento de la sesión y la disponibilidad de información.
+
+**Figura CQ-04.** Inicio de ANITEC sin conectividad disponible.
+
+![CQ-04. Inicio sin conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-04-cold-start.png)
+
+
+**CQ-05. Recuperación de conexión**
+
+Se restableció la conectividad del dispositivo y se comprobó si la aplicación permitía reintentar la operación y recuperar el acceso al inventario y al perfil.
+
+**Figura CQ-05.** Reintento de conexión desde la aplicación. 
+
+![CQ-05. Reintento](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-05-retry.png)
+
+
+**Figura CQ-05-A.** Estado del inventario y perfil después de restablecer la conectividad. 
+
+![CQ-05. Información restaurada](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-05-restored.png)
+
+
+
+
+
 ###### Cliente Flutter
 
 Los recorridos Android de la sección se realizaron con Kotlin. La versión y el entorno constan en cada caso.
