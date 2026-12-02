@@ -70,3 +70,17 @@ Se evaluó el recorrido de gestión del inventario desde el perfil ganadero, con
 **KQ-02B.** Perfil ganadero, 02/12/2026, Kotlin v1.0.3. Consulta de la información del animal después de realizar la actualización de sus datos.
 
 **Resultado observado:** Registro y actualización de información del animal documentados mediante las capturas del recorrido.
+### KQ-03. Registro de observaciones del animal
+
+**Historia de usuario:** US06.
+
+Se realizó el registro de una observación sobre el estado del animal de prueba desde el perfil ganadero, describiendo una situación relacionada con su alimentación y comportamiento.
+
+![KQ-03. Observación registrada](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-03-observation.png)
+
+**KQ-03.** Perfil ganadero, 02/12/2026, Kotlin v1.0.3. La captura documenta la observación registrada para el animal de prueba, relacionada con la disminución del apetito y la solicitud de una revisión veterinaria.
+
+**Resultado observado:** La observación registrada se encuentra disponible para su consulta en la ficha del animal.
+
+**Estado:** Pass.
+
