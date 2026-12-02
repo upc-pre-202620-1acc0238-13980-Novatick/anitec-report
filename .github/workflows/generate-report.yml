@@ -377,6 +377,26 @@ jobs:
             color: #334155;
           }
 
+          .report-device-qa table { table-layout: fixed; }
+          .report-device-qa tr { break-inside: avoid; }
+          .report-device-qa th:nth-child(1) { width: 19%; }
+          .report-device-qa th:nth-child(2) { width: 23%; }
+
+          .report-version-history table {
+            table-layout: fixed;
+            font-size: 10pt;
+          }
+
+          .report-version-history th,
+          .report-version-history td {
+            box-sizing: border-box;
+            padding: 4px 5px;
+          }
+
+          .report-version-history th:nth-child(1) { width: 12%; }
+          .report-version-history th:nth-child(2) { width: 16%; }
+          .report-version-history th:nth-child(3) { width: 22%; }
+
           @page sprint-backlog {
             size: A4 landscape;
             margin: 12mm 14mm;

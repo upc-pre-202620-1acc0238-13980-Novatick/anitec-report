@@ -171,6 +171,8 @@ Ghiou Justinn Mauricio Silva probó ambos perfiles el 2 de diciembre de 2026 en 
 
 La matriz del responsable registra **10 casos aprobados, 1 fallido, 3 bloqueados y 2 pendientes**. Corresponde a QA manual interno.
 
+<div class="report-device-qa">
+
 | Casos | Resultado | Alcance y límites |
 | --- | --- | --- |
 | KQ-01 a KQ-04 | Aprobados | Acceso de ambos perfiles, edición del inventario, observación y vínculo activo. El ingreso del OTP y la reapertura de la ficha se completan con el registro del responsable. |
@@ -181,6 +183,8 @@ La matriz del responsable registra **10 casos aprobados, 1 fallido, 3 bloqueados
 | KQ-11 · US18 | Pendiente | Se comprobó el vínculo inicial. Falta el recorrido de revocación, denegación posterior y continuidad de la sesión veterinaria. |
 | KQ-12 y KQ-14 | Aprobados en alcance probado | Baja, filtros y controles de retroceso observados. Falta comprobar el gesto predictivo en el dispositivo. |
 | KQ-15 y KQ-16 | Idioma y accesibilidad bloqueados. Figma pendiente | No se identificó selector interno. Hay recursos en inglés. Quedaron sin ejecutar el cambio desde Ajustes de Android, la fuente ampliada y la comparación con Figma. |
+
+</div>
 
 La API exige un horario futuro para visitas y controles y acepta fecha actual o anterior para atención, tratamiento y vacunación. Si una solicitud incumple esas reglas o carece de vínculo válido, el rechazo esperado acredita el control correspondiente cuando se captura la ejecución. [Matriz y capturas de Justinn](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/c1b67f1452e0c0552200c19d89699f0451cd938b/docs/evidence/tb2/kotlin-device-qa/README.md) · [OpenAPI Backend v1.0.1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/docs/api/openapi.yaml) · [Cliente REST Kotlin v1.0.3](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/app/src/main/java/pe/novatick/anitec/features/linking/infrastructure/LinkingApi.kt).
 
