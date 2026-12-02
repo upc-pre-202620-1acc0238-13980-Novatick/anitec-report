@@ -83,4 +83,26 @@ Se realizó el registro de una observación sobre el estado del animal de prueba
 **Resultado observado:** La observación registrada se encuentra disponible para su consulta en la ficha del animal.
 
 **Estado:** Pass.
+### KQ-04. Vinculación entre ganadero y veterinario
+
+**Historias de usuario:** US14, US15, US16 y US17.
+
+Se evaluó el proceso de vinculación entre los perfiles ganadero y veterinario mediante el envío y la aceptación de una invitación, permitiendo posteriormente la consulta del inventario ganadero autorizado.
+
+![KQ-04. Invitación de vinculación](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-04-invitation.png)
+
+**Figura KQ-04.1.** Envío de invitación desde el perfil ganadero.
+
+![KQ-04. Vinculación aceptada](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-04-accepted.png)
+
+**Figura KQ-04.2.** Vinculación entre los perfiles de prueba.
+
+![KQ-04. Inventario autorizado](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-04-inventory.png)
+
+**Figura KQ-04.3.** Consulta del inventario desde el perfil veterinario.
+
+**Resultado observado:** El veterinario vinculado puede consultar los animales del ganadero de prueba.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
 
