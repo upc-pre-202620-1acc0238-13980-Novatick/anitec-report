@@ -10,7 +10,7 @@ Desde la carpeta donde se guardó la APK, ejecutar en PowerShell:
 Get-FileHash -Algorithm SHA256 .\ANITEC-v1.0.3.apk
 ```
 
-Comparar contra la huella publicada en el README de la etiqueta v1.0.3: `2DCB0D14973CA5E0B9EAF347F84D02E065C4C6BBE5B7C85051FD1D6617CB1690`. La verificación del archivo requiere disponer de la APK firmada. Si la huella difiere, solicitar una copia al responsable del paquete.
+Comparar contra la huella publicada en el README de la etiqueta v1.0.3: `2DCB0D14973CA5E0B9EAF347F84D02E065C4C6BBE5B7C85051FD1D6617CB1690`. El archivo adjunto se verificó el 2 de diciembre de 2026. Su huella coincidió con la oficial y el manifiesto confirmó el paquete, la versión y el requisito de API 24. Si la huella difiere, solicitar una copia al responsable del paquete.
 
 ## Instalar y comprobar la apertura
 
