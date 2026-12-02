@@ -221,5 +221,22 @@ El caso de prueba contempla la revocación del acceso del veterinario al inventa
 **Fecha de referencia:** 02/12/2026.
 
 **Estado:** Not Run.
+### KQ-12. Baja de animales del inventario
+
+**Historia de usuario:** US05.
+
+Se registró un segundo animal de prueba identificado como QA-JUSTINN-ANIMAL-B para evaluar el proceso de baja y la actualización de su estado dentro del inventario ganadero.
+
+![KQ-12. Animal dado de baja](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-12-deactivated.png)
+
+**Figura KQ-12.** Visualización del animal de prueba después de ejecutar el proceso de baja.
+
+**Resultado observado:** El animal cambió correctamente al estado inactivo. Los filtros del inventario permiten diferenciar los animales activos e inactivos sin eliminar el registro del animal dado de baja.
+
+**Limitación:** No se verificó de manera independiente la conservación de un historial clínico previo para este animal.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Pass para el cambio de estado y filtrado.
 
 
