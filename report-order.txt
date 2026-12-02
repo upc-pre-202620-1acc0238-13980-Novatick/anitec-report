@@ -27,3 +27,4 @@ docs/cierre/conclusiones.md
 docs/cierre/glosario.md
 docs/cierre/bibliografia.md
 docs/anexos/README.md
+docs/anexos/tb2-evidencias.md

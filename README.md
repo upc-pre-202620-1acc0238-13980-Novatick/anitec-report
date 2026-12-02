@@ -62,6 +62,8 @@
 
 ## Registro de Versiones del Informe
 
+<div class="report-version-history">
+
 | Versión | Fecha      | Autor(es)       | Descripción de la modificación                                                                                                                                                |
 | ------- | ---------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 0.1     | 04/09/2026 | Equipo NOVATICK | Creación de la estructura inicial del informe y definición de la propuesta ANITEC.                                                                                            |
@@ -74,6 +76,10 @@
 | 0.8 | 02/12/2026 | Equipo NOVATICK | Adecuación del informe para TB2 Release Review y documentación del Sprint 3. |
 | 0.9 | 02/12/2026 | Equipo NOVATICK | Incorporación del diseño relacional general y por Bounded Context, verificado con PostgreSQL V20, y correcciones de redacción del capítulo I. |
 | 0.10 | 02/12/2026 | Equipo NOVATICK | Consolidación de Sprint Backlogs y contribuciones TB2. Verificación del cliente Flutter inicial y del binario Kotlin v1.0.3. |
+| 0.11 | 02/12/2026 | Equipo NOVATICK | Evidencia de landing, distribución interna de Kotlin y pruebas funcionales en dispositivo físico. |
+| 0.12 | 02/12/2026 | Equipo NOVATICK | Casos LD, FD y KQ, capturas de ejecución, guía completa de distribución Kotlin y auditoría de enlaces TB2. |
+
+</div>
 
 ## Project Report Collaboration Insights
 
@@ -119,8 +125,8 @@ El Sprint 3 reúne evidencia clínica, QA y distribución. La colaboración del 
 | --- | --- | --- |
 | Jorge Brayan Ayala Fernández | Backlog y Flutter inicial. [03a1f91](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-flutter/commit/03a1f911c41f772e3584111143e637c9301ad300). | QA REST, autorización, revocación, aislamiento y acceso público. |
 | Johan Yonel León Morales | Consolidación técnica y documental. [c189291](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c189291). | Coordinación, integración, revisión de PR e informe. |
-| Richard Enrique Lozano León | Casos y servicios del Sprint 2. [c7cb511](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c7cb511). | Landing, distribución y guía de instalación. |
-| Ghiou Justinn Mauricio Silva | Portada y generación de PDF. [ff9b6dc](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ff9b6dc). | QA funcional y visual de Kotlin en dispositivo. |
+| Richard Enrique Lozano León | QA de landing, distribución interna y guía de instalación. [PR #44](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/44). | Landing, distribución y guía de instalación. |
+| Ghiou Justinn Mauricio Silva | QA funcional de Kotlin en dispositivo y documentación de resultados. [PR #46](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/46). | QA funcional y visual de Kotlin en dispositivo. |
 | Edgar Alexander Mauricio Montes Zamora | Capturas e integración documental. [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094). | UXPressia y pruebas de conectividad. |
 
 Las secciones 4.2.3.2 y 4.2.3.9 precisan los roles y las fuentes.
@@ -222,3 +228,5 @@ Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una ra
 - [Glosario](docs/cierre/glosario.md)
 - [Bibliografía](docs/cierre/bibliografia.md)
 - [Anexos](docs/anexos/README.md)
+  - [Anexo 6. Casos LD de landing y distribución Kotlin](#tb2-ld)
+  - [Anexo 7. Ejecución de pruebas KQ en dispositivo físico](#tb2-kq)

@@ -28,11 +28,11 @@ La matriz reúne las responsabilidades asignadas para la revisión del TB2. L id
 
 | Team Member | GitHub Username | Arquitectura y release | QA REST | Landing y distribución | Kotlin en dispositivo | UXPressia y conectividad | Flutter |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Jorge Brayan Ayala Fernández | jorgeayaladev | — | L | — | — | — | L |
-| Johan Yonel León Morales | TheCap213 | L | C | C | C | — | C |
-| Richard Enrique Lozano León | AikoLz | C | — | L | — | — | — |
-| Ghiou Justinn Mauricio Silva | Justinn2006 | — | — | — | L | C | — |
-| Edgar Alexander Mauricio Montes Zamora | Zenkit0 | — | — | — | C | L | — |
+| Jorge Brayan Ayala Fernández | jorgeayaladev | - | L | - | - | - | L |
+| Johan Yonel León Morales | TheCap213 | L | C | C | C | - | C |
+| Richard Enrique Lozano León | AikoLz | C | - | L | - | - | - |
+| Ghiou Justinn Mauricio Silva | Justinn2006 | - | - | - | L | C | - |
+| Edgar Alexander Mauricio Montes Zamora | Zenkit0 | - | - | - | C | L | - |
 
 </div>
 
@@ -58,26 +58,26 @@ Todas las horas de esta tabla son estimaciones retrospectivas para planificació
 | --- | --- | --- | --- | --- | --- | --- |
 | US09 | Registrar atención veterinaria | S3-R01 | Persistir atención y vincularla a una visita cuando corresponda. | 8 | Johan | Backend acreditado |
 | US09 | Registrar atención veterinaria | S3-R02 | Integrar el registro y la apertura desde la visita en Kotlin. | 8 | Johan | Caso de laboratorio acreditado |
-| US09 | Registrar atención veterinaria | S3-R03 | Validar el recorrido veterinario de registro desde la APK. | 6 | Justinn (cierre TB2) | Asignada |
+| US09 | Registrar atención veterinaria | S3-R03 | Validar el recorrido veterinario de registro desde la APK. | 6 | Justinn (cierre TB2) | Registro observado (KQ-06) |
 | US10 | Registrar tratamiento realizado | S3-R04 | Persistir tratamiento y controlar fecha y vínculo. | 6 | Johan | Contrato y regresión acreditados |
-| US10 | Registrar tratamiento realizado | S3-R05 | Contrastar registro de tratamiento y su lectura en la APK. | 5 | Justinn (cierre TB2) | Asignada |
+| US10 | Registrar tratamiento realizado | S3-R05 | Contrastar registro de tratamiento y su lectura en la APK. | 5 | Justinn (cierre TB2) | Tratamiento observado (KQ-07/10) |
 | US11 | Registrar vacunación aplicada | S3-R06 | Persistir vacunación aplicada y comprobar restricciones de entrada. | 6 | Johan | Contrato y regresión acreditados |
-| US11 | Registrar vacunación aplicada | S3-R07 | Revisar pantalla y resultado de una vacuna en dispositivo. | 5 | Justinn (cierre TB2) | Asignada |
+| US11 | Registrar vacunación aplicada | S3-R07 | Revisar pantalla y resultado de una vacuna en dispositivo. | 5 | Justinn (cierre TB2) | Vacuna observada (KQ-07/10) |
 | US12 | Programar control veterinario | S3-R08 | Crear control desde atención y exponerlo en agenda. | 6 | Johan | Integración Backend acreditada |
 | US12 | Programar control veterinario | S3-R09 | Contrastar los permisos de programación y la consulta de agenda por API. | 5 | Jorge (cierre TB2) | Asignada |
 | US13 | Consultar historial veterinario del animal | S3-R10 | Implementar historial y detalle en el ámbito autorizado. | 8 | Johan | Lecturas de laboratorio acreditadas |
 | US13 | Consultar historial veterinario del animal | S3-R11 | Revisar la denegación en historial tras revocar y el aislamiento. | 6 | Jorge (cierre TB2) | CI previo cubre revocación |
-| US13 | Consultar historial veterinario del animal | S3-R12 | Contrastar historial y detalle en las pantallas de ambos perfiles. | 6 | Justinn (cierre TB2) | Asignada |
+| US13 | Consultar historial veterinario del animal | S3-R12 | Contrastar historial y detalle en las pantallas de ambos perfiles. | 6 | Justinn (cierre TB2) | Ambos perfiles observados (KQ-10) |
 | US19 | Registrar indicaciones de cuidado | S3-R13 | Registrar indicación asociada a la atención y verificar persistencia. | 6 | Johan | Backend acreditado |
-| US19 | Registrar indicaciones de cuidado | S3-R14 | Revisar captura y recuperación de una indicación en el recorrido móvil. | 5 | Justinn (cierre TB2) | Compose previo cubre interfaz |
+| US19 | Registrar indicaciones de cuidado | S3-R14 | Revisar captura y recuperación de una indicación en el recorrido móvil. | 5 | Justinn (cierre TB2) | Creación y consulta (KQ-09) |
 | US20 | Modificar indicaciones de cuidado | S3-R15 | Actualizar indicación por autor y conservar su trazabilidad. | 6 | Johan | Backend acreditado |
-| US20 | Modificar indicaciones de cuidado | S3-R16 | Contrastar edición de indicación y su lectura por el ganadero. | 5 | Justinn (cierre TB2) | Asignada |
+| US20 | Modificar indicaciones de cuidado | S3-R16 | Contrastar edición de indicación y su lectura por el ganadero. | 5 | Justinn (cierre TB2) | Fallido en Android (KQ-09) |
 | US21 | Consultar indicaciones de cuidado | S3-R17 | Exponer indicaciones por animal y recuperar las recientes. | 6 | Johan | Contrato y prueba JVM acreditados |
 | US21 | Consultar indicaciones de cuidado | S3-R18 | Revisar recuperación de sesión y mensajes al volver a conectar. | 5 | Edgar (cierre TB2) | Asignada |
 | SP01 | Validar integración de pagos y suscripciones | S3-R19 | Delimitar proveedor, modo de prueba y condiciones de publicación. | 5 | Sin registro histórico | Sin cierre registrado |
 | SP01 | Validar integración de pagos y suscripciones | S3-R20 | Contrastar el caso simulado y los criterios de integración de pagos. | 4 | Sin registro histórico | Simulación disponible |
 | Transversal | Trabajo del incremento | S3-R21 | Consolidar enlaces de pruebas, versión y alcance por canal. | 6 | Johan | Evidencia documental acreditada |
-| Transversal | Trabajo del incremento | S3-R22 | Contrastar la distribución e identificar la APK en la guía de instalación. | 5 | Richard (cierre TB2) | Asignada |
+| Transversal | Trabajo del incremento | S3-R22 | Contrastar la distribución e identificar la APK en la guía de instalación. | 5 | Richard (cierre TB2) | Distribución interna documentada |
 | Transversal | Trabajo del incremento | S3-R23 | Revisar la integración del cliente Flutter inicial para preparar su estabilización. | 6 | Johan (cierre TB2) | Asignada |
 
 </div>
@@ -92,6 +92,7 @@ De los **31 puntos planificados**, las ocho historias funcionales (28 puntos) ti
 | Backend | main · v1.0.1 | [ec8bafc](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/ec8bafc) | Cierra contratos clínicos y reprogramación del release académico. | 01/12/2026 |
 | Backend | main · v1.0.1 | [87444a8](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/87444a8) | Contrasta las migraciones efectivas hasta V20. | 01/12/2026 |
 | Backend | main · v1.0.1 | [19e9bf5](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/19e9bf5) | Mejora los correos transaccionales de verificación e invitación. | 01/12/2026 |
+| Informe | develop · TB2 | [PR #44](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/44) · [PR #46](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/46) | Richard Lozano documentó landing y distribución. Ghiou Justinn Mauricio registró QA manual en dispositivo. | 02/12/2026 |
 | Android | main · v1.0.3 | [PR 19](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/pull/19) | Consolida la consistencia visual del recorrido de visitas. | 01/12/2026 |
 | Android | main · v1.0.3 | [6c1f243](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/6c1f243) y [8d48d69](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/8d48d69) | Estabilización posterior al incremento: QA dirigido, navegación y selector de hora. | 01/12/2026 |
 
@@ -118,6 +119,33 @@ Fechas en hora de Lima. Los conteos se atribuyen al SHA y al alcance de cada eje
 ###### Cliente Flutter
 
 Las ejecuciones acreditadas en esta sección corresponden a Backend y Kotlin. El repositorio Flutter aporta evidencia de código fuente inicial.
+
+La revisión manual de Justinn aportó comprobaciones en un segundo dispositivo. El selector de hora y los filtros se observaron en el recorrido. La prueba de alineación OTP de QA-001, los límites de hora de QA-002 y el gesto predictivo de QA-006 no se acreditaron en esa ejecución. La matriz siguiente presenta los resultados manuales. El [Anexo 7](#tb2-kq) contiene la ejecución detallada.
+
+<div id="tb2-kq-matriz"></div>
+
+###### Suite manual de Kotlin en dispositivo físico
+
+El 2 de diciembre de 2026 se registraron 10 casos aprobados, uno fallido, tres bloqueados y dos sin ejecutar. El alcance por criterio y las observaciones constan por caso. El [Anexo 7 de ejecución KQ](#tb2-kq) presenta precondiciones, procedimiento, capturas y límites.
+
+| Caso | Historia o criterio | Resultado observado | Estado |
+| --- | --- | --- | --- |
+| [KQ-01](#tb2-kq-01) | US25, US26 y US27 | Correo OTP recibido, verificación confirmada y acceso correcto | Aprobado |
+| [KQ-02](#tb2-kq-02) | US01, US02, US03 y US04 | Registro, edición y permanencia de los datos confirmados | Aprobado |
+| [KQ-03](#tb2-kq-03) | US06 | Observación registrada y consultable | Aprobado |
+| [KQ-04](#tb2-kq-04) | US14, US15, US16 y US17 | Vinculación y consulta del inventario | Aprobado |
+| [KQ-05](#tb2-kq-05) | US07 y US08 | Visita consultable y reprogramación confirmada | Aprobado |
+| [KQ-06](#tb2-kq-06) | US09 | Atención registrada y consultable | Aprobado |
+| [KQ-07](#tb2-kq-07) | US10 y US11 | Tratamiento y vacuna registrados | Aprobado |
+| [KQ-08](#tb2-kq-08) | US12 | Opción no identificada | Bloqueado |
+| [KQ-09](#tb2-kq-09) | US19, US20 y US21 | Registro y consulta correctos. edición no disponible | Fallido |
+| [KQ-10](#tb2-kq-10) | US13 | Historial disponible en ambos perfiles | Aprobado |
+| [KQ-11](#tb2-kq-11) | US18 | Prueba simultánea pendiente | Sin ejecutar |
+| [KQ-12](#tb2-kq-12) | US05 | Animal inactivo y filtros operativos | Aprobado |
+| [KQ-13](#tb2-kq-13) | QA-001 y QA-002 | Horario validado. alineación visual OTP pendiente | Bloqueado |
+| [KQ-14](#tb2-kq-14) | QA-003, QA-004 y QA-006 | Filtros y controles de retroceso operativos | Aprobado |
+| [KQ-15](#tb2-kq-15) | Idioma y accesibilidad visual | Cambio de idioma no disponible. fuente ampliada no evaluada | Bloqueado |
+| [KQ-16](#tb2-kq-16) | Comparación con Figma | Comparación pendiente | Sin ejecutar |
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -223,6 +251,12 @@ Se restableció la conectividad del dispositivo y se comprobó si la aplicación
 
 Los recorridos Android de la sección se realizaron con Kotlin. La versión y el entorno constan en cada caso.
 
+###### Ejecución manual de KQ-01 a KQ-16
+
+En el [Anexo 7 de ejecución KQ](#tb2-kq) se documentan el dispositivo, los pasos, las capturas y los límites de los dieciséis recorridos. El historial y el tratamiento se pueden revisar en [KQ-10](#tb2-kq-10), las visitas y el horario en [KQ-05](#tb2-kq-05) y los límites de edición de indicaciones en [KQ-09](#tb2-kq-09).
+
+La API exige un horario futuro para visitas y controles y acepta fecha actual o anterior para atención, tratamiento y vacunación. El rechazo de una solicitud acredita el control si corresponde al resultado esperado y la ejecución se encuentra documentada. [Contrato OpenAPI Backend v1.0.1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/docs/api/openapi.yaml).
+
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 Rutas relativas a `/api/v1`. Las operaciones clínicas usan sesión Bearer y el backend aplica rol, propiedad, autoría y vínculo según el recurso. Los identificadores de los ejemplos son variables documentales.
@@ -257,6 +291,67 @@ Backend v1.0.1 se publicó en Render con Neon PostgreSQL 18.7 y Flyway V20. En l
 
 La distribución Android v1.0.3 utiliza la APK firmada con paquete `pe.novatick.anitec.tf` y código 5. La instalación y arranque se acreditaron en Pixel 4a. El manifiesto y la huella del binario de entrega coinciden con el README etiquetado. SHA-256: `2dcb0d14973ca5e0b9eaf347f84d02e065c4c6bbe5b7c85051fd1d6617cb1690`. El paso de firma e instalación tiene un alcance distinto del registro de distribución a probadores. [Backend v1.0.1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/tree/v1.0.1) · [Kotlin v1.0.3](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/README.md) · [Landing en GitHub Pages](https://upc-pre-202620-1acc0238-13980-novatick.github.io/anitec-website/).
 
+<div id="tb2-fd"></div>
+
+###### Distribución interna de Kotlin mediante Firebase App Distribution
+
+| Campo | Identificación registrada |
+| --- | --- |
+| Proyecto Firebase | ANITEC (`anitec-19a87`) |
+| Aplicación Android | ANITEC Kotlin (`pe.novatick.anitec.tf`) |
+| Release | `1.0.3`, código de versión `5` |
+| Archivo | `ANITEC-v1.0.3.apk`, APK firmada |
+| Requisito mínimo del manifiesto | Android 7.0 (API 24) |
+| Fecha de verificación | 02/12/2026 |
+| Dispositivo de Richard | POCO F5, Android 15 |
+| Instalación del Team Leader | Descarga e instalación confirmadas personalmente desde Firebase en su teléfono. Modelo y versión de Android sin registro en la evidencia recibida. |
+
+**Procedimiento de publicación.** Un responsable con acceso al proyecto selecciona el registro Android del paquete `pe.novatick.anitec.tf`, abre App Distribution, carga la APK firmada, comprueba versión y código, elige los probadores autorizados y distribuye el release. La consola registra la invitación, la aceptación y la descarga. Para acreditar la instalación se verifica la apertura en un dispositivo o se registra la confirmación directa del probador. [Procedimiento oficial de Firebase App Distribution](https://firebase.google.com/docs/app-distribution/android/distribute-console).
+
+| ID | Procedimiento | Resultado esperado | Resultado obtenido | Estado |
+| --- | --- | --- | --- | --- |
+| FD-01 | Calcular SHA-256, leer manifiesto y revisar el bloque de firma. | APK correspondiente a la publicación oficial. | Coincidieron huella, paquete, versión y código. Se detectó el bloque de firma APK. | Aprobado |
+| FD-02 | Verificar el registro Android en el proyecto de Firebase. | Aplicación con el paquete oficial en ANITEC. | Richard registró el proyecto y el paquete. El Team Leader confirmó acceso al proyecto y el release. | Acreditado por confirmación |
+| FD-03 | Cargar la APK y distribuir el release a probadores autorizados. | Release 1.0.3 (5) disponible. | Richard documentó la publicación. El Team Leader la confirmó al acceder y descargar. | Acreditado por confirmación |
+| FD-04 | Revisar la invitación, la aceptación y la descarga por separado. | Al menos una invitación aceptada. | Richard registró una invitación, una aceptación y una descarga. El Team Leader confirmó posteriormente dos probadores con aceptación y descarga. | Acreditado por confirmación |
+| FD-05 | Descargar desde la invitación, instalar y abrir ANITEC. | Al menos una instalación desde Firebase. | Richard aportó imágenes de apertura en POCO F5. El Team Leader confirmó su propia descarga e instalación desde Firebase. | Acreditado por apertura y confirmación |
+| FD-06 | Verificar acceso al proyecto con el Team Leader. | Acceso confirmado o limitación registrada. | El Team Leader confirmó acceso al proyecto. El rol exacto en Firebase no se documentó. | Acreditado por confirmación |
+
+Las tres capturas acreditan la ejecución en el POCO F5. Las capturas de la consola de Firebase quedan pendientes. El equipo continúa incorporando probadores. El total de descargas se registra de forma independiente de las instalaciones confirmadas.
+
+<div class="tb2-evidence-row">
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/landing-distribution/firebase-06-instalacion.webp" alt="FD-05A. Bienvenida de ANITEC en POCO F5."><figcaption>FD-05A. Bienvenida de ANITEC en POCO F5.</figcaption></figure>
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/landing-distribution/firebase-06-registro.webp" alt="FD-05B. Formulario de registro."><figcaption>FD-05B. Formulario de registro.</figcaption></figure>
+</div>
+
+<div class="tb2-evidence-row">
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/landing-distribution/firebase-06-inicio-sesion.webp" alt="FD-05C. Formulario de inicio de sesión."><figcaption>FD-05C. Formulario de inicio de sesión.</figcaption></figure>
+</div>
+
+###### Guía de instalación para probadores
+
+Se requiere Android 7.0 (API 24) o superior, el archivo firmado `ANITEC-v1.0.3.apk` del paquete autorizado y conexión para usar las funciones que dependen de la API académica. La versión documentada usa el paquete `pe.novatick.anitec.tf` y el código de versión 5.
+
+
+**Verificación del archivo antes de instalar.** Ejecutar este comando en PowerShell desde la carpeta de descarga.
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\ANITEC-v1.0.3.apk
+```
+
+Comparar contra la huella publicada en el README de la etiqueta v1.0.3: `2DCB0D14973CA5E0B9EAF347F84D02E065C4C6BBE5B7C85051FD1D6617CB1690`. El archivo adjunto se verificó el 2 de diciembre de 2026. Su huella coincidió con la oficial y el manifiesto confirmó el paquete, la versión y el requisito de API 24. Si la huella difiere, solicitar una copia al responsable del paquete.
+
+**Instalación y apertura.**
+
+1. Abrir la invitación con la cuenta convocada, aceptarla y descargar la versión 1.0.3 desde App Distribution.
+2. Abrir la APK en Android. Si el sistema lo solicita, conceder el permiso de instalación a la aplicación que abre la APK autorizada.
+3. Abrir ANITEC y verificar que se muestre su pantalla inicial. Consultar la versión en Ajustes → Aplicaciones → ANITEC, cuando el dispositivo la muestre.
+4. Confirmar al equipo el modelo de dispositivo, la versión de Android, la fecha y si se abrió la app. Una instalación manual, si se realiza, se registra por separado del canal Firebase.
+
+Para reportar un problema, indicar la versión, el dispositivo, la acción, el resultado esperado y el mensaje observado. Compartir solo capturas sin datos de cuenta ni credenciales.
+
+[Registro de Richard sobre Firebase](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/14871b71ce7a6dc1b60b31661d458a5d13dfd852/docs/evidence/tb2/landing-distribution/firebase-results.md) · [Guía original de Richard](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/14871b71ce7a6dc1b60b31661d458a5d13dfd852/docs/evidence/tb2/landing-distribution/installation-guide.md) · [README Kotlin v1.0.3](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/README.md).
+
 ###### Cliente Flutter
 
 La distribución móvil identificada en esta revisión corresponde a Android Kotlin. El repositorio Flutter aporta el código inicial del cliente multiplataforma.
@@ -269,8 +364,8 @@ Los commits de Backend y Kotlin de 4.2.3.4 acreditan el incremento clínico y el
 | --- | --- | --- |
 | Jorge Brayan Ayala Fernández | Desarrollo inicial de Flutter y antecedentes de backlog. | [03a1f91](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-flutter/commit/03a1f911c41f772e3584111143e637c9301ad300) · 4.2.2.9 |
 | Johan Yonel León Morales | Consolidación clínica, QA dirigido de Kotlin y revisión del release. | [8d48d69](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/8d48d69b1db50717d7d29530ff06ea54e32f8dc2) · [PR #26](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/pull/26) |
-| Richard Enrique Lozano León | Documentación de casos, servicios y video del equipo. | [c7cb511](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c7cb511) · [4473d98](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4473d98) |
-| Ghiou Justinn Mauricio Silva | Portada y flujo de generación del PDF. | [ff9b6dc](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ff9b6dc) · [77b790d](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/77b790d) |
+| Richard Enrique Lozano León | QA de landing, guía de instalación y distribución interna documentadas en la [PR #44](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/44). | [c7cb511](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c7cb511) · [4473d98](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4473d98) |
+| Ghiou Justinn Mauricio Silva | Pruebas funcionales y visuales en dispositivo Android, con resultados y límites en la [PR #46](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/46). | [ff9b6dc](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ff9b6dc) · [77b790d](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/77b790d) |
 | Edgar Alexander Mauricio Montes Zamora | Capturas veterinarias e integración de evidencias históricas. | [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094) · [PR #37](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/37) |
 
 El Participant Performance Report del Anexo B del enunciado documenta la evaluación de cada integrante. Las confirmaciones de cumplimiento y la calificación corresponden al Team Leader.

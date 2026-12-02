@@ -34,11 +34,11 @@ El registro histórico concentra la API y despliegue en Jorge, la landing en Ric
 
 | Team Member | GitHub Username | Landing | API e inventario | Diseño y móvil | Informe |
 | --- | --- | --- | --- | --- | --- |
-| Jorge Brayan Ayala Fernández | jorgeayaladev | — | L | C | — |
-| Johan Yonel León Morales | TheCap213 | — | — | L | L |
-| Richard Enrique Lozano León | AikoLz | L | — | — | C |
-| Ghiou Justinn Mauricio Silva | Justinn2006 | — | — | C* | — |
-| Edgar Alexander Mauricio Montes Zamora | Zenkit0 | — | C* | — | — |
+| Jorge Brayan Ayala Fernández | jorgeayaladev | - | L | C | - |
+| Johan Yonel León Morales | TheCap213 | - | - | L | L |
+| Richard Enrique Lozano León | AikoLz | L | - | - | C |
+| Ghiou Justinn Mauricio Silva | Justinn2006 | - | - | C* | - |
+| Edgar Alexander Mauricio Montes Zamora | Zenkit0 | - | C* | - | - |
 
 </div>
 
@@ -55,7 +55,7 @@ Todas las horas de esta tabla son estimaciones retrospectivas para planificació
 | User Story ID | Title | Task ID | Title / Description | Estimation (Hours) | Assigned To | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | US30 | Consultar presentación de ANITEC | T01 | Implementar y publicar la landing page. | 6 | Richard | Publicación acreditada |
-| US30 | Consultar presentación de ANITEC | T02 | Documentar navegación, enlaces y adaptación móvil. | 4 | Johan | Evidencia documentada |
+| US30 | Consultar presentación de ANITEC | T02 | Documentar navegación, enlaces y adaptación móvil. | 4 | Johan | Evidencia histórica. QA TB2 en 4.2.1.5 |
 | US25 | Registrar cuenta | T03 | Implementar registro de cuenta. T03 también abarcaba US26. | 6 | Jorge | Código disponible |
 | US26 | Verificar correo electrónico | S1-R16 | Separar verificación de correo y sus escenarios de revisión. | 6 | Jorge (propuesta) | Validación por acreditar |
 | US27 | Iniciar sesión | T04 | Implementar inicio de sesión. T04 también abarcaba US28. | 5 | Jorge | Inicio comprobado |
@@ -189,6 +189,10 @@ La solicitud sin autenticación fue rechazada con una respuesta 401.
 
 La evidencia BE06 se presenta en el apartado 4.2.1.8. Estas pruebas comprueban las operaciones indicadas y no incluyen la integración con la aplicación móvil.
 
+###### Verificación complementaria de la landing para TB2
+
+Richard Enrique Lozano León volvió a evaluar la versión pública el 2 de diciembre de 2026. Se verificaron la carga de escritorio, la navegación a seis destinos internos y el foco en dos controles con teclado. Contacto presentó indisponibilidad, no se identificó un control de descarga y la interfaz se sirvió en español. La vista móvil tiene evidencia parcial y tablet quedó pendiente. El [Anexo 6 de casos LD](#tb2-ld) contiene los diez casos, los procedimientos, los resultados por control y las seis capturas. La [evidencia FD de distribución de Kotlin](#tb2-fd) presenta el alcance del release para probadores.
+
 ##### 4.2.1.6. Execution Evidence for Sprint Review
 
 ###### Landing Page
@@ -213,7 +217,7 @@ Para el Sprint 1 se consideran principalmente las operaciones de cuentas, sesion
 
 ![Documentación de los servicios del backend en Swagger](../../assets/images/capitulo-4/sprint-1/backend/backend-swagger-overview.png)
 
-Documentación pública: [Swagger UI de ANITEC](https://anitec-platform.onrender.com/swagger-ui/index.html)
+La captura documenta Swagger en el despliegue del Sprint 1. El servicio histórico usaba el dominio `anitec-platform.onrender.com`. La consulta de esta revisión devolvió HTTP 503 en la ruta anterior. La versión de referencia de TB2 se consulta en [Swagger de Backend v1.0.1](https://anitec-staging.onrender.com/api-docs/).
 
 ##### 4.2.1.8. Software Deployment Evidence for Sprint Review
 
@@ -239,8 +243,8 @@ La operación devolvió una respuesta HTTP 200 y el mensaje de sesión iniciada,
 
 ![Respuesta exitosa del inicio de sesión en Render](../../assets/images/capitulo-4/sprint-1/backend/backend-public-swagger.png)
 
-- Servicio desplegado: [ANITEC Backend](https://anitec-platform.onrender.com)
-- Documentación pública: [Swagger UI](https://anitec-platform.onrender.com/swagger-ui/index.html)
+- Servicio del Sprint 1 en Render. La dirección histórica fue `https://anitec-platform.onrender.com` y Swagger se ubicaba en `/swagger-ui/index.html`.
+- Referencias del ambiente TB2: [Estado de salud de Backend v1.0.1](https://anitec-staging.onrender.com/actuator/health) y [Swagger de Backend v1.0.1](https://anitec-staging.onrender.com/api-docs/).
 
 ##### 4.2.1.9. Team Collaboration Insights during Sprint
 
