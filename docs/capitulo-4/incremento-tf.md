@@ -44,14 +44,14 @@ Las tres figuras proceden del paquete QA Kotlin v1.0.3 conservado para el TF. En
 
 ![QA-01. Bienvenida Android](../../assets/images/capitulo-4/tf/qa/00-Captura-Android-Bienvenida.png)
 
-**QA-01.** Android, pantalla común previa a los perfiles (US25 y US26). Al abrir ANITEC se muestran las acciones de iniciar sesión y registrarse. La captura aislada no permite identificar el SHA de la compilación.
+**QA-01.** Android, pantalla común previa a los perfiles (US25 y US27). Al abrir ANITEC se muestran las acciones de iniciar sesión y registrarse. La captura aislada no permite identificar el SHA de la compilación.
 
 ![QA-02. Preparando ANITEC](../../assets/images/capitulo-4/tf/qa/02-Preparando-ANITEC.png)
 
-**QA-02.** Android, pantalla común (QA-007, restauración de sesión US26). El estado de espera controlado muestra el mensaje «Preparando ANITEC».
+**QA-02.** Android, pantalla común (QA-007, restauración de sesión relacionada con US27). El estado de espera controlado muestra el mensaje «Preparando ANITEC».
 
 ![QA-03. Error de conexión y reintento](../../assets/images/capitulo-4/tf/qa/03-Preparando-error-red.png)
 
-**QA-03.** Android, pantalla común (QA-007, restauración de sesión US26). El estado de error de red controlado muestra la acción Reintentar.
+**QA-03.** Android, pantalla común (QA-007, restauración de sesión relacionada con US27). El estado de error de red controlado muestra la acción Reintentar.
 
 Para la siguiente evidencia Android se registrará por figura: ID, rol, sprint, historia, caso, acción, resultado, versión y SHA, dispositivo, backend y archivo original sanitizado. Las nuevas capturas de laboratorio V20 podrán añadirse a este apartado con sus propios casos.
