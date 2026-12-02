@@ -6,59 +6,77 @@ El segundo sprint desarrolla la coordinación entre ganaderos y veterinarios med
 
 ##### 4.2.2.1. Sprint Planning 2
 
-El objetivo es que ambos perfiles compartan la información autorizada del ganado y coordinen una visita. El alcance se relaciona con las historias asignadas al Sprint 2 en el Product Backlog.
+| Elemento | Registro |
+| --- | --- |
+| Sprint | Sprint 2 |
+| Fecha | 06/11/2026 |
+| Hora | 20:30 (hora consignada) |
+| Lugar | Reunión virtual por Discord |
+| Preparado por | Equipo NOVATICK (registro histórico) |
+| Asistentes | Jorge Brayan Ayala Fernández, Johan Yonel León Morales, Richard Enrique Lozano León, Ghiou Justinn Mauricio Silva, Edgar Alexander Mauricio Montes Zamora. |
+| Review anterior | Landing publicada. Identidad e inventario con evidencia de API. La integración móvil estaba en curso. |
+| Retrospectiva anterior | Mantener documentación y evidencias al día con los cambios de implementación. |
+| Sprint Goal | Autorizar la consulta de los animales vinculados y programar una visita visible en ambos perfiles. La visita conserva el mismo identificador en las dos agendas. |
+| Velocidad | Referencia de planificación de 31 puntos por sprint. Velocidad medida sin registro. |
+| Sum of Story Points | 29 puntos planificados. US05, US06, US14–US18, US07, US08 y SP02. |
 
-| Elemento                       | Registro                                                                                                                                                           |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Sprint #                       | Sprint 2.                                                                                                                                                          |
-| Date                           | 2026-11-06.                                                                                                                                                        |
-| Time                           | 08:30 PM.                                                                                                                                                          |
-| Location                       | Reunión virtual por Discord.                                                                                                                                       |
-| Prepared By                    | Equipo NOVATICK.                                                                                                                                                   |
-| Attendees                      | Jorge Brayan Ayala Fernández / Johan Yonel León Morales / Richard Enrique Lozano León / Ghiou Justinn Mauricio Silva / Edgar Alexander Mauricio Montes Zamora.     |
-| Sprint 1 Review Summary        | El informe anterior registra la landing publicada y avances de identidad e inventario en el backend. La integración móvil figuraba pendiente.                      |
-| Sprint 1 Retrospective Summary | El seguimiento del incremento requiere mantener actualizados el informe y las evidencias junto con los cambios de implementación.                                  |
-| Sprint 2 Goal                  | Permitir que un ganadero autorice a un veterinario para consultar sus animales y que una visita programada por este último pueda consultarse desde ambos perfiles. |
-| Métrica de cumplimiento        | Una invitación aceptada habilita el vínculo y una visita conserva el mismo identificador en la agenda veterinaria y en las próximas visitas del ganadero.          |
-| Sprint 2 Velocity              | Referencia de planificación: aproximadamente 31 puntos por sprint, según el Product Backlog. No corresponde a velocidad medida.                                    |
-| Sum of Story Points            | 29 puntos planificados: US05, US06, US14, US15, US16, US17, US18, US07, US08 y SP02.                                                                               |
-
-Las comprobaciones por API respaldan el recorrido principal. Los 29 puntos corresponden al alcance planificado; el estado de cada tarea se presenta en el Sprint Backlog.
+[Registro histórico de planificación](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/760a74c).
 
 ##### 4.2.2.2. Aspect Leaders and Collaborators
 
-La coordinación del Sprint 2 se distribuye entre gestión del ganado, vinculación veterinaria, visitas, validación funcional y documentación. Cada integrante asume el liderazgo de un aspecto y colabora en los demás, para compartir la revisión del incremento y evitar que una sola persona concentre todas las responsabilidades.
+La matriz histórica distribuye el liderazgo entre gestión ganadera, vinculación, agenda, validación y documentación. L identifica al responsable de coordinar el aspecto y C a quien colabora.
 
-| Team Member                             | GitHub Username | Gestión del ganado | Vinculación veterinaria | Visitas y agenda | Validación funcional | Documentación del sprint |
-| --------------------------------------- | --------------- | ------------------ | ----------------------- | ---------------- | -------------------- | ------------------------ |
-| Ayala Fernandez, Jorge Brayan           | jorgeayaladev   | L                  | C                       | C                | C                    | C                        |
-| León Morales, Johan Yonel               | TheCap213       | C                  | L                       | C                | C                    | C                        |
-| Lozano Leon, Richard Enrique            | AikoLz          | C                  | C                       | C                | C                    | L                        |
-| Mauricio Silva, Ghiou Justinn           | Justinn2006     | C                  | C                       | L                | C                    | C                        |
-| Montes Zamora, Edgar Alexander Mauricio | Zenkit0         | C                  | C                       | C                | L                    | C                        |
+<div class="sprint-roster">
 
-L identifica al responsable de coordinar el aspecto y C al colaborador. Los aportes con evidencia se documentan en 4.2.2.9. La coordinación comprende organizar las tareas, reunir las observaciones y comunicar los resultados de la revisión.
+| Team Member | GitHub Username | Gestión del ganado | Vinculación | Visitas y agenda | Validación | Documentación |
+| --- | --- | --- | --- | --- | --- | --- |
+| Jorge Brayan Ayala Fernández | jorgeayaladev | L | C | C | C | C |
+| Johan Yonel León Morales | TheCap213 | C | L | C | C | C |
+| Richard Enrique Lozano León | AikoLz | C | C | C | C | L |
+| Ghiou Justinn Mauricio Silva | Justinn2006 | C | C | L | C | C |
+| Edgar Alexander Mauricio Montes Zamora | Zenkit0 | C | C | C | L | C |
+
+</div>
 
 ##### 4.2.2.3. Sprint Backlog 2
 
-Las tareas permiten gestionar el ganado y coordinar la atención mediante un vínculo autorizado. Los responsables coordinan su seguimiento de acuerdo con los aspectos de la matriz de colaboración. Los estados distinguen el avance de implementación del cierre de cada historia.
+El incremento abarca gestión ganadera, vínculo veterinario y agenda. S2-T01–S2-T10 conservan los responsables y estados del registro histórico. Los códigos S2-R identifican trabajo reconstruido y revisiones de cierre.
 
-| User Story Id | Title                                   | Task Id | Title / Description                                                 | Estimation (Hours) | Assigned To | Status    |
-| ------------- | --------------------------------------- | ------- | ------------------------------------------------------------------- | ------------------ | ----------- | --------- |
-| US05          | Dar de baja a un animal                 | S2-T01  | Integrar la baja lógica y consultar el estado resultante.           | —                  | Jorge       | To-Review |
-| US06          | Registrar observación sobre un animal   | S2-T02  | Registrar y recuperar las observaciones del animal.                 | —                  | Jorge       | To-Review |
-| US14          | Enviar invitación de vinculación        | S2-T03  | Enviar la invitación al correo del veterinario.                     | —                  | Johan Yonel | To-Review |
-| US15          | Responder invitación de vinculación     | S2-T04  | Procesar la respuesta y habilitar el vínculo aceptado.              | —                  | Johan Yonel | To-Review |
-| US16          | Consultar invitaciones pendientes       | S2-T05  | Recuperar las invitaciones del veterinario autenticado.             | —                  | Johan Yonel | To-Review |
-| US17          | Consultar vinculaciones activas         | S2-T06  | Consultar vínculos, ganaderos y animales autorizados.               | —                  | Johan Yonel | To-Review |
-| US18          | Revocar acceso del veterinario          | S2-T07  | Integrar la revocación y comprobar la pérdida de acceso.            | —                  | Johan Yonel | To-Review |
-| US07          | Programar visita veterinaria            | S2-T08  | Crear la visita sobre un animal del ganadero vinculado.             | —                  | Justinn     | To-Review |
-| US08          | Consultar agenda de visitas y controles | S2-T09  | Recuperar la agenda y las próximas visitas del ganadero.            | —                  | Justinn     | To-Review |
-| SP02          | Validar notificaciones en Android e iOS | S2-T10  | Investigar los requisitos y límites de notificación por plataforma. | —                  | Edgar       | To-do     |
+Todas las horas de esta tabla son estimaciones retrospectivas para planificación. En los registros consultados no constan estimaciones originales por tarea.
 
-La tabla conserva los estados registrados durante el Sprint Review. Los 29 puntos corresponden a la planificación. Los resultados observados por operación se identifican con los casos S2-E01 a S2-E12 y las figuras GAN y VET de la sección 4.2.2.6.
+<div class="sprint-backlog">
 
-Para US18, el criterio de aceptación se comprueba con tres consultas de animales mediante sesiones veterinarias válidas: acceso con vínculo activo, acceso después de que el ganadero revoque ese vínculo y acceso desde otra cuenta veterinaria sin vínculo. Se espera acceso solo en el primer caso. S2-E11 y S2-E12 corresponden al control de entrada de staging y de sesión.
+**Sprint 2 · Descomposición por tarea**
+
+| User Story ID | Title | Task ID | Title / Description | Estimation (Hours) | Assigned To | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| US05 | Dar de baja a un animal | S2-T01 | Integrar baja lógica y recuperar el estado del animal. | 6 | Jorge | To-Review (histórico) |
+| US05 | Dar de baja a un animal | S2-R11 | Verificar persistencia de INACTIVO con S2-E06 y contrastar el diálogo Android. | 4 | Justinn (cierre TB2) | API histórica acreditada |
+| US06 | Registrar observación sobre un animal | S2-T02 | Registrar y recuperar observaciones del animal. | 5 | Jorge | To-Review (histórico) |
+| US06 | Registrar observación sobre un animal | S2-R12 | Revisar entradas inválidas en API y reunir evidencia del caso positivo. | 4 | Jorge (cierre TB2) | S2-E05 acredita creación y consulta |
+| US14 | Enviar invitación de vinculación | S2-T03 | Enviar la invitación al correo del veterinario. | 6 | Johan | To-Review (histórico) |
+| US14 | Enviar invitación de vinculación | S2-R13 | Integrar solicitud móvil y contrastar el resultado con S2-E07 y GAN-02. | 6 | Johan | Integración y caso positivo acreditados |
+| US14 | Enviar invitación de vinculación | S2-R14 | Verificar destinatario no elegible y duplicados en Backend. | 4 | Jorge (cierre TB2) | Cobertura CI previa |
+| US15 | Responder invitación de vinculación | S2-T04 | Procesar la respuesta y habilitar el vínculo cuando se acepta. | 6 | Johan | To-Review (histórico) |
+| US15 | Responder invitación de vinculación | S2-R15 | Revisar la respuesta de rechazo y el cambio visible de estado. | 5 | Justinn (cierre TB2) | Aceptación técnica previa del caso positivo |
+| US16 | Consultar invitaciones pendientes | S2-T05 | Consultar invitaciones del veterinario autenticado. | 5 | Johan | To-Review (histórico) |
+| US16 | Consultar invitaciones pendientes | S2-R16 | Contrastar la lista de pendientes y la restricción por rol. | 4 | Jorge (cierre TB2) | API y CI previos |
+| US17 | Consultar vinculaciones activas | S2-T06 | Consultar vinculaciones, ganaderos y animales autorizados. | 6 | Johan | To-Review (histórico) |
+| US17 | Consultar vinculaciones activas | S2-R17 | Verificar aislamiento entre ganaderos en inventario y detalle. | 6 | Jorge (cierre TB2) | Caso positivo acreditado |
+| US18 | Revocar acceso del veterinario | S2-T07 | Integrar revocación y comprobar pérdida de acceso. | 6 | Johan | To-Review (histórico) |
+| US18 | Revocar acceso del veterinario | S2-R18 | Revisar acceso antes y después de revocar con sesión vigente y dos ganaderos. | 6 | Jorge (cierre TB2) | CI previo cubre revocación y 403 posterior |
+| US18 | Revocar acceso del veterinario | S2-R19 | Validar el recorrido móvil completo de accesos y recarga en APK. | 6 | Justinn (cierre TB2) | Asignada |
+| US07 | Programar visita veterinaria | S2-T08 | Crear visita para un animal del ganadero vinculado. | 6 | Justinn | To-Review (histórico) |
+| US07 | Programar visita veterinaria | S2-R20 | Contrastar visita creada y detalle con S2-E09 y VET-05/06. | 4 | Johan | Caso positivo acreditado |
+| US08 | Consultar agenda de visitas y controles | S2-T09 | Recuperar agenda y próximas visitas del ganadero. | 6 | Justinn | To-Review (histórico) |
+| US08 | Consultar agenda de visitas y controles | S2-R21 | Contrastar agenda de ambos perfiles, con una variante de control. | 5 | Justinn (cierre TB2) | Visita visible en ambos perfiles |
+| SP02 | Validar notificaciones en Android e iOS | S2-T10 | Investigar requisitos y límites de notificación por plataforma. | 5 | Edgar | To-do (histórico) |
+| SP02 | Validar notificaciones en Android e iOS | S2-R22 | Definir escenarios de primer y segundo plano para Android e iOS. | 4 | Sin registro histórico | Sin cierre registrado |
+| Transversal | Trabajo del incremento | S2-R23 | Organizar los resultados API y la trazabilidad S2-E01 a S2-E12. | 6 | Richard | Documentación acreditada |
+
+</div>
+
+Los **29 puntos** corresponden al alcance planificado. Los hitos técnicos históricos y las actividades asignadas para el TB2 aparecen en Status. La decisión de aceptación se registra por historia.
 
 ###### Cierre de aceptación del Sprint 2
 
@@ -388,7 +406,7 @@ El historial distingue cambios funcionales, pruebas, documentación y operacione
 | Ghiou Justinn Mauricio Silva · Justinn2006 | Report · implementación del flujo documental. | Portada y generación de PDF. | [ff9b6dc](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ff9b6dc), [77b790d](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/77b790d). Ajustes al generador y presentación. |
 | Edgar Alexander Mauricio Montes Zamora · Zenkit0 | Report · aporte de capturas e integración. | US07, US08, US14–US17. | [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094), [b6a83e1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/b6a83e1), [PR 37](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/37). Se incorporaron capturas de ambos roles. La integración se registra por separado de la autoría. |
 
-Las responsabilidades de 4.2.2.2 documentan la coordinación prevista. Para acreditar actividades adicionales, Jorge aportará evidencia de revisiones de servicios; Johan, registros de ejecución o coordinación que falten; Richard, fuentes de las capturas y de su revisión; Justinn, pruebas de agenda o contraste con Figma; Edgar, constancias de revisión de Render y PostgreSQL. Los registros deben identificar actividad, fecha, versión y resultado.
+La evidencia anterior identifica aportes por repositorio. La matriz de 4.2.2.2 registra la organización histórica. La revisión del release se organiza según 4.2.3.2.
 
 ###### Video About-the-Team
 

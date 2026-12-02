@@ -10,6 +10,7 @@ Organización: [NOVATICK en GitHub](https://github.com/upc-pre-202620-1acc0238-1
 | Landing page         | [ANITEC Website](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-website)   |
 | Backend              | [ANITEC Platform](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform) |
 | Aplicación móvil     | [ANITEC Android](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/tree/main)                                           |
+| Cliente Flutter | [Código fuente inicial](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-flutter/tree/03a1f911c41f772e3584111143e637c9301ad300) |
 
 ## Anexo 2. Productos publicados
 

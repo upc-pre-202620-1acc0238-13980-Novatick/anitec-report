@@ -73,14 +73,11 @@
 | 0.7 | 02/12/2026 | Equipo NOVATICK | Consolidación de CI, trazabilidad del Sprint 2, arquitectura del incremento y evidencias Android. |
 | 0.8 | 02/12/2026 | Equipo NOVATICK | Adecuación del informe para TB2 Release Review y documentación del Sprint 3. |
 | 0.9 | 02/12/2026 | Equipo NOVATICK | Incorporación del diseño relacional general y por Bounded Context, verificado con PostgreSQL V20, y correcciones de redacción del capítulo I. |
-
-Organización en GitHub: [NOVATICK](https://github.com/upc-pre-202620-1acc0238-13980-Novatick)
-
-Repositorio del informe: [ANITEC Report](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report)
+| 0.10 | 02/12/2026 | Equipo NOVATICK | Consolidación de Sprint Backlogs y contribuciones TB2. Verificación del cliente Flutter inicial y del binario Kotlin v1.0.3. |
 
 ## Project Report Collaboration Insights
 
-El equipo organiza la elaboración del informe mediante ramas de trabajo y Pull Requests hacia develop. Las siguientes tablas resumen las contribuciones registradas por avance.
+El equipo NOVATICK organiza el informe mediante ramas de trabajo y Pull Requests hacia develop. [Organización NOVATICK](https://github.com/upc-pre-202620-1acc0238-13980-Novatick) · [Repositorio ANITEC Report](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report). Las siguientes tablas resumen las contribuciones registradas por avance.
 
 ### AV1
 
@@ -116,7 +113,17 @@ La tabla de responsabilidades detalla la distribución del trabajo. Para el TF s
 
 ### TB2
 
-El Sprint 3 consolida evidencia clínica, QA y entrega de Backend y Android. La distribución de revisión del release se presenta en §4.2.3.2 y las contribuciones acreditadas en §4.2.3.9.
+El Sprint 3 reúne evidencia clínica, QA y distribución. La colaboración del informe queda trazada a cambios documentales y a los repositorios de implementación.
+
+| Integrante | Aporte trazable | Responsabilidad de cierre |
+| --- | --- | --- |
+| Jorge Brayan Ayala Fernández | Backlog y Flutter inicial. [03a1f91](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-flutter/commit/03a1f911c41f772e3584111143e637c9301ad300). | QA REST, autorización, revocación, aislamiento y acceso público. |
+| Johan Yonel León Morales | Consolidación técnica y documental. [c189291](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c189291). | Coordinación, integración, revisión de PR e informe. |
+| Richard Enrique Lozano León | Casos y servicios del Sprint 2. [c7cb511](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c7cb511). | Landing, distribución y guía de instalación. |
+| Ghiou Justinn Mauricio Silva | Portada y generación de PDF. [ff9b6dc](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ff9b6dc). | QA funcional y visual de Kotlin en dispositivo. |
+| Edgar Alexander Mauricio Montes Zamora | Capturas e integración documental. [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094). | UXPressia y pruebas de conectividad. |
+
+Las secciones 4.2.3.2 y 4.2.3.9 precisan los roles y las fuentes.
 
 Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una rama principal main, una rama de integración develop y ramas de trabajo para funcionalidades, correcciones y documentación. Los cambios se integran mediante Pull Requests.
 

@@ -20,7 +20,7 @@ La siguiente tabla presenta las acciones y reflexiones de cada integrante durant
 
 | Integrante | 7.c1. Actualiza y aplica conocimientos | 7.c2. Aprendizaje permanente |
 | --- | --- | --- |
-| Jorge Brayan Ayala Fernández | La elaboración del backlog y su estimación relacionó requisitos, priorización y criterios técnicos del dominio. §4.2.2.9. | El plan profesional propone profundizar en pruebas REST y recuperación de datos con laboratorios reproducibles. |
+| Jorge Brayan Ayala Fernández | Relacionó requisitos y priorización en el backlog. Aplicó Dart y la separación por capas en Flutter inicial. [03a1f91](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-flutter/commit/03a1f911c41f772e3584111143e637c9301ad300) y 4.2.2.9. | El plan profesional propone profundizar en pruebas REST y recuperación de datos con laboratorios reproducibles. |
 | Johan Yonel León Morales | Contrastó el flujo clínico, las restricciones V20 y la evidencia de compilación y QA al consolidar Backend y Kotlin. §4.2.3.4–4.2.3.6. | El plan profesional plantea revisión por pares de decisiones arquitectónicas y mejora de la trazabilidad de releases. |
 | Richard Enrique Lozano León | Documentó servicios, evidencias de despliegue y el alcance de la landing. §4.2.2.9. | El plan profesional incorpora evaluación accesible y validación de guías de instalación. |
 | Ghiou Justinn Mauricio Silva | Ajustó el flujo de generación del informe y su presentación. §4.2.2.9. | El plan profesional prioriza paridad de navegación móvil y modelado derivado de código. |

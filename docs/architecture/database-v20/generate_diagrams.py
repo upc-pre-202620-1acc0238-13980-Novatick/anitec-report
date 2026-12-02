@@ -44,6 +44,9 @@ ORDER_WITHIN_RANK = {
         ["identity_email_delivery_gate", "identity_accounts", "identity_email_outbox"],
         ["identity_refresh_tokens", "identity_password_recovery", "identity_sessions", "identity_session_tokens"],
     ],
+    "subscriptions": [
+        ["subscriptions_plans", "subscriptions_subscriptions"],
+    ],
 }
 
 
@@ -142,7 +145,10 @@ def edge(tables, fk, overview):
     # Direction for layout is referenced table to referencing table.
     if not overview:
         cardinalities = ("1" if required else "0..1", "0..1" if unique else "0..*")
-        detail = f'{", ".join(columns)} → {", ".join(target)}\n{" / ".join(cardinalities)}'
+        mapping = f'{", ".join(columns)} → {", ".join(target)}'
+        if child == parent == "identity_session_tokens":
+            mapping = "(session_id, successor_digest)\n→ (session_id, token_digest)"
+        detail = f'{mapping}\n{" / ".join(cardinalities)}'
         if actions:
             detail += "\n" + actions.replace("DEFERRABLE INITIALLY DEFERRED", "Diferida al cierre")
         attrs.append('label="' + detail.replace("\n", r"\n") + '"')
