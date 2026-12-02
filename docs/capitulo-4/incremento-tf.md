@@ -186,9 +186,7 @@ Las tres figuras proceden del paquete QA Kotlin v1.0.3 conservado para el TF. En
 **QA-03.** Android, pantalla común (QA-007, restauración de sesión relacionada con US27). El estado de error de red controlado muestra la acción Reintentar.
 
 
-<div id="tb2-cq"></div>
-
-###### Pruebas de conectividad Android (Kotlin)
+<h6 id="tb2-cq">Pruebas de conectividad Android (Kotlin)</h6>
 
 Edgar Alexander Mauricio Montes Zamora registró cinco escenarios manuales en Android con datos de prueba. Se contrastaron el estado de la ficha previamente abierta, las solicitudes nuevas y el inicio de sesión. Las capturas documentan estados de interfaz, sin mediciones de latencia ni de sincronización offline.
 
