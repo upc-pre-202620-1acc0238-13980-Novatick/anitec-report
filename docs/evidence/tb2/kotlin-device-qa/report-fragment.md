@@ -14,15 +14,25 @@ El 2 de diciembre de 2026 se realizaron pruebas funcionales y visuales de ANITEC
 
 Se utilizaron cuentas de prueba correspondientes a los perfiles ganadero y veterinario, con datos sintéticos identificados mediante el prefijo QA-JUSTINN. La versión de referencia fue Kotlin v1.0.3, cuya huella local no fue verificada de manera independiente.
 
+Los resultados se sustentan mediante capturas obtenidas durante las pruebas y confirmaciones de ejecución del responsable, diferenciando las acciones que no disponen de una captura específica.
+
 | Caso | Historias de usuario | Resultado observado | Estado |
 | --- | --- | --- | --- |
-| KQ-01 | US25-US27 | Acceso a ambos perfiles; registro y OTP pendientes de validación completa. | Blocked |
-| KQ-02 | US01-US04 | Registro y edición de animales; persistencia pendiente de confirmación. | Blocked |
+| KQ-01 | US25-US27 | Recepción del correo OTP, verificación confirmada y acceso correcto a ambos perfiles. | Pass |
+| KQ-02 | US01-US04 | Registro, edición y permanencia de los datos modificados del animal confirmados. | Pass |
 | KQ-03 | US06 | Registro y consulta de observaciones. | Pass |
 | KQ-04 | US14-US17 | Vinculación y consulta del inventario autorizado. | Pass |
-| KQ-05 | US07-US08 | Visita disponible en ambos perfiles; reprogramación pendiente. | Blocked |
+| KQ-05 | US07-US08 | Programación y consulta de visitas desde ambos perfiles; reprogramación confirmada por el responsable. | Pass |
 | KQ-11 | US18 | Revocación con sesión veterinaria activa pendiente. | Not Run |
 | KQ-12 | US05 | Cambio de estado del animal y filtrado del inventario. | Pass |
+
+![Correo de verificación OTP](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-01-otp-email.png)
+
+**Figura KQ-01.** Correo electrónico recibido durante el proceso de verificación de la cuenta en ANITEC. El código OTP se encuentra oculto por motivos de seguridad. Fecha: 02/12/2026. Versión de referencia: Kotlin v1.0.3.
+
+![Actualización de información del animal](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-02-edited.png)
+
+**Figura KQ-02.** Consulta de la información actualizada del animal desde el perfil ganadero. Fecha: 02/12/2026. Versión de referencia: Kotlin v1.0.3.
 
 ![Vinculación veterinaria](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-04-accepted.png)
 
@@ -35,6 +45,8 @@ Se utilizaron cuentas de prueba correspondientes a los perfiles ganadero y veter
 ![Próxima visita del ganadero](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-05-farmer-visit.png)
 
 **Figura KQ-05B.** Consulta de la próxima visita desde el perfil ganadero. Fecha: 02/12/2026. Versión de referencia: Kotlin v1.0.3.
+
+El responsable confirmó la finalización del proceso de verificación OTP, la permanencia de los datos modificados del animal y la reprogramación de una visita existente. Las capturas disponibles complementan estas confirmaciones, aunque no documentan individualmente todos los pasos de dichos recorridos.
 
 ## 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -74,11 +86,17 @@ Las pruebas funcionales del incremento clínico permitieron evaluar el registro 
 
 | Estado | Cantidad |
 | --- | ---: |
-| Pass | 7 |
+| Pass | 10 |
 | Fail | 1 |
-| Blocked | 6 |
+| Blocked | 3 |
 | Not Run | 2 |
 | Total | 16 |
+
+Las pruebas permitieron comprobar el funcionamiento de la autenticación, la gestión del inventario ganadero, la vinculación veterinaria, la programación de visitas y las principales operaciones de registro y consulta de información clínica.
+
+Los principales problemas funcionales observados corresponden al registro de seguimientos clínicos y a la edición de indicaciones veterinarias existentes.
+
+Los casos bloqueados incluyen la funcionalidad de seguimiento clínico, la validación visual completa de los campos OTP y la evaluación de idioma y accesibilidad. Asimismo, quedaron pendientes las pruebas específicas de revocación de acceso con sesión activa y comparación de interfaces con los prototipos Figma.
 
 Los resultados corresponden al control de calidad interno realizado manualmente en un dispositivo físico. No constituyen una certificación integral de la aplicación ni una validación con usuarios externos.
 
@@ -88,7 +106,7 @@ El registro detallado de los casos, las condiciones de ejecución y las limitaci
 
 | Integrante | Aporte acreditado | Evidencia |
 | --- | --- | --- |
-| Ghiou Justinn Mauricio Silva | Ejecución y documentación de pruebas funcionales y visuales de Kotlin en dispositivo físico Android, evaluación de los perfiles ganadero y veterinario, registro de resultados y limitaciones. | Casos KQ-01 a KQ-16, capturas de pantalla y matriz de resultados. |
+| Ghiou Justinn Mauricio Silva | Ejecución y documentación de pruebas funcionales y visuales de Kotlin en dispositivo físico Android, evaluación de los perfiles ganadero y veterinario, validación de recorridos de autenticación, gestión ganadera, visitas e incremento clínico, registro de resultados y limitaciones. | Casos KQ-01 a KQ-16, capturas de pantalla y matriz de resultados. |
 
 ## 3.1.4. Mobile Applications UX/UI Design
 
@@ -98,10 +116,14 @@ Se revisaron los componentes de navegación, filtros de inventario, selección d
 
 | Caso | Alcance | Resultado observado | Estado |
 | --- | --- | --- | --- |
-| KQ-13 | Formularios y selector de horario | Validación parcial; criterios específicos de OTP y edición manual de horarios pendientes. | Blocked |
+| KQ-13 | Formularios y selector de horario | Introducción manual y almacenamiento del horario confirmados; alineación visual de los campos OTP pendiente de acreditación. | Blocked |
 | KQ-14 | Filtros y navegación | Filtros y controles de retroceso operativos en ambos perfiles; gesto predictivo no verificado. | Pass |
 | KQ-15 | Idioma y accesibilidad | Cambio de idioma no identificado; tamaño de fuente ampliado no evaluado. | Blocked |
 | KQ-16 | Comparación con Figma | Comparación individual con los prototipos pendiente. | Not Run |
+
+![Selector de horario](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-13-time-picker.png)
+
+**Figura KQ-13.** Componente de selección de horario utilizado durante la programación de visitas veterinarias. Fecha: 02/12/2026. Versión de referencia: Kotlin v1.0.3.
 
 ![Filtros del inventario ganadero](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-14-filters.png)
 
@@ -111,4 +133,6 @@ Se revisaron los componentes de navegación, filtros de inventario, selección d
 
 **Figura KQ-14B.** Filtros del inventario desde el perfil veterinario. Fecha: 02/12/2026. Versión de referencia: Kotlin v1.0.3.
 
-La evaluación permitió comprobar los controles de navegación y filtrado utilizados durante las pruebas. Sin embargo, no se acredita una validación completa de accesibilidad ni de correspondencia visual con los prototipos Figma.
+La evaluación permitió comprobar los controles de navegación y filtrado utilizados durante las pruebas. Asimismo, se confirmó el funcionamiento del selector de horario durante la programación de visitas veterinarias.
+
+Sin embargo, no se acredita una validación completa de la alineación visual de los campos OTP, la accesibilidad ni la correspondencia visual con los prototipos Figma.
