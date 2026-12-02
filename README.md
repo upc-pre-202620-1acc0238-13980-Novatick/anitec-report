@@ -189,6 +189,7 @@ Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una ra
       - [4.2.2.7. Services Documentation Evidence for Sprint Review](docs/capitulo-4/sprint-2.md#4227-services-documentation-evidence-for-sprint-review)
       - [4.2.2.8. Software Deployment Evidence for Sprint Review](docs/capitulo-4/sprint-2.md#4228-software-deployment-evidence-for-sprint-review)
       - [4.2.2.9. Team Collaboration Insights during Sprint](docs/capitulo-4/sprint-2.md#4229-team-collaboration-insights-during-sprint)
+  - [4.2.3. Incremento técnico posterior a AV2](docs/capitulo-4/incremento-tf.md)
   - [4.3. Validation Interviews](docs/capitulo-4/validation-interviews.md)
     - [4.3.1. Diseño de Entrevistas](docs/capitulo-4/validation-interviews.md#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](docs/capitulo-4/validation-interviews.md#432-registro-de-entrevistas)

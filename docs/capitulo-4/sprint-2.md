@@ -60,6 +60,43 @@ La tabla conserva los estados registrados durante el Sprint Review. Los 29 punto
 
 Para US18, el criterio de aceptación se comprueba con tres consultas de animales mediante sesiones veterinarias válidas: acceso con vínculo activo, acceso después de que el ganadero revoque ese vínculo y acceso desde otra cuenta veterinaria sin vínculo. Se espera acceso solo en el primer caso. S2-E11 y S2-E12 corresponden al control de entrada de staging y de sesión.
 
+###### Cierre de aceptación del Sprint 2
+
+Los puntos proceden del Product Backlog. El estado histórico del tablero se conserva. Debajo se documenta el cierre retrospectivo con el alcance verificable de cada historia.
+
+| Ítem | Criterio y caso | Resultado comprobado | Aceptación |
+| --- | --- | --- | --- |
+| US05 · 3 | Baja y estado persistente. S2-E06. | HTTP 200 e INACTIVO. Baja implementada. | En revisión. Falta corroborar el cierre de todos los criterios, incluidos controles y confirmación de UI. |
+| US06 · 2 | Registrar y recuperar la observación. S2-E05. | HTTP 201/200. Registro implementado. | En revisión. Falta acta y respaldo del recorrido Android y sus validaciones de entrada. |
+| US14 · 5 | Enviar a veterinario habilitado, rechazar destinatario no elegible y duplicados. S2-E07 y CI v1.0.1. | HTTP 201, 422 y 409 según el caso, confirmación visible GAN-02. | Verificación técnica acreditada. Aceptación formal por confirmar. |
+| US15 · 3 | Aceptar o rechazar y actualizar el estado. S2-E07, VET-01 y QA Compose histórico. | HTTP 200 al aceptar. Rechazo cubierto con datos controlados. | En revisión. Falta respaldo del rechazo E2E. |
+| US16 · 2 | Recuperar pendientes del veterinario autenticado. S2-E07 y VET-01. | HTTP 200 con la invitación, acceso del otro rol denegado en CI. | Verificación técnica acreditada. Aceptación formal por confirmar. |
+| US17 · 2 | Mostrar los vínculos y los animales permitidos. S2-E07/E08, GAN-03, VET-02/03. | HTTP 200 y vista del vínculo activo con sus animales. | Verificación del caso positivo. Aceptación formal por confirmar. |
+| US18 · 3 | Revocar y verificar denegación con sesión vigente. CI v1.0.1. | Revocación y 403 posterior verificados en integración HTTP. | Abierta hasta completar el recorrido combinado con dos ganaderos y Android. |
+| US07 · 3 | Programar visita con vínculo activo y ver su detalle. S2-E09, VET-05/06 y CI v1.0.1. | HTTP 201, detalle visible y denegación por vínculo ausente en la prueba de programación. | En revisión. Falta cierre formal de criterios y variantes de agenda. |
+| US08 · 3 | Recuperar visitas y controles de la agenda. S2-E09 y GAN-04/VET-04/06. | Coincidencia de la visita en ambos perfiles. | En revisión. Falta evidencia histórica de agenda con controles y cierre formal. |
+| SP02 · 3 | Validar avisos en Android e iOS, en primer y segundo plano. | Investigación pendiente. | Abierta. |
+
+**Balance.** 29 puntos planificados. Las nueve historias funcionales, equivalentes a 26 puntos previstos, tienen implementación y evidencia de al menos un escenario. Los 3 puntos de SP02 siguen pendientes. La evidencia disponible acredita 0 puntos con **aceptación formal registrada**. El total real de puntos completados queda sin determinar hasta el acta de revisión.
+
+**Retrospectiva técnica.** Las verificaciones de API se registraron con resultados concretos. Faltó vincular la evidencia móvil con versión y entorno, y documentar la aceptación por criterio. En el siguiente cierre, cada historia deberá acompañarse de identificador de ejecución, canal de prueba, resultado y decisión del equipo.
+
+###### US18 · Revocación y autorización veterinaria
+
+El contrato define `GET /animals/{animalId}` y `DELETE /vet-links/{linkId}` bajo `/api/v1`. Se documenta el acceso a datos, manteniendo una sesión veterinaria válida. [OpenAPI v1.0.1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/docs/api/openapi.yaml) · [Prueba de integración ejecutada](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/test/java/com/anitec/backend/SmokeTests.java#L413).
+
+| Paso | Evidencia disponible o por obtener |
+| --- | --- |
+| 1. Veterinario inicia sesión antes de vincularse. | El fixture autenticado de CI proporciona una sesión válida y se reutiliza en el mismo recorrido. |
+| 2. Consulta un animal del ganadero sin vínculo. | Debe devolver 403. Pendiente adjuntar el resultado específico de lectura **antes** de aceptar la invitación. |
+| 3. Ganadero envía y veterinario acepta. | POST 201 y PUT 200 en CI y S2-E07. VET-01 da contexto de la interfaz. |
+| 4. Veterinario consulta el animal permitido. | GET 200 y el inventario contiene el animal vinculado en CI. S2-E08 y VET-03 respaldan el caso positivo. |
+| 5. Consulta el animal de un segundo ganadero sin vínculo. | Debe devolver 403 y no figurar en el listado. Pendiente el resultado explícito para este par durante el recorrido. |
+| 6. Ganadero revoca el vínculo. | DELETE 200, repetición idempotente y liberación de cupo en CI. Hay cobertura Compose del diálogo con repositorio controlado. |
+| 7. Veterinario vuelve a consultar con la misma sesión. | GET del animal devuelve 403 y el inventario queda vacío en CI. Falta el recorrido equivalente en la APK y acreditar que la sesión sigue operativa con una lectura de perfil 200. |
+
+Para Backend queda pendiente adjuntar una traza sanitizada con dos ganaderos, un veterinario, los pasos 2 y 5 y el control de sesión al final. Para Kotlin queda pendiente la secuencia de envío, aceptación, lectura, revocación y recarga con la APK identificada y evidencia del laboratorio autorizado. Los 401 sin JWT y los 403 de la antigua barrera staging no verifican la pérdida de permisos de negocio.
+
 ##### 4.2.2.4. Development Evidence for Sprint Review
 
 La implementación Android incorpora edición y baja de animales, observaciones, invitaciones, vinculaciones y visitas. El backend dispone de los servicios utilizados por estos recorridos. Los siguientes commits permiten localizar los cambios; las fechas corresponden a sus registros Git.
@@ -95,7 +132,7 @@ Pruebas Android: [src/test](https://github.com/upc-pre-202620-1acc0238-13980-Nov
 | anitec-mobile-app-kotlin | main    | [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb) | test(linking): cover contracts, account isolation and bilingual Compose flows | —                   | 11/11/2026   |
 | anitec-platform          | develop | [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9)          | test(mvp): validate integrated backend acceptance flows                       | —                   | 06/11/2026   |
 
-El inventario anterior identifica el código de pruebas versionado en Kotlin/JUnit y Java/JUnit. La sección siguiente registra solicitudes ejecutadas contra staging y capturas de recorridos Android.
+El inventario identifica el código de pruebas versionado. Los conteos de ejecución verificables para las versiones del TF están en 4.2.3.1. Los casos HTTP y las capturas AV2 de la sección siguiente se registran por separado.
 
 ##### 4.2.2.6. Execution Evidence for Sprint Review
 
@@ -120,17 +157,19 @@ En el registro, `emailDelivery: UNCONFIRMED` indicó que el servidor no confirma
 
 Los casos S2-E01 a S2-E12 corresponden a solicitudes directas a la API. Las capturas siguientes documentan las pantallas observadas en Android.
 
-### Android Execution Evidence
+###### Android Execution Evidence
 
-#### Perfil Ganadero
+Fuente GAN-01 a VET-06: capturas del AV2 incorporadas al informe en los commits 03f0094 y b6a83e1. El SHA de la APK, su variante y el destino del backend no quedaron registrados en cada figura. Se cubrieron datos de identificación visibles. Los casos S2-E citados son correlaciones funcionales con la API registrada por separado.
+
+###### Perfil Ganadero
 
 ![GAN-01 Registro de animal: Registro de un nuevo animal, con finca, código, especie, sexo, nombre, raza y fecha de nacimiento.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/animalRegister.png)
 
 **GAN-01.** Registro de animal (US01, S2-E04). La pantalla muestra los campos del formulario de alta.
 
-![GAN-02 Invitación al veterinario: Envío exitoso de invitación al veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/invitation.png)
+![GAN-02 Invitación al veterinario: Formulario para enviar una invitación al veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/invitation.png)
 
-**GAN-02.** Envío de invitación (US14, S2-E07). La interfaz muestra la confirmación del envío al veterinario.
+**GAN-02.** Envío de invitación (US14, S2-E07). El formulario muestra el correo de destino y el aviso de que el vínculo queda pendiente de aceptación. La creación de la invitación se acredita en S2-E07.
 
 ![GAN-03 Veterinario vinculado: Veterinario vinculado a la cuenta del ganadero.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/vinculation.png)
 
@@ -140,7 +179,7 @@ Los casos S2-E01 a S2-E12 corresponden a solicitudes directas a la API. Las capt
 
 **GAN-04.** Próximas visitas (US08, S2-E09). El inicio del ganadero muestra una visita programada.
 
-#### Perfil Veterinario
+###### Perfil Veterinario
 
 ![VET-01 Recepción de invitación: Recepción de la invitación enviada por el ganadero y opciones para aceptarla o rechazarla.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Veterinarian/receiptOfInvitation.png)
 
