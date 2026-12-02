@@ -168,5 +168,26 @@ Se revisaron las opciones disponibles en el detalle de la atención clínica des
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Blocked.
+### KQ-09. Registro y consulta de indicaciones veterinarias
+
+**Historias de usuario:** US19, US20 y US21.
+
+Se evaluó el registro de indicaciones veterinarias relacionadas con el cuidado del animal de prueba y su posterior consulta desde el perfil ganadero.
+
+![KQ-09. Registro de indicaciones](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-09-instruction.png)
+
+**Figura KQ-09.1.** Registro de indicaciones de cuidado desde el perfil veterinario.
+
+![KQ-09. Consulta de indicaciones](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-09-farmer.png)
+
+**Figura KQ-09.2.** Consulta de las indicaciones registradas desde el perfil ganadero.
+
+**Resultado observado:** Las indicaciones registradas por el veterinario se encuentran disponibles para el ganadero. Asimismo, la indicación reciente se visualiza en la pantalla principal del perfil ganadero.
+
+**Limitación:** No se identificó una opción para editar una indicación previamente registrada.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Fail. Se verificó el registro y la consulta, pero no la edición.
 
 
