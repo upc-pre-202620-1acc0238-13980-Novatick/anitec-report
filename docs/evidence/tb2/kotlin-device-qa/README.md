@@ -136,5 +136,24 @@ Desde el perfil veterinario se registró una atención clínica para el animal d
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass.
+### KQ-07. Registro de tratamientos y vacunas
+
+**Historias de usuario:** US10 y US11.
+
+Se evaluó el registro de un tratamiento y una vacuna asociados a la atención clínica del animal de prueba, utilizando información sintética identificada mediante el prefijo QA-JUSTINN.
+
+![KQ-07. Registro de tratamiento](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-07-treatment.png)
+
+**Figura KQ-07.1.** Registro de tratamiento desde el perfil veterinario.
+
+![KQ-07. Registro de vacuna](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-07-vaccine.png)
+
+**Figura KQ-07.2.** Registro de vacunación desde el perfil veterinario.
+
+**Resultado observado:** El tratamiento y la vacuna registrados se encuentran disponibles dentro del detalle de la atención clínica y pueden ser consultados desde el perfil ganadero.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Pass.
 
 
