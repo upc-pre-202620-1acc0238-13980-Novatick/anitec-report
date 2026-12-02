@@ -276,5 +276,18 @@ Se evaluaron los filtros disponibles en el inventario de animales y la navegaci�
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass para los filtros y controles de navegación evaluados.
+### KQ-15. Idioma y accesibilidad visual
+
+**Alcance:** Configuración de idioma y tamaño de texto.
+
+Se revisaron las opciones de configuración disponibles dentro de la aplicación móvil para identificar funcionalidades relacionadas con el idioma y la accesibilidad visual.
+
+**Resultado observado:** No se identificó una opción funcional para cambiar el idioma de la aplicación desde la configuración del perfil.
+
+**Limitación:** No se completó la prueba de cambio de idioma ni la validación de formularios con un tamaño de fuente ampliado desde la configuración de Android.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Blocked.
 
 
