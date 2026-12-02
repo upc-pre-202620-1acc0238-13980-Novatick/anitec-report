@@ -9,7 +9,7 @@
 <p class="cover-main"><strong>Aplicaciones para Dispositivos Móviles</strong></p>
 
 <p class="cover-label"><strong>NRC</strong></p>
-<p class="cover-main"><strong>7630</strong></p>
+<p class="cover-main"><strong>13980</strong></p>
 
 <p class="cover-label"><strong>Docente</strong></p>
 <p class="cover-main"><strong>Mayta Guillermo, Jorge Luis</strong></p>
