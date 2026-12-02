@@ -102,8 +102,11 @@ Estos indicadores miden uso y comprensión. El QA técnico disponible verifica o
 
 #### 1.2.2.4 Lean UX Canvas
 
-La figura conserva la iteración 1 del Lean UX Canvas V2 del proyecto, basado en Gothelf y Seiden (2021). Los supuestos y criterios de medición de esta revisión se especifican en las secciones anteriores.
+La iteración 2 emplea la plantilla V2 en español, traducida y adaptada por Plácido Luna a partir del trabajo de Jeff Gothelf. Los indicadores de la figura corresponden a criterios propuestos de evaluación. [Plantilla de referencia](https://www.figma.com/community/file/1515924339554891533/lean-ux-canvas-v2-0-de-jeff-gothelf).
 
-<div class="page-break"></div>
-
-<img src="../../assets/images/leanux/leanux-canva.png" alt="Lean UX Canvas V2 de ANITEC, iteración 1 histórica" width="100%">
+<div class="lean-canvas-sheet">
+<figure>
+<img src="../../assets/images/leanux/lean-ux-canvas-v2-iteracion-2.png" alt="Lean UX Canvas V2 de ANITEC. Iteración 2.">
+<figcaption>Lean UX Canvas V2 de ANITEC, iteración 2.</figcaption>
+</figure>
+</div>

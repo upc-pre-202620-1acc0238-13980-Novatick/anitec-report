@@ -347,6 +347,36 @@ jobs:
             page-break-before: always;
           }
 
+          @page lean-canvas {
+            size: A4 landscape;
+            margin: 12mm 16mm 14mm;
+          }
+
+          .lean-canvas-sheet {
+            page: lean-canvas;
+          }
+
+          .lean-canvas-sheet figure,
+          .event-storming-figure {
+            margin: 10px 0;
+            break-inside: avoid;
+          }
+
+          .lean-canvas-sheet img,
+          .event-storming-figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin: 0 auto 6px;
+          }
+
+          .lean-canvas-sheet figcaption,
+          .event-storming-figure figcaption {
+            font-size: 9pt;
+            text-align: center;
+            color: #334155;
+          }
+
           /* Evita que un título quede solo al final de una página */
           h1,
           h2,
