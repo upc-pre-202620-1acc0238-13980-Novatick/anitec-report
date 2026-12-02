@@ -1,3 +1,4 @@
+// Modelo conceptual de AV2. Para la implementación TF, véanse las fuentes tf-*.puml.
 workspace "ANITEC - Arquitectura de software" "Diagramas de contexto y contenedores de ANITEC." {
 
     !impliedRelationships false

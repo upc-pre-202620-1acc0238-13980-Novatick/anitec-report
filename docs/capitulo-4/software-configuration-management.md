@@ -232,6 +232,10 @@ La clave staging se proporciona por un canal privado y se introduce en el formul
 
 Las operaciones de negocio requieren una sesión y los permisos del perfil. El ganadero autoriza la vinculación y el veterinario consulta únicamente la información habilitada por ese vínculo. El cierre de sesión utiliza el servicio de autenticación y el almacenamiento privado de la aplicación.
 
+##### Despliegue y contrato para el TF
+
+El backend académico v1.0.1 se aloja en Render con PostgreSQL 18.7 en Neon, veinte migraciones Flyway y correo transaccional de Resend. Se mantiene la URL histórica [API v1](https://anitec-staging.onrender.com/api/v1/). [Swagger UI](https://anitec-staging.onrender.com/api-docs/) y el [contrato OpenAPI](https://anitec-staging.onrender.com/v3/api-docs) describen endpoints y seguridad Bearer. La aplicación Kotlin en Android se distribuye por APK firmada. GitHub Actions compila y verifica Backend y Android por separado. Flutter consume el mismo contrato como cliente proyectado, con implementación y evidencia pendientes.
+
 ##### Comprobaciones del incremento
 
 - Se verificó el acceso al backend de staging desde un entorno externo y el rechazo de claves ausentes o incorrectas.

@@ -1,3 +1,4 @@
+// Modelo conceptual de AV2. Para la implementación TF, véanse las fuentes tf-*.puml.
 workspace "ANITEC - Deployment" "Despliegue propuesto de ANITEC." {
 
     !impliedRelationships false

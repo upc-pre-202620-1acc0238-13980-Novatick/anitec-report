@@ -37,7 +37,7 @@ La coordinación del Sprint 2 se distribuye entre gestión del ganado, vinculaci
 | Mauricio Silva, Ghiou Justinn           | Justinn2006     | C                  | C                       | L                | C                    | C                        |
 | Montes Zamora, Edgar Alexander Mauricio | Zenkit0         | C                  | C                       | C                | L                    | C                        |
 
-L identifica al responsable de coordinar el aspecto y C al colaborador. La coordinación comprende organizar las tareas, reunir las observaciones y comunicar los resultados de la revisión.
+L identifica al responsable de coordinar el aspecto y C al colaborador. Los aportes con evidencia se documentan en 4.2.2.9. La coordinación comprende organizar las tareas, reunir las observaciones y comunicar los resultados de la revisión.
 
 ##### 4.2.2.3. Sprint Backlog 2
 
@@ -378,16 +378,17 @@ En conclusión, el despliegue realizado permitió disponer de un entorno remoto 
 
 El historial distingue cambios funcionales, pruebas, documentación y operaciones de integración. Los nombres de la tabla corresponden a la autoría registrada en GitHub.
 
-| Autor en GitHub | Aporte registrado | Evidencia |
-| --- | --- | --- |
-| TheCap213 | Implementación Android de edición y baja de animales y registro de observaciones. | [0bd45fd](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/0bd45fd), [4426451](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/4426451) |
-| TheCap213 | Integración Android de invitaciones, vínculos y pruebas de contratos, aislamiento y flujos Compose. | [a4a74cf](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/a4a74cf), [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb) |
-| TheCap213 | Implementación Android de agenda veterinaria, programación y próximas visitas del ganadero. | [9c92f5f](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/9c92f5f), [47a29fd](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/47a29fd) |
-| TheCap213 | Incorporación de próximas visitas del ganadero y de casos automatizados de aceptación del backend. | [1bb9787](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/1bb9787), [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9) |
-| Richard Lozano | Documentación de implementación y validación del Sprint 2, capturas de servicios y secuencia del video de equipo. | [c7cb511](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c7cb511), [4473d98](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4473d98), [ac0262c](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ac0262c) |
-| ZenkiGZ | Incorporación de capturas de ejecución Android de ganadero y veterinario. | [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094), [b6a83e1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/b6a83e1) |
-| TheCap213 | Incorporación de las capturas de despliegue y actualización de la documentación de resultados. | [4ab3556](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4ab3556), [dc37aeb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/dc37aeb) |
-| Mauricio Zamora | Integración de las evidencias de ejecución Android en la rama del informe. | [PR 37](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/37) |
+| Integrante y cuenta verificada | Repositorio · aporte | Historia o alcance | Evidencia y resultado |
+| --- | --- | --- | --- |
+| Jorge Brayan Ayala Fernández · jorgeayaladev | Report · autoría documental. | Backlog, estimación e Impact Mapping. | [a0e1cf0](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/a0e1cf0), [890db99](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/890db99). Se registraron historias y estimaciones. |
+| Johan Yonel León Morales · TheCap213 | Kotlin · desarrollo y pruebas. | US05, US06, US07, US08 y US14–US18. | [a4a74cf](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/a4a74cf), [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb), [9c92f5f](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/9c92f5f). Vinculación, navegación, programación y cobertura automatizada. |
+| Johan Yonel León Morales · TheCap213 | Platform · pruebas. | US07 y US08; aceptación integrada del MVP. | [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9), [1bb9787](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/1bb9787). Pruebas y consulta de próximas visitas. |
+| Johan Yonel León Morales · TheCap213 | Report · consolidación documental. | Despliegue y resultados del Sprint 2. | [4ab3556](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4ab3556), [dc37aeb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/dc37aeb). Evidencias de Render y ajustes al Student Outcome. |
+| Richard Enrique Lozano León · Richard Lozano | Report · documentación y recopilación. | US05–US08, US14–US18 y colaboración. | [c7cb511](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c7cb511), [4473d98](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4473d98), [ac0262c](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ac0262c). Casos y capturas de servicios, registro del video de equipo. |
+| Ghiou Justinn Mauricio Silva · Justinn2006 | Report · implementación del flujo documental. | Portada y generación de PDF. | [ff9b6dc](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ff9b6dc), [77b790d](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/77b790d). Ajustes al generador y presentación. |
+| Edgar Alexander Mauricio Montes Zamora · Zenkit0 | Report · aporte de capturas e integración. | US07, US08, US14–US17. | [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094), [b6a83e1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/b6a83e1), [PR 37](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/37). Se incorporaron capturas de ambos roles. La integración se registra por separado de la autoría. |
+
+Las responsabilidades de 4.2.2.2 documentan la coordinación prevista. Para acreditar actividades adicionales, Jorge aportará evidencia de revisiones de servicios; Johan, registros de ejecución o coordinación que falten; Richard, fuentes de las capturas y de su revisión; Justinn, pruebas de agenda o contraste con Figma; Edgar, constancias de revisión de Render y PostgreSQL. Los registros deben identificar actividad, fecha, versión y resultado.
 
 ###### Video About-the-Team
 

@@ -1,0 +1,18 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName "Arial"
+skinparam defaultFontSize 15
+skinparam ArrowColor #235643
+skinparam componentBackgroundColor #E8F4ED
+skinparam componentBorderColor #235643
+skinparam rectangleBorderColor #235643
+skinparam wrapWidth 205
+actor Ganadero as g
+actor Veterinario as v
+rectangle "ANITEC\nGestión ganadera y atención veterinaria" as system
+cloud "Resend\nCorreo transaccional" as resend
+g --> system : inventario y vínculos
+v --> system : animales autorizados, agenda y atención
+system --> resend : solicita OTP e invitaciones
+@enduml

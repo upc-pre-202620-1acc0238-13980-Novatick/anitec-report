@@ -4,7 +4,7 @@
 
 El diseño táctico de ANITEC documenta las clases y relaciones de Livestock Management, Veterinary Care, Veterinary Linking, Subscriptions e Identity and Access. La implementación móvil de AV2 utiliza Kotlin y Jetpack Compose en Android. El backend utiliza Java, Spring Boot y PostgreSQL. Los diagramas describen el diseño del dominio e incluyen la propuesta de almacenamiento local para consulta sin conexión.
 
-La ampliación a iOS podría reutilizar lógica mediante Kotlin Multiplatform y compartir interfaz mediante Compose Multiplatform.
+Los diagramas y contratos de este apartado son modelos de diseño. Los adaptadores para Stripe, FCM y la persistencia de fichas local permanecen como propuestas. La aplicación publicada es Android nativa. El segundo cliente previsto usa Flutter y Dart, inicialmente para Android. Véase 2.5.3.4 para los componentes implementados.
 
 ## Convenciones del diseño móvil
 

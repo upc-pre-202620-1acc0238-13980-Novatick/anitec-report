@@ -1,0 +1,27 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName "Arial"
+skinparam defaultFontSize 15
+skinparam ArrowColor #235643
+skinparam componentBackgroundColor #E8F4ED
+skinparam componentBorderColor #235643
+skinparam rectangleBorderColor #235643
+skinparam wrapWidth 205
+rectangle "Cliente Android" {
+ component "Pantallas Compose" as ui
+ component "ViewModels + StateFlow" as vm
+ component "Repositorios / Retrofit / OkHttp" as net
+}
+rectangle "API Spring Boot" {
+ component "Controladores REST + autorización JWT" as rest
+ component "Identidad / Ganado / Vinculación\nAtención / Suscripciones" as cases
+ component "Adaptadores JPA / correo" as adapters
+}
+ui --> vm
+vm --> net
+net --> rest : HTTPS
+rest --> cases : rol, propiedad y vínculo
+cases --> adapters
+
+@enduml

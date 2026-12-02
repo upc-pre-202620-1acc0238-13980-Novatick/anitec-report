@@ -16,4 +16,8 @@
 
 - Con las solicitudes directas a staging se comprobó que el nombre editado del animal se conservó al volver a iniciar sesión y que la baja lógica cambió su estado a inactivo. Las capturas Android muestran los recorridos de vinculación y visitas de ganadero y veterinario, así como el formulario de registro de animales.
 
+- El TF documenta Backend v1.0.1 y Android v1.0.3. La regresión de backend incluye revocación y denegación con una sesión veterinaria vigente. Está pendiente completar la trazabilidad de ese escenario en la APK y registrar la aceptación formal de las historias del Sprint 2.
+
+- Las pruebas con la APK, HTTP, CI y repositorios controlados cubren alcances diferentes. La validación externa con usuarios, la evaluación de conectividad en campo y el cliente Flutter requieren evidencias adicionales.
+
 </div>
