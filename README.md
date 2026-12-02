@@ -77,6 +77,7 @@
 | 0.9 | 02/12/2026 | Equipo NOVATICK | Incorporación del diseño relacional general y por Bounded Context, verificado con PostgreSQL V20, y correcciones de redacción del capítulo I. |
 | 0.10 | 02/12/2026 | Equipo NOVATICK | Consolidación de Sprint Backlogs y contribuciones TB2. Verificación del cliente Flutter inicial y del binario Kotlin v1.0.3. |
 | 0.11 | 02/12/2026 | Equipo NOVATICK | Evidencia de landing, distribución interna de Kotlin y pruebas funcionales en dispositivo físico. |
+| 0.12 | 02/12/2026 | Equipo NOVATICK | Casos LD, FD y KQ, capturas de ejecución, guía completa de distribución Kotlin y auditoría de enlaces TB2. |
 
 </div>
 
@@ -227,3 +228,5 @@ Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una ra
 - [Glosario](docs/cierre/glosario.md)
 - [Bibliografía](docs/cierre/bibliografia.md)
 - [Anexos](docs/anexos/README.md)
+  - [Anexo 6. Casos LD de landing y distribución Kotlin](#tb2-ld)
+  - [Anexo 7. Ejecución de pruebas KQ en dispositivo físico](#tb2-kq)

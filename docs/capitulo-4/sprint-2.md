@@ -80,7 +80,7 @@ Los **29 puntos** corresponden al alcance planificado. Los hitos técnicos hist�
 
 ###### Cierre de aceptación del Sprint 2
 
-La revisión en dispositivo documentó baja y filtros (KQ-12), observaciones (KQ-03), invitación y vínculo activo (KQ-04) y la visita visible en ambos perfiles (KQ-05). La revocación con la misma sesión veterinaria (KQ-11) quedó pendiente. Se conservan los 29 puntos planificados. La aceptación formal se documenta por separado. [Matriz y capturas de Justinn](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/c1b67f1452e0c0552200c19d89699f0451cd938b/docs/evidence/tb2/kotlin-device-qa/README.md).
+La revisión en dispositivo documentó baja y filtros (KQ-12), observaciones (KQ-03), invitación y vínculo activo (KQ-04) y la visita visible en ambos perfiles (KQ-05). La revocación con la misma sesión veterinaria (KQ-11) quedó pendiente. Se conservan los 29 puntos planificados. La aceptación formal se documenta por separado. [Ejecución de KQ-11 y casos relacionados](#tb2-kq-11).
 
 Los puntos proceden del Product Backlog. El estado histórico del tablero se conserva. Debajo se documenta el cierre retrospectivo con el alcance verificable de cada historia.
 
