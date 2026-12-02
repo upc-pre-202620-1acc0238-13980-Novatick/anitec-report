@@ -238,5 +238,22 @@ Se registró un segundo animal de prueba identificado como QA-JUSTINN-ANIMAL-B p
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass para el cambio de estado y filtrado.
+### KQ-13. Verificación visual de formularios
+
+**Alcance:** QA-001 y QA-002.
+
+Se consideró la revisión de los componentes visuales relacionados con la autenticación y la selección de horarios dentro de los formularios de la aplicación móvil.
+
+![KQ-13. Selector de horario](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-13-time-picker.png)
+
+**Figura KQ-13.** Componente de selección de horario utilizado durante la programación de visitas veterinarias.
+
+**Resultado observado:** Se utilizó la funcionalidad de programación de visitas durante las pruebas funcionales.
+
+**Limitación:** La evidencia disponible no permite confirmar todos los criterios específicos de distribución visual del formulario OTP y edición manual de horas y minutos.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Blocked para la validación completa de los criterios visuales.
 
 
