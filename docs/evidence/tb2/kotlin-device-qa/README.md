@@ -50,3 +50,23 @@ Se verificó el acceso a la aplicación móvil ANITEC desde un dispositivo físi
 **KQ-01B.** Perfil veterinario, 02/12/2026, versión de referencia Kotlin v1.0.3. La pantalla principal presenta las opciones de consulta de ganaderos vinculados, agenda y atención veterinaria.
 
 **Resultado observado:** Acceso correcto a las interfaces correspondientes a ambos perfiles.
+
+### KQ-02. Registro y edición de animales
+
+**Historias de usuario:** US01, US02, US03 y US04.
+
+Se evaluó el recorrido de gestión del inventario desde el perfil ganadero, considerando el registro de un animal con datos sintéticos, la consulta de su ficha y la actualización de su información.
+
+#### Registro del animal
+
+![KQ-02. Registro del animal](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-02-animal.png)
+
+**KQ-02A.** Perfil ganadero, 02/12/2026, Kotlin v1.0.3. Registro del animal de prueba mediante los campos de identificación y características del ganado.
+
+#### Actualización de datos
+
+![KQ-02. Actualización del animal](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-02-edited.png)
+
+**KQ-02B.** Perfil ganadero, 02/12/2026, Kotlin v1.0.3. Consulta de la información del animal después de realizar la actualización de sus datos.
+
+**Resultado observado:** Registro y actualización de información del animal documentados mediante las capturas del recorrido.
