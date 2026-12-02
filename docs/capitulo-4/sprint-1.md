@@ -10,56 +10,73 @@ El primer sprint comprende la presentación pública de ANITEC, el diseño de in
 
 ##### 4.2.1.1. Sprint Planning 1
 
-El objetivo del sprint es establecer las funciones iniciales para presentar ANITEC y permitir al ganadero acceder a su cuenta y gestionar la información de sus animales.
+| Elemento | Registro |
+| --- | --- |
+| Sprint | Sprint 1 |
+| Fecha | Sin registro de reunión |
+| Hora | Sin registro de reunión |
+| Lugar | Sin registro de reunión |
+| Preparado por | Equipo NOVATICK (documentación) |
+| Asistentes | Sin lista histórica de asistencia |
+| Review anterior | Primer sprint |
+| Retrospectiva anterior | Primer sprint |
+| Sprint Goal | Presentar ANITEC y habilitar el acceso del ganadero y la gestión básica de animales. Demostración: acceder y consultar la ficha de un animal. |
+| Velocidad | Referencia de planificación de 31 puntos por sprint. Velocidad medida sin registro. |
+| Sum of Story Points | 32 puntos planificados. US30, US01–US04, US25–US28 y TS01. |
 
-| Elemento                     | Descripción                                                                                       |
-| ---------------------------- | ------------------------------------------------------------------------------------------------- |
-| Sprint                       | Sprint 1                                                                                          |
-| Objetivo                     | Presentar la solución y desarrollar las operaciones iniciales de acceso y gestión del inventario. |
-| Historias seleccionadas      | US30, US01, US02, US03, US04, US25, US26, US27, US28 y TS01.                                      |
-| Puntos planificados          | 32 story points, según el Product Backlog.                                                        |
-| Velocidad objetivo           | Aproximadamente 31 puntos por sprint. No corresponde a una velocidad medida.                      |
-| Revisión del sprint anterior | No aplica por tratarse del primer sprint de implementación.                                       |
-| Retrospectiva anterior       | No aplica por tratarse del primer sprint de implementación.                                       |
-| Coordinación                 | Distribución del trabajo entre landing page, backend, interfaces móviles y documentación.         |
-
-El cierre de las historias depende del cumplimiento de sus criterios de aceptación y de las pruebas correspondientes.
+[Registro histórico del Sprint 1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/5948169).
 
 ##### 4.2.1.2. Aspect Leaders and Collaborators
 
-La siguiente tabla registra las responsabilidades y las tareas de apoyo propuestas para completar la revisión del incremento.
+El registro histórico concentra la API y despliegue en Jorge, la landing en Richard y el diseño y la documentación en Johan. L indica liderazgo documentado. C indica colaboración y C* colaboración propuesta.
 
-| Integrante                             | Responsabilidad                                                                   | Situación                                                                        |
-| -------------------------------------- | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Johan Yonel León Morales               | Diseño de interfaces, organización del informe e incorporación de evidencias.     | Diseño realizado y documentación en actualización.                               |
-| Jorge Brayan Ayala Fernández           | Desarrollo, pruebas y despliegue del backend, y preparación de pantallas móviles. | Backend desplegado, con pruebas locales y evidencia de inicio de sesión público. |
-| Richard Enrique Lozano León            | Implementación y publicación de la landing page.                                  | Publicada en GitHub Pages.                                                       |
-| Ghiou Justinn Mauricio Silva           | Revisar las pantallas principales frente a los mock-ups.                          | Tarea propuesta, pendiente de confirmación.                                      |
-| Edgar Alexander Mauricio Montes Zamora | Apoyar la revisión del acceso público y de las evidencias del despliegue.         | Participación pendiente de confirmación.                                         |
+<div class="sprint-roster">
+
+| Team Member | GitHub Username | Landing | API e inventario | Diseño y móvil | Informe |
+| --- | --- | --- | --- | --- | --- |
+| Jorge Brayan Ayala Fernández | jorgeayaladev | — | L | C | — |
+| Johan Yonel León Morales | TheCap213 | — | — | L | L |
+| Richard Enrique Lozano León | AikoLz | L | — | — | C |
+| Ghiou Justinn Mauricio Silva | Justinn2006 | — | — | C* | — |
+| Edgar Alexander Mauricio Montes Zamora | Zenkit0 | — | C* | — | — |
+
+</div>
 
 ##### 4.2.1.3. Sprint Backlog 1
 
-El Sprint Backlog descompone las historias seleccionadas en tareas. Los estados corresponden al avance documentado en esta versión del informe.
+El primer incremento reúne identidad, inventario, API y presentación del producto. T01–T15 y sus responsables constan en el registro del Sprint 1. Los códigos S1-R identifican la descomposición reconstruida.
 
-| Tarea | Historias relacionadas  | Descripción                                                        | Responsable        | Estado                                                                          |
-| ----- | ----------------------- | ------------------------------------------------------------------ | ------------------ | ------------------------------------------------------------------------------- |
-| T01   | US30                    | Implementar y publicar la landing page.                            | Richard            | Publicada. Contenidos legales y de contacto pendientes.                         |
-| T02   | US30                    | Documentar las pruebas de navegación y adaptación móvil.           | Johan              | Evidencias incorporadas.                                                        |
-| T03   | US25, US26              | Implementar el registro de cuentas y la verificación de correo.    | Jorge              | Código disponible. Validación completa pendiente.                               |
-| T04   | US27, US28              | Implementar el inicio y cierre de sesión.                          | Jorge              | Inicio probado localmente y en Render. Evidencia de cierre pendiente.           |
-| T05   | US01                    | Implementar el registro de animales.                               | Jorge              | Código disponible. Evidencia del resultado de registro pendiente.               |
-| T06   | US02, US03              | Implementar las consultas del inventario y de la ficha del animal. | Jorge              | Pruebas locales documentadas.                                                   |
-| T07   | US04                    | Implementar la actualización de datos del animal.                  | Jorge              | Prueba local documentada.                                                       |
-| T08   | TS01                    | Proteger las operaciones mediante autenticación y permisos.        | Jorge              | Rechazo sin autenticación comprobado. Revisión de permisos pendiente.           |
-| T09   | TS01                    | Configurar la documentación de servicios en Swagger.               | Jorge              | Disponible localmente y desde la dirección pública.                             |
-| T10   | US01-US04, US25-US28    | Diseñar los mock-ups de las pantallas del sprint.                  | Johan              | Diseño realizado.                                                               |
-| T11   | US01-US04, US25-US28    | Implementar las pantallas móviles y conectarlas con los servicios. | Jorge              | Desarrollo de pantallas en curso. Integración pendiente.                        |
-| T12   | US01-US04, US25-US28    | Revisar las pantallas frente a los mock-ups.                       | Justinn, propuesto | Pendiente de confirmación y ejecución.                                          |
-| T13   | TS01                    | Desplegar el backend en Render.                                    | Jorge              | Desplegado, con evidencia de inicio de sesión exitoso.                          |
-| T14   | TS01                    | Revisar el acceso público y las evidencias del despliegue.         | Edgar, propuesto   | Evidencias disponibles. Participación en la revisión pendiente de confirmación. |
-| T15   | Todas las seleccionadas | Consolidar la documentación y las evidencias del sprint.           | Johan              | En curso.                                                                       |
+Todas las horas de esta tabla son estimaciones retrospectivas para planificación. En los registros consultados no constan estimaciones originales por tarea.
 
-Los 32 puntos representan el alcance planificado y no se contabilizan como completados en su totalidad. Permanecen pendientes la integración móvil y las validaciones indicadas en la tabla.
+<div class="sprint-backlog">
+
+**Sprint 1 · Descomposición por tarea**
+
+| User Story ID | Title | Task ID | Title / Description | Estimation (Hours) | Assigned To | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| US30 | Consultar presentación de ANITEC | T01 | Implementar y publicar la landing page. | 6 | Richard | Publicación acreditada |
+| US30 | Consultar presentación de ANITEC | T02 | Documentar navegación, enlaces y adaptación móvil. | 4 | Johan | Evidencia documentada |
+| US25 | Registrar cuenta | T03 | Implementar registro de cuenta. T03 también abarcaba US26. | 6 | Jorge | Código disponible |
+| US26 | Verificar correo electrónico | S1-R16 | Separar verificación de correo y sus escenarios de revisión. | 6 | Jorge (propuesta) | Validación por acreditar |
+| US27 | Iniciar sesión | T04 | Implementar inicio de sesión. T04 también abarcaba US28. | 5 | Jorge | Inicio comprobado |
+| US28 | Cerrar sesión | S1-R17 | Revisar invalidación de sesión y reunir evidencia de cierre. | 4 | Jorge (propuesta) | Evidencia por acreditar |
+| US01 | Registrar animal | T05 | Implementar formulario y persistencia de animales en la API. | 6 | Jorge | Código disponible |
+| US02 | Consultar inventario de animales | T06 | Comprobar consulta del inventario. T06 también abarcaba US03. | 5 | Jorge | Prueba local documentada |
+| US03 | Consultar ficha del animal | S1-R18 | Separar comprobación de la ficha de un animal en la API. | 4 | Jorge (propuesta) | Prueba local documentada |
+| US04 | Actualizar datos del animal | T07 | Actualizar datos del animal y verificar el resultado persistido. | 5 | Jorge | Prueba local documentada |
+| TS01 | Proveer operaciones de la API con control de acceso | T08 | Restringir acceso a operaciones y comprobar el rechazo anónimo. | 6 | Jorge | Rechazo anónimo acreditado |
+| TS01 | Proveer operaciones de la API con control de acceso | T09 | Configurar la documentación Swagger y comprobar su acceso. | 4 | Jorge | Swagger disponible |
+| US01–US04, US25–US28 | Inventario e identidad | T10 | Diseñar los mock-ups del acceso y la gestión del inventario. | 8 | Johan | Diseño acreditado |
+| US25–US28 | Identidad y acceso | T11 | Preparar interfaces móviles para el acceso y su integración REST. | 8 | Jorge | En curso en el Sprint 1 |
+| US01–US04 | Gestión de inventario | S1-R19 | Separar la integración de pantallas de inventario con la API. | 8 | Jorge (propuesta) | Integración pendiente en el Sprint 1 |
+| US01–US04, US25–US28 | Inventario e identidad | T12 | Contrastar navegación móvil y pantallas con los mock-ups. | 4 | Justinn (propuesto) | Sin confirmación histórica |
+| TS01 | Proveer operaciones de la API con control de acceso | T13 | Desplegar el backend y acreditar una operación de acceso. | 6 | Jorge | Despliegue e inicio acreditados |
+| TS01 | Proveer operaciones de la API con control de acceso | T14 | Revisar acceso público y evidencia de despliegue. | 4 | Edgar (propuesto) | Colaboración sin confirmar |
+| Transversal | Trabajo del incremento | T15 | Consolidar el registro de desarrollo y evidencias del sprint. | 6 | Johan | En curso en el Sprint 1 |
+
+</div>
+
+Los **32 puntos** representan el alcance planificado. La evidencia y las propuestas de colaboración corresponden al periodo del Sprint 1.
 
 ##### 4.2.1.4. Development Evidence for Sprint Review
 
@@ -243,6 +260,6 @@ Las estadísticas corresponden a los commits incluidos en main durante el period
 
 ![Historial de ramas e integraciones](../../assets/images/capitulo-4/sprint-1/collaboration/report-network-graph.png)
 
-El gráfico presenta la relación entre las ramas de trabajo y las ramas de integración. La cantidad de commits complementa el seguimiento, pero no representa por sí sola el esfuerzo de cada integrante.
+El gráfico vincula las ramas de trabajo con las ramas de integración. Los commits del informe respaldan la documentación de la landing y del incremento inicial. [Evidencia de la landing](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/efcb540) · [Registro del Sprint 1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/5948169).
 
 </div>
