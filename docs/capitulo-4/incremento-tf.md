@@ -184,6 +184,17 @@ Se interrumpió manualmente la conectividad mientras la aplicación permanecía 
 
 
 
+**CQ-03. Modo avión**
+
+Se activó el modo avión y se verificó el comportamiento de la aplicación al intentar consultar la información de un animal sin conexión a internet.
+
+**Figura CQ-03.** Consulta de información con el dispositivo en modo avión. 
+
+![CQ-03. Modo avión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-03-airplane.png)
+
+
+
+
 
 ###### Cliente Flutter
 
