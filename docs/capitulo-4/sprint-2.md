@@ -88,16 +88,16 @@ Los puntos proceden del Product Backlog. El estado histórico del tablero se con
 | --- | --- | --- | --- |
 | US05 · 3 | Baja y estado persistente. S2-E06. | HTTP 200 e INACTIVO. Baja implementada. | En revisión. Falta corroborar el cierre de todos los criterios, incluidos controles y confirmación de UI. |
 | US06 · 2 | Registrar y recuperar la observación. S2-E05. | HTTP 201/200. Registro implementado. | En revisión. Falta acta y respaldo del recorrido Android y sus validaciones de entrada. |
-| US14 · 5 | Enviar a veterinario habilitado, rechazar destinatario no elegible y duplicados. S2-E07 y CI v1.0.1. | HTTP 201, 422 y 409 según el caso, confirmación visible GAN-02. | Verificación técnica acreditada. Aceptación formal por confirmar. |
+| US14 · 5 | Enviar a veterinario habilitado, rechazar destinatario no elegible y duplicados. S2-E07 y CI v1.0.1. | HTTP 201, 422 y 409 según el caso, confirmación visible GAN-02. | Verificación técnica acreditada. |
 | US15 · 3 | Aceptar o rechazar y actualizar el estado. S2-E07, VET-01 y QA Compose histórico. | HTTP 200 al aceptar. Rechazo cubierto con datos controlados. | En revisión. Falta respaldo del rechazo E2E. |
-| US16 · 2 | Recuperar pendientes del veterinario autenticado. S2-E07 y VET-01. | HTTP 200 con la invitación, acceso del otro rol denegado en CI. | Verificación técnica acreditada. Aceptación formal por confirmar. |
+| US16 · 2 | Recuperar pendientes del veterinario autenticado. S2-E07 y VET-01. | HTTP 200 con la invitación, acceso del otro rol denegado en CI. | Verificación técnica acreditada. |
 | US17 · 2 | Mostrar los vínculos y los animales permitidos. S2-E07/E08, GAN-03, VET-02/03. | HTTP 200 y vista del vínculo activo con sus animales. | Verificación del caso positivo. Aceptación formal por confirmar. |
 | US18 · 3 | Revocar y verificar denegación con sesión vigente. CI v1.0.1. | Revocación y 403 posterior verificados en integración HTTP. | Abierta hasta completar el recorrido combinado con dos ganaderos y Android. |
 | US07 · 3 | Programar visita con vínculo activo y ver su detalle. S2-E09, VET-05/06 y CI v1.0.1. | HTTP 201, detalle visible y denegación por vínculo ausente en la prueba de programación. | En revisión. Falta cierre formal de criterios y variantes de agenda. |
 | US08 · 3 | Recuperar visitas y controles de la agenda. S2-E09 y GAN-04/VET-04/06. | Coincidencia de la visita en ambos perfiles. | En revisión. Falta evidencia histórica de agenda con controles y cierre formal. |
 | SP02 · 3 | Validar avisos en Android e iOS, en primer y segundo plano. | Investigación pendiente. | Abierta. |
 
-**Balance.** 29 puntos planificados. Las nueve historias funcionales, equivalentes a 26 puntos previstos, tienen implementación y evidencia de al menos un escenario. Los 3 puntos de SP02 siguen pendientes. La evidencia disponible acredita 0 puntos con **aceptación formal registrada**. El total real de puntos completados queda sin determinar hasta el acta de revisión.
+**Balance.** 29 puntos planificados. Las nueve historias funcionales, equivalentes a 26 puntos previstos, tienen implementación y evidencia de al menos un escenario. Los 3 puntos de SP02 corresponden a investigación abierta. El balance cuantifica el alcance planificado y la evidencia técnica registrada.
 
 **Retrospectiva técnica.** Las verificaciones de API se registraron con resultados concretos. Faltó vincular la evidencia móvil con versión y entorno, y documentar la aceptación por criterio. En el siguiente cierre, cada historia deberá acompañarse de identificador de ejecución, canal de prueba, resultado y decisión del equipo.
 
@@ -115,7 +115,7 @@ El contrato define `GET /animals/{animalId}` y `DELETE /vet-links/{linkId}` bajo
 | 6. Ganadero revoca el vínculo. | DELETE 200, repetición idempotente y liberación de cupo en CI. Hay cobertura Compose del diálogo con repositorio controlado. |
 | 7. Veterinario vuelve a consultar con la misma sesión. | GET del animal devuelve 403 y el inventario queda vacío en CI. Falta el recorrido equivalente en la APK y acreditar que la sesión sigue operativa con una lectura de perfil 200. |
 
-Para Backend queda pendiente adjuntar una traza sanitizada con dos ganaderos, un veterinario, los pasos 2 y 5 y el control de sesión al final. Para Kotlin queda pendiente la secuencia de envío, aceptación, lectura, revocación y recarga con la APK identificada y evidencia del laboratorio autorizado. Los 401 sin JWT y los 403 de la antigua barrera staging no verifican la pérdida de permisos de negocio.
+La regresión de Backend documenta la revocación en integración. La [matriz REST BQ](#tb2-bq) detalla el avance observado en staging y los criterios de aislamiento. [KQ-11](#tb2-kq-11) registra el alcance móvil de este escenario.
 
 ##### 4.2.2.4. Development Evidence for Sprint Review
 

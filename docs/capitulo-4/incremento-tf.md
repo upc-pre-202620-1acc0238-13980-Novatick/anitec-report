@@ -116,10 +116,6 @@ Fechas en hora de Lima. Los conteos se atribuyen al SHA y al alcance de cada eje
 | 01/12/2026 · anitec-mobile-app-kotlin · fix/kotlin-qa-v1.0.3 · candidata en `6c1f243` y `cd3fee0`. [PR 25](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/pull/25) | Windows, Gradle/JVM, repositorios controlados. | 61 pruebas focalizadas aprobadas según el registro técnico. La cifra corresponde a la candidata, y no se traslada al CI final. |
 | 01/12/2026 · Android instrumentado y revisión dirigida · v1.0.3. [PR 25](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/pull/25) | Pixel 4a, API 34. Compose con repositorio controlado y recorridos manuales de hora y navegación. | Pasó un caso instrumentado inicial de reprogramación. La tanda final quedó inconclusa por el ejecutor. Se comprobó manualmente el selector de hora y los filtros del inventario. |
 
-###### Cliente Flutter
-
-Las ejecuciones acreditadas en esta sección corresponden a Backend y Kotlin. El repositorio Flutter aporta evidencia de código fuente inicial.
-
 La revisión manual de Justinn aportó comprobaciones en un segundo dispositivo. El selector de hora y los filtros se observaron en el recorrido. La prueba de alineación OTP de QA-001, los límites de hora de QA-002 y el gesto predictivo de QA-006 no se acreditaron en esa ejecución. La matriz siguiente presenta los resultados manuales. El [Anexo 7](#tb2-kq) contiene la ejecución detallada.
 
 <div id="tb2-kq-matriz"></div>
@@ -140,12 +136,14 @@ El 2 de diciembre de 2026 se registraron 10 casos aprobados, uno fallido, tres b
 | [KQ-08](#tb2-kq-08) | US12 | Opción no identificada | Bloqueado |
 | [KQ-09](#tb2-kq-09) | US19, US20 y US21 | Registro y consulta correctos. edición no disponible | Fallido |
 | [KQ-10](#tb2-kq-10) | US13 | Historial disponible en ambos perfiles | Aprobado |
-| [KQ-11](#tb2-kq-11) | US18 | Prueba simultánea pendiente | Sin ejecutar |
+| [KQ-11](#tb2-kq-11) | US18 | Sin registro con sesión simultánea | Sin ejecutar |
 | [KQ-12](#tb2-kq-12) | US05 | Animal inactivo y filtros operativos | Aprobado |
-| [KQ-13](#tb2-kq-13) | QA-001 y QA-002 | Horario validado. alineación visual OTP pendiente | Bloqueado |
+| [KQ-13](#tb2-kq-13) | QA-001 y QA-002 | Horario validado. Alineación visual OTP no comprobada | Bloqueado |
 | [KQ-14](#tb2-kq-14) | QA-003, QA-004 y QA-006 | Filtros y controles de retroceso operativos | Aprobado |
 | [KQ-15](#tb2-kq-15) | Idioma y accesibilidad visual | Cambio de idioma no disponible. fuente ampliada no evaluada | Bloqueado |
-| [KQ-16](#tb2-kq-16) | Comparación con Figma | Comparación pendiente | Sin ejecutar |
+| [KQ-16](#tb2-kq-16) | Comparación con Figma | Sin contraste por pantalla | Sin ejecutar |
+
+La [matriz REST BQ](#tb2-bq) distingue los pasos parciales observados en staging de las comprobaciones de autorización que solo constan como criterios. La suite automatizada de Backend acredita los escenarios de revocación en un entorno de integración.
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -158,7 +156,7 @@ El 2 de diciembre de 2026 se registraron 10 casos aprobados, uno fallido, tres b
 | Android con repositorios controlados | Los casos JVM/Compose verifican manejo de errores, transiciones, filtros y lecturas posteriores a mutaciones. Los datos son sintéticos. |
 | Laboratorio local V20 | QA del incremento de [visitas y atención](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/pull/19): PATCH 200 con UUID estable, lectura del horario por el ganadero, rechazo 403 por rol y 409 en el segundo cambio. Atención creada con 201, lectura por ambos perfiles y edición con incremento de versión. Estas evidencias combinan HTTP y Android según el recorrido. |
 | APK firmada y Render | En v1.0.1 se comprobó la lectura del resultado por el ganadero desde la APK. En v1.0.3 se acreditó la firma, instalación y arranque de la APK en Pixel 4a. El cierre de v1.0.3 no incluyó un nuevo E2E remoto. |
-| Dispositivos de integrantes | QA-006 recoge hallazgos de otros teléfonos. Queda por comprobar el retroceso predictivo en los equipos citados y registrar sus resultados con el APK final. |
+| Dispositivos de integrantes | QA-006 recoge hallazgos de navegación en otros teléfonos. El alcance observado consta en la matriz KQ. |
 
 Las ejecuciones anteriores corresponden a control de calidad interno. La validación con usuarios del segmento se registra por separado en 4.3.
 
@@ -168,6 +166,8 @@ Las ejecuciones anteriores corresponden a control de calidad interno. La validac
 | QA-003 / QA-004 | Navegación y filtros de inventario comprobados en Pixel. La regresión JVM acredita que las ráfagas de actualización no duplican solicitudes en los casos probados. |
 | QA-005 / QA-006 | JVM verifica la actualización de indicaciones al volver a Inicio. Pendientes el recorrido cruzado en dispositivos y la verificación de los gestos de retroceso en otros teléfonos. |
 | QA-007 / QA-008 | Inicio distingue espera, límite y error de conexión. JVM comprueba actualización de invitaciones y ganaderos tras aceptar, con repositorio controlado. |
+
+La preparación REST documentada por Jorge incluye alta y verificación de cuentas, autenticación ganadera y operaciones sobre el inventario propio. La [ejecución BQ](#tb2-bq) contiene las respuestas observadas y los recortes de Postman.
 
 ###### Evidencia visual del incremento Android
 
@@ -186,70 +186,38 @@ Las tres figuras proceden del paquete QA Kotlin v1.0.3 conservado para el TF. En
 **QA-03.** Android, pantalla común (QA-007, restauración de sesión relacionada con US27). El estado de error de red controlado muestra la acción Reintentar.
 
 
-### Pruebas de conectividad Android (Kotlin)
+<div id="tb2-cq"></div>
 
-Se realizaron pruebas de conectividad sobre la aplicación móvil ANITEC para observar su comportamiento ante diferentes condiciones de red. Los escenarios contemplaron una conexión estable, interrupciones durante la interacción, ausencia de conectividad y recuperación del servicio. Las evidencias corresponden a ejecuciones manuales realizadas en un dispositivo Android con datos de prueba autorizados.
+###### Pruebas de conectividad Android (Kotlin)
 
-**CQ-01. Conexión estable**
+Edgar Alexander Mauricio Montes Zamora registró cinco escenarios manuales en Android con datos de prueba. Se contrastaron el estado de la ficha previamente abierta, las solicitudes nuevas y el inicio de sesión. Las capturas documentan estados de interfaz, sin mediciones de latencia ni de sincronización offline.
 
-Se verificó el acceso a la aplicación y la consulta del inventario y la ficha de un animal mediante una conexión Wi-Fi estable.
+| Caso | Condición y acción | Resultado observado | Interpretación |
+| --- | --- | --- | --- |
+| CQ-01 | Conexión estable. Abrir la ficha del animal. | Cargaron la ficha y sus secciones de observaciones e historial. | Consulta disponible. |
+| CQ-02 | Interrumpir la red con la ficha abierta y restablecerla. | La ficha retuvo campos ya visibles. La actualización y las observaciones mostraron error y reintento. Tras el retorno de red se observó una consulta en curso. | Se observó detección de pérdida de red. La captura de recuperación muestra la transición. |
+| CQ-03 | Activar modo avión y consultar desde la vista abierta. | Permanecieron datos previamente visibles y aparecieron errores de consulta y de observaciones. | La vista previa persistió en pantalla. Las consultas nuevas fallaron. |
+| CQ-04 | Cerrar ANITEC y volver a abrirla en modo avión. | El formulario indicó que la autorización no se había confirmado y mostró una opción de reintento. | La sesión no se restauró sin conectividad en este caso. |
+| CQ-05 | Restablecer la conexión y reintentar. | Se observaron el estado Conectando y el retorno a la pantalla ganadera con sus indicadores. | Recuperación del acceso tras restablecer la red. |
 
-**Figura CQ-01.** Consulta del inventario y ficha del animal con conexión estable.
+<div class="tb2-evidence-row">
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-01-stable.png" alt="CQ-01. Ficha con conexión estable."><figcaption>CQ-01. Ficha con conexión estable.</figcaption></figure>
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-02-interrupted.png" alt="CQ-02A. Avisos durante el corte."><figcaption>CQ-02A. Avisos durante el corte.</figcaption></figure>
+</div>
 
-![CQ-01. Conexión estable](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-01-stable.png)
+<div class="tb2-evidence-row">
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-02-recovered.png" alt="CQ-02B. Consulta en curso después del retorno de red."><figcaption>CQ-02B. Consulta en curso después del retorno de red.</figcaption></figure>
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-03-airplane.png" alt="CQ-03. Avisos de error en modo avión."><figcaption>CQ-03. Avisos de error en modo avión.</figcaption></figure>
+</div>
 
-**CQ-02. Interrupción y recuperación de conexión**
+<div class="tb2-evidence-row">
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/consolidacion/CQ-04.png" alt="CQ-04. Arranque sin red. Se ocultó el correo de la cuenta."><figcaption>CQ-04. Arranque sin red. Se ocultó el correo de la cuenta.</figcaption></figure>
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-05-retry.png" alt="CQ-05A. Reintento en curso."><figcaption>CQ-05A. Reintento en curso.</figcaption></figure>
+</div>
 
-Se interrumpió manualmente la conectividad mientras la aplicación permanecía abierta y se observó su comportamiento durante el intento de actualización. Posteriormente, se restableció la conexión para comprobar la recuperación.
-
-**Figura CQ-02.** Estado de la aplicación durante la interrupción de conectividad. 
-
-![CQ-02. Interrupción de conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-02-interrupted.png)
-
-**Figura CQ-02-A.** Estado de la aplicación después de restablecer la conexión. 
-
-![CQ-02. Recuperación de conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-02-recovered.png)
-
-
-
-**CQ-03. Modo avión**
-
-Se activó el modo avión y se verificó el comportamiento de la aplicación al intentar consultar la información de un animal sin conexión a internet.
-
-**Figura CQ-03.** Consulta de información con el dispositivo en modo avión. 
-
-![CQ-03. Modo avión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-03-airplane.png)
-
-
-**CQ-04. Inicio de la aplicación sin conexión**
-
-Con el modo avión activado, se cerró completamente la aplicación y se volvió a iniciar para observar el comportamiento de la sesión y la disponibilidad de información.
-
-**Figura CQ-04.** Inicio de ANITEC sin conectividad disponible.
-
-![CQ-04. Inicio sin conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-04-cold-start.png)
-
-
-**CQ-05. Recuperación de conexión**
-
-Se restableció la conectividad del dispositivo y se comprobó si la aplicación permitía reintentar la operación y recuperar el acceso al inventario y al perfil.
-
-**Figura CQ-05.** Reintento de conexión desde la aplicación. 
-
-![CQ-05. Reintento](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-05-retry.png)
-
-
-**Figura CQ-05-A.** Estado del inventario y perfil después de restablecer la conectividad. 
-
-![CQ-05. Información restaurada](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-05-restored.png)
-
-
-
-
-
-###### Cliente Flutter
-
-Los recorridos Android de la sección se realizaron con Kotlin. La versión y el entorno constan en cada caso.
+<div class="tb2-evidence-row">
+<figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-05-restored.png" alt="CQ-05B. Pantalla ganadera tras recuperar el acceso."><figcaption>CQ-05B. Pantalla ganadera tras recuperar el acceso.</figcaption></figure>
+</div>
 
 ###### Ejecución manual de KQ-01 a KQ-16
 
@@ -287,7 +255,7 @@ El contrato incluye parámetros, estados y límites de los DTO. [OpenAPI v1.0.1]
 
 ##### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-Backend v1.0.1 se publicó en Render con Neon PostgreSQL 18.7 y Flyway V20. En la comprobación registrada, Health devolvió 200 y Swagger presentó el contrato. Resend entregó los correos de prueba personalizados de OTP e invitación. Los ensayos clínicos del laboratorio no se atribuyen al entorno público.
+La revisión de Jorge documentó la visibilidad de Swagger en staging. Las [figuras BQ-01](#tb2-bq) muestran el catálogo y las operaciones de vinculación. Backend v1.0.1 se publicó en Render con Neon PostgreSQL 18.7 y Flyway V20. En la comprobación registrada, Health devolvió 200 y Swagger presentó el contrato. Resend entregó los correos de prueba personalizados de OTP e invitación. Los ensayos clínicos del laboratorio no se atribuyen al entorno público.
 
 La distribución Android v1.0.3 utiliza la APK firmada con paquete `pe.novatick.anitec.tf` y código 5. La instalación y arranque se acreditaron en Pixel 4a. El manifiesto y la huella del binario de entrega coinciden con el README etiquetado. SHA-256: `2dcb0d14973ca5e0b9eaf347f84d02e065c4c6bbe5b7c85051fd1d6617cb1690`. El paso de firma e instalación tiene un alcance distinto del registro de distribución a probadores. [Backend v1.0.1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/tree/v1.0.1) · [Kotlin v1.0.3](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/README.md) · [Landing en GitHub Pages](https://upc-pre-202620-1acc0238-13980-novatick.github.io/anitec-website/).
 
@@ -304,20 +272,20 @@ La distribución Android v1.0.3 utiliza la APK firmada con paquete `pe.novatick.
 | Requisito mínimo del manifiesto | Android 7.0 (API 24) |
 | Fecha de verificación | 02/12/2026 |
 | Dispositivo de Richard | POCO F5, Android 15 |
-| Instalación del Team Leader | Descarga e instalación confirmadas personalmente desde Firebase en su teléfono. Modelo y versión de Android sin registro en la evidencia recibida. |
+| Instalación de Johan Yonel León Morales | Descarga e instalación confirmadas personalmente desde Firebase en su teléfono. Modelo y versión de Android sin registro en la evidencia recibida. |
 
 **Procedimiento de publicación.** Un responsable con acceso al proyecto selecciona el registro Android del paquete `pe.novatick.anitec.tf`, abre App Distribution, carga la APK firmada, comprueba versión y código, elige los probadores autorizados y distribuye el release. La consola registra la invitación, la aceptación y la descarga. Para acreditar la instalación se verifica la apertura en un dispositivo o se registra la confirmación directa del probador. [Procedimiento oficial de Firebase App Distribution](https://firebase.google.com/docs/app-distribution/android/distribute-console).
 
 | ID | Procedimiento | Resultado esperado | Resultado obtenido | Estado |
 | --- | --- | --- | --- | --- |
 | FD-01 | Calcular SHA-256, leer manifiesto y revisar el bloque de firma. | APK correspondiente a la publicación oficial. | Coincidieron huella, paquete, versión y código. Se detectó el bloque de firma APK. | Aprobado |
-| FD-02 | Verificar el registro Android en el proyecto de Firebase. | Aplicación con el paquete oficial en ANITEC. | Richard registró el proyecto y el paquete. El Team Leader confirmó acceso al proyecto y el release. | Acreditado por confirmación |
+| FD-02 | Verificar el registro Android en el proyecto de Firebase. | Aplicación con el paquete oficial en ANITEC. | Richard registró el proyecto y el paquete. Johan Yonel León Morales confirmó acceso al proyecto y el release. | Acreditado por confirmación |
 | FD-03 | Cargar la APK y distribuir el release a probadores autorizados. | Release 1.0.3 (5) disponible. | Richard documentó la publicación. El Team Leader la confirmó al acceder y descargar. | Acreditado por confirmación |
-| FD-04 | Revisar la invitación, la aceptación y la descarga por separado. | Al menos una invitación aceptada. | Richard registró una invitación, una aceptación y una descarga. El Team Leader confirmó posteriormente dos probadores con aceptación y descarga. | Acreditado por confirmación |
-| FD-05 | Descargar desde la invitación, instalar y abrir ANITEC. | Al menos una instalación desde Firebase. | Richard aportó imágenes de apertura en POCO F5. El Team Leader confirmó su propia descarga e instalación desde Firebase. | Acreditado por apertura y confirmación |
-| FD-06 | Verificar acceso al proyecto con el Team Leader. | Acceso confirmado o limitación registrada. | El Team Leader confirmó acceso al proyecto. El rol exacto en Firebase no se documentó. | Acreditado por confirmación |
+| FD-04 | Revisar la invitación, la aceptación y la descarga por separado. | Al menos una invitación aceptada. | Richard registró una invitación, una aceptación y una descarga. Johan Yonel León Morales confirmó dos probadores con aceptación y descarga. | Acreditado por confirmación |
+| FD-05 | Descargar desde la invitación, instalar y abrir ANITEC. | Al menos una instalación desde Firebase. | Richard aportó imágenes de apertura en POCO F5. Johan Yonel León Morales confirmó su propia descarga e instalación desde Firebase. | Acreditado por apertura y confirmación |
+| FD-06 | Verificar acceso al proyecto con el Team Leader. | Acceso confirmado o limitación registrada. | Johan Yonel León Morales confirmó acceso al proyecto. El rol exacto en Firebase no se documentó. | Acreditado por confirmación |
 
-Las tres capturas acreditan la ejecución en el POCO F5. Las capturas de la consola de Firebase quedan pendientes. El equipo continúa incorporando probadores. El total de descargas se registra de forma independiente de las instalaciones confirmadas.
+Las tres capturas acreditan la ejecución en el POCO F5. El estado de distribución se documenta mediante confirmaciones independientes de la apertura observada en el dispositivo.
 
 <div class="tb2-evidence-row">
 <figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/landing-distribution/firebase-06-instalacion.webp" alt="FD-05A. Bienvenida de ANITEC en POCO F5."><figcaption>FD-05A. Bienvenida de ANITEC en POCO F5.</figcaption></figure>
@@ -352,20 +320,14 @@ Para reportar un problema, indicar la versión, el dispositivo, la acción, el r
 
 [Registro de Richard sobre Firebase](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/14871b71ce7a6dc1b60b31661d458a5d13dfd852/docs/evidence/tb2/landing-distribution/firebase-results.md) · [Guía original de Richard](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/14871b71ce7a6dc1b60b31661d458a5d13dfd852/docs/evidence/tb2/landing-distribution/installation-guide.md) · [README Kotlin v1.0.3](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/README.md).
 
-###### Cliente Flutter
-
-La distribución móvil identificada en esta revisión corresponde a Android Kotlin. El repositorio Flutter aporta el código inicial del cliente multiplataforma.
-
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
 
 Los commits de Backend y Kotlin de 4.2.3.4 acreditan el incremento clínico y el QA dirigido. La matriz 4.2.3.2 documenta la distribución de la revisión del release.
 
 | Integrante | Aporte acreditado | Evidencia |
 | --- | --- | --- |
-| Jorge Brayan Ayala Fernández | Desarrollo inicial de Flutter y antecedentes de backlog. | [03a1f91](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-flutter/commit/03a1f911c41f772e3584111143e637c9301ad300) · 4.2.2.9 |
+| Jorge Brayan Ayala Fernández | Flutter inicial y comprobaciones REST de autenticación, datos de prueba y Swagger. [Matriz BQ](#tb2-bq). | [03a1f91](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-flutter/commit/03a1f911c41f772e3584111143e637c9301ad300) · 4.2.2.9 |
 | Johan Yonel León Morales | Consolidación clínica, QA dirigido de Kotlin y revisión del release. | [8d48d69](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/8d48d69b1db50717d7d29530ff06ea54e32f8dc2) · [PR #26](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/pull/26) |
 | Richard Enrique Lozano León | QA de landing, guía de instalación y distribución interna documentadas en la [PR #44](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/44). | [c7cb511](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c7cb511) · [4473d98](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/4473d98) |
 | Ghiou Justinn Mauricio Silva | Pruebas funcionales y visuales en dispositivo Android, con resultados y límites en la [PR #46](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/46). | [ff9b6dc](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/ff9b6dc) · [77b790d](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/77b790d) |
-| Edgar Alexander Mauricio Montes Zamora | Capturas veterinarias e integración de evidencias históricas. | [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094) · [PR #37](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/37) |
-
-El Participant Performance Report del Anexo B del enunciado documenta la evaluación de cada integrante. Las confirmaciones de cumplimiento y la calificación corresponden al Team Leader.
+| Edgar Alexander Mauricio Montes Zamora | Actualización de personas y mapa de empatía en UXPressia, y cinco escenarios de conectividad Android. [PR #45](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/45) · [PR #48](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/48). | [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094) · [PR #37](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/37) |

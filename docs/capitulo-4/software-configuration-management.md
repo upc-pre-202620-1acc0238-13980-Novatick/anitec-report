@@ -34,7 +34,7 @@ El entorno de desarrollo de ANITEC reúne las herramientas utilizadas para elabo
 | Spring Boot              | Desarrollar los servicios del backend y aplicar las reglas de negocio.                            | [Sitio oficial](https://spring.io/projects/spring-boot) |
 | Spring Initializr        | Generar la estructura inicial del proyecto Spring Boot con sus dependencias.                      | [Generador de proyectos](https://start.spring.io/)      |
 | PostgreSQL               | Almacenar la información central de cuentas, animales, vinculaciones, atenciones y suscripciones. | [Descargas](https://www.postgresql.org/download/)       |
-| SQLite, planificado      | Incorporar posteriormente la consulta local separada por cuenta.                  | [Documentación](https://www.sqlite.org/docs.html)       |
+| SQLite, planificado      | Alternativa considerada para consulta local separada por cuenta.                  | [Documentación](https://www.sqlite.org/docs.html)       |
 | Jetpack Compose          | Construir la interfaz de Android mediante funciones de interfaz.                                  | [Documentación](https://developer.android.com/compose)  |
 | Xcode, previsto          | Compilar y probar un destino iOS cuando se disponga de esa implementación.                                                        | [Sitio oficial](https://developer.apple.com/xcode/)     |
 

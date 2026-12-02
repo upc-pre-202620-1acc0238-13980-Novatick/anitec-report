@@ -83,7 +83,7 @@ _Evidencia de entrevista: Yonel León._
 - **Entrevistador:** Johan León.
 - **Enlace de la entrevista:** [Ver grabación aquí][grabacion-yonel-leon].
 - **Duración:** 08:42.
-- **Timing:** 00:00 – 08:42.
+- **Timing:** 00:00 - 08:42.
 
 **Resumen de la entrevista:**
 
@@ -113,7 +113,7 @@ _Evidencia de entrevista: Jose Cirineo._
 - **Entrevistador:** Mauricio Montes.
 - **Enlace de la entrevista:** [Ver grabación aquí][grabacion-jose-cirineo].
 - **Duración:** 08:19.
-- **Timing:** 00:00 – 08:19.
+- **Timing:** 00:00 - 08:19.
 
 **Resumen de la entrevista:**
 
@@ -140,7 +140,7 @@ _Evidencia de entrevista: Milagros Jocelyn Rojas Navarro._
 - **Entrevistador:** Johan León.
 - **Enlace de la entrevista:** [Ver grabación aquí][grabacion-milagros-rojas].
 - **Duración:** 04:03.
-- **Timing:** 00:00 – 04:03.
+- **Timing:** 00:00 - 04:03.
 
 **Resumen de la entrevista:**
 

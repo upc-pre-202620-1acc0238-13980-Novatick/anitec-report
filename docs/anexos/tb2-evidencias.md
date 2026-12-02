@@ -17,8 +17,8 @@ La comprobación del archivo oficial de Android ocurrió a las 10:52 (Lima), en 
 | LD-05 | Abrir una pestaña nueva, inspeccionar el idioma declarado y buscar selector. | Inglés predeterminado y cambio a español si se ofrece. | Documento `lang="es"`, contenido en español y sin selector visible. El idioma del navegador no se pudo confirmar. | Fallido |
 | LD-06 | Recorrer el enlace de salto y el logotipo con Tab y Shift+Tab. Activar el salto con Enter. | Foco visible y activación con teclado. | El foco llegó al logotipo y volvió al enlace de salto. Ambos coincidieron con `:focus-visible`. Enter activó `#inicio`. Alcance limitado a esos dos controles. | Aprobado |
 | LD-07 | Calcular SHA-256 y leer el manifiesto del APK adjunto. | Coincidencia del APK firmado con la huella y la versión registradas. | Huella idéntica a la oficial: `2dcb0d14973ca5e0b9eaf347f84d02e065c4c6bbe5b7c85051fd1d6617cb1690`. Manifiesto: `pe.novatick.anitec.tf`, versión `1.0.3`, código 5, minSdk 24. | Aprobado |
-| LD-08 | Verificar la publicación y distribución del APK en el proyecto autorizado. | Identificar el release y su disponibilidad para los probadores. | Richard registró el release 1.0.3 (5). El Team Leader confirmó su publicación en Firebase. La captura de consola queda pendiente. | Acreditado por confirmación |
-| LD-09 | Aceptar la invitación, descargar el release e instalarlo como probador autorizado. | Acreditar una instalación desde el canal utilizado. | Richard registró una aceptación y descarga y adjuntó el arranque en su POCO F5. El Team Leader confirmó su propia instalación desde Firebase. La captura del estado en consola queda pendiente. | Acreditado por confirmación |
+| LD-08 | Verificar la publicación y distribución del APK en el proyecto autorizado. | Identificar el release y su disponibilidad para los probadores. | Richard registró el release 1.0.3 (5). Johan Yonel León Morales confirmó su publicación en Firebase. | Acreditado por confirmación |
+| LD-09 | Aceptar la invitación, descargar el release e instalarlo como probador autorizado. | Acreditar una instalación desde el canal utilizado. | Richard registró una aceptación y descarga y adjuntó el arranque en su POCO F5. Johan Yonel León Morales confirmó su instalación desde Firebase. | Acreditado por confirmación |
 | LD-10 | Abrir la aplicación instalada y registrar dispositivo y sistema. | La aplicación inicia y presenta la pantalla inicial. | En un POCO F5 con Android 15 se observaron bienvenida, registro e inicio de sesión. | Aprobado para apertura |
 
 ### Navegación, idioma y teclado
@@ -83,7 +83,7 @@ Las figuras documentan lo que se observó en el dispositivo. Se identifican por 
 
 **Resultado esperado.** Autenticación y acceso correctos. **Resultado observado.** Correo OTP recibido, verificación confirmada y acceso correcto. **Estado.** Aprobado.
 
-El responsable confirmó que ingresó el código y completó la verificación. Las imágenes muestran el correo con el código oculto y el acceso por rol. Queda pendiente la captura de confirmación en la app.
+El responsable confirmó que ingresó el código y completó la verificación. Las imágenes muestran el correo con el código oculto y el acceso por rol. La confirmación en pantalla no se documentó.
 
 <div class="tb2-evidence-row">
 <figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-01-farmer.png" alt="KQ-01.1. Pantalla inicial ganadera."><figcaption>KQ-01.1. Pantalla inicial ganadera.</figcaption></figure>
@@ -239,7 +239,7 @@ Backend v1.0.1 contempla la programación de un control desde una atención. Kot
 
 **Procedimiento.** Crear la indicación, abrirla desde el perfil ganadero y buscar la acción de edición en el perfil veterinario.
 
-**Resultado esperado.** Operaciones disponibles. **Resultado observado.** Registro y consulta correctos. edición no disponible. **Estado.** Fallido.
+**Resultado esperado.** Operaciones disponibles. **Resultado observado.** Registro y consulta correctos. Edición no disponible. **Estado.** Fallido.
 
 Backend permite modificar la indicación al autor. Kotlin v1.0.3 ofrece alta y consulta. El criterio de edición de US20 queda abierto.
 
@@ -292,7 +292,7 @@ Ambos perfiles muestran la atención. El detalle ganadero presenta tratamiento y
 
 **Resultado esperado.** Acceso revocado sin cerrar sesión. **Resultado observado.** Prueba simultánea pendiente. **Estado.** Sin ejecutar.
 
-Queda pendiente comprobar la revocación con la sesión veterinaria activa. [KQ-04](#tb2-kq-04) acredita el flujo previo de aceptación.
+[KQ-04](#tb2-kq-04) acredita el flujo previo de aceptación.
 
 
 <div id="tb2-kq-12"></div>
@@ -307,7 +307,7 @@ Queda pendiente comprobar la revocación con la sesión veterinaria activa. [KQ-
 
 **Resultado esperado.** Cambio de estado y filtrado correcto. **Resultado observado.** Animal inactivo y filtros operativos. **Estado.** Aprobado.
 
-La observación acredita baja lógica y filtros. Queda pendiente comprobar la conservación de un historial clínico previo del animal dado de baja.
+La observación acredita baja lógica y filtros. La conservación de un historial previo queda fuera del alcance observado.
 
 <div class="tb2-evidence-row">
 <figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-12-active.png" alt="KQ-12.1. Animal B activo antes de la baja."><figcaption>KQ-12.1. Animal B activo antes de la baja.</figcaption></figure>
@@ -354,7 +354,7 @@ El responsable confirmó el ingreso manual de hora y minutos. [KQ-05](#tb2-kq-05
 
 **Resultado esperado.** Navegación y filtros correctos. **Resultado observado.** Filtros y controles de retroceso operativos. **Estado.** Aprobado.
 
-El responsable informó que funcionaron los controles de retroceso en ambos perfiles. Queda por verificar el gesto predictivo de Android.
+El responsable informó que funcionaron los controles de retroceso en ambos perfiles. El recorrido observado cubrió los controles convencionales de retroceso.
 
 <div class="tb2-evidence-row">
 <figure class="tb2-device"><img src="assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-14-filters.png" alt="KQ-14.1. Filtros en el perfil ganadero."><figcaption>KQ-14.1. Filtros en el perfil ganadero.</figcaption></figure>
@@ -395,3 +395,65 @@ Las capturas disponibles documentan las pantallas implementadas. La comparación
 
 
 [Registro original de Justinn](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/c1b67f1452e0c0552200c19d89699f0451cd938b/docs/evidence/tb2/kotlin-device-qa/README.md) · [Resultados de la suite](#tb2-kq-matriz).
+
+<div class="page-break"></div>
+
+<div id="tb2-bq"></div>
+
+## Anexo 8. Pruebas REST y autorización por vínculo
+
+Jorge Brayan Ayala Fernández documentó comprobaciones con Swagger y Postman en staging el 2 de diciembre de 2026. La matriz toma como referencia el contrato OpenAPI de Backend v1.0.1. La interfaz Swagger se observó accesible. Las operaciones iniciales establecieron datos de prueba para dos ganaderos (GAN-A y GAN-B) y una cuenta veterinaria (VET-A). El conteo formal del autor registra diez casos sin ejecutar. Los pasos parciales de BQ-01 y BQ-02 se mantuvieron como observaciones y las respuestas de autorización de BQ-03 a BQ-10 corresponden a criterios esperados.
+
+| Caso | Acción | Resultado esperado | Resultado observado | Estado formal |
+| --- | --- | --- | --- | --- |
+| BQ-01 | Abrir Health y la documentación Swagger. | Health 200 y documentación visible. | Vista inicial y catálogo Swagger capturados. La entrega BQ carece de una respuesta de Health. | Sin ejecutar como caso completo |
+| BQ-02 | Registrar, verificar y autenticar los perfiles; preparar animales y fincas propios. | Dos ganaderos con animales propios y sesión veterinaria válida. | Registro, verificación, inicio de sesión y altas en GAN-A y GAN-B. Registro y verificación en VET-A. | Sin ejecutar como caso completo |
+| BQ-03 | Consultar desde VET-A el animal de GAN-A antes del vínculo. | HTTP 403. | Sin respuesta observada. | Sin ejecutar |
+| BQ-04 | Enviar y aceptar invitación entre GAN-A y VET-A. | HTTP 201 y 200, respectivamente, y vínculo activo. | Sin respuesta observada. | Sin ejecutar |
+| BQ-05 | Leer el animal de GAN-A y su inventario autorizado como VET-A. | HTTP 200 y animal visible. | Sin respuesta observada. | Sin ejecutar |
+| BQ-06 | Consultar desde VET-A el animal de GAN-B y el listado. | HTTP 403 y exclusión del animal del listado. | Sin respuesta observada. | Sin ejecutar |
+| BQ-07 | Revocar el vínculo desde GAN-A. | HTTP 200 y vínculo revocado. | Sin respuesta observada. | Sin ejecutar |
+| BQ-08 | Repetir la lectura y la consulta de listado con la misma sesión de VET-A. | HTTP 403 y exclusión del animal de GAN-A. | Sin respuesta observada. | Sin ejecutar |
+| BQ-09 | Consultar el perfil propio de VET-A con la misma sesión. | HTTP 200, sesión vigente. | Sin respuesta observada. | Sin ejecutar |
+| BQ-10 | Intentar leer o editar el animal de GAN-B desde GAN-A. | Acceso denegado y animal sin cambios. | Sin respuesta observada. | Sin ejecutar |
+
+La regresión automatizada de Backend tiene evidencia independiente de autorización, revocación y conservación de sesión. La serie BQ acredita la preparación manual en staging y permite distinguir una respuesta contractual esperada de una realmente registrada.
+
+### Operaciones observadas en staging
+
+| Perfil | Resultado observado en las capturas |
+| --- | --- |
+| GAN-A | Registro 201 con entrega de correo sin confirmar en la respuesta HTTP. El correo se recibió y la verificación respondió 200. Inicio de sesión 200, finca 201, especies 200, animal 201, inventario 200 y observación 201. Para el cierre de sesión se ve una solicitud sin respuesta registrada. |
+| GAN-B | Registro 201, recepción de correo y verificación 200. Inicio de sesión 200, finca 201, animal 201, observación 201 y cierre de sesión 200. |
+| VET-A | Registro 201, recepción de correo y verificación 200. El ingreso y la autorización sobre recursos ganaderos no se acreditaron en esta serie. |
+
+Las figuras conservan los estados HTTP y las vistas de Swagger, con los datos de autenticación y los identificadores de prueba excluidos de los recortes.
+
+<figure class="tb2-desktop"><img src="assets/images/capitulo-4/tb2/consolidacion/BQ-01-00.png" alt="BQ-01-00. Operaciones de vinculación visibles en Swagger."><figcaption>BQ-01-00. Operaciones de vinculación visibles en Swagger.</figcaption></figure>
+
+<figure class="tb2-desktop"><img src="assets/images/capitulo-4/tb2/consolidacion/BQ-01-01.png" alt="BQ-01-01. Catálogo de contextos y esquemas de la API."><figcaption>BQ-01-01. Catálogo de contextos y esquemas de la API.</figcaption></figure>
+
+| Evidencia | Operación | Recorte |
+| --- | --- | --- |
+| BQ-02-00 | GAN-A, registro. HTTP 201. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-02-00.png" alt="GAN-A, registro. HTTP 201."> |
+| BQ-02-01 | GAN-A, verificación. HTTP 200. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-02-01.png" alt="GAN-A, verificación. HTTP 200."> |
+| BQ-02-02 | GAN-A, correo de verificación recibido. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-02-02.png" alt="GAN-A, correo de verificación recibido."> |
+| BQ-02-03 | GAN-A, inicio de sesión. HTTP 200. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-02-03.png" alt="GAN-A, inicio de sesión. HTTP 200."> |
+| BQ-02-04 | GAN-A, alta de finca. HTTP 201. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-02-04.png" alt="GAN-A, alta de finca. HTTP 201."> |
+| BQ-02-05 | GAN-A, consulta de especies. HTTP 200. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-02-05.png" alt="GAN-A, consulta de especies. HTTP 200."> |
+| BQ-02-06 | GAN-A, alta de animal. HTTP 201. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-02-06.png" alt="GAN-A, alta de animal. HTTP 201."> |
+| BQ-02-07 | GAN-A, inventario propio. HTTP 200. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-02-07.png" alt="GAN-A, inventario propio. HTTP 200."> |
+| BQ-02-08 | GAN-A, registro de observación. HTTP 201. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-02-08.png" alt="GAN-A, registro de observación. HTTP 201."> |
+| BQ-03-00 | GAN-B, registro. HTTP 201. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-03-00.png" alt="GAN-B, registro. HTTP 201."> |
+| BQ-03-01 | GAN-B, verificación. HTTP 200. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-03-01.png" alt="GAN-B, verificación. HTTP 200."> |
+| BQ-03-02 | GAN-B, correo de verificación recibido. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-03-02.png" alt="GAN-B, correo de verificación recibido."> |
+| BQ-03-03 | GAN-B, inicio de sesión. HTTP 200. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-03-03.png" alt="GAN-B, inicio de sesión. HTTP 200."> |
+| BQ-03-04 | GAN-B, alta de finca. HTTP 201. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-03-04.png" alt="GAN-B, alta de finca. HTTP 201."> |
+| BQ-03-05 | GAN-B, alta de animal. HTTP 201. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-03-05.png" alt="GAN-B, alta de animal. HTTP 201."> |
+| BQ-03-06 | GAN-B, registro de observación. HTTP 201. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-03-06.png" alt="GAN-B, registro de observación. HTTP 201."> |
+| BQ-03-07 | GAN-B, cierre de sesión. HTTP 200. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-03-07.png" alt="GAN-B, cierre de sesión. HTTP 200."> |
+| BQ-04-00 | VET-A, registro. HTTP 201. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-04-00.png" alt="VET-A, registro. HTTP 201."> |
+| BQ-04-01 | VET-A, verificación. HTTP 200. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-04-01.png" alt="VET-A, verificación. HTTP 200."> |
+| BQ-04-02 | VET-A, correo de verificación recibido. | <img class="tb2-rest-strip" src="assets/images/capitulo-4/tb2/consolidacion/BQ-04-02.png" alt="VET-A, correo de verificación recibido."> |
+
+[Contrato OpenAPI v1.0.1](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/docs/api/openapi.yaml).

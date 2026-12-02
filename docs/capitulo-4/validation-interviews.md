@@ -71,12 +71,11 @@ Al finalizar se preguntará si el participante utilizaría ANITEC y por qué. Ta
 
 Para cada tarea se registrará si fue completada sin ayuda, con ayuda o si no pudo completarse. Se anotarán las dificultades, los términos que generaron dudas y las sugerencias del participante.
 
-Estos registros servirán para la evaluación posterior de la experiencia de uso y la identificación de mejoras.
+La guía establece las tareas de evaluación de los dos perfiles y los criterios para registrar las observaciones.
 
 #### 4.3.2. Registro de Entrevistas
 
-| Sesión | Segmento | Participante autorizado y contexto | Fecha, versión y duración | Tareas y resultado | Evidencia |
-| --- | --- | --- | --- | --- | --- |
+La evidencia disponible contiene entrevistas de descubrimiento y pruebas técnicas. El registro de validación externa del release carece de sesiones documentadas en este corte.
 
 #### 4.3.3. Evaluaciones según heurísticas
 
@@ -88,7 +87,7 @@ Estos registros servirán para la evaluación posterior de la experiencia de uso
 | Curso y NRC | 1ACC0238 · Aplicaciones para Dispositivos Móviles · 13980 |
 | Docente | Mayta Guillermo, Jorge Luis |
 | Auditor | NOVATICK |
-| Clientes | |
+| Perfiles evaluados en el diseño | Ganadero y veterinario |
 | Site o app a evaluar | Landing Page y aplicaciones móviles ANITEC |
 | Tareas a evaluar | Navegar por la landing, gestionar animales, consultar antecedentes, vincular perfiles y registrar o consultar atención. |
 | Fuera de alcance | Pagos reales, consulta offline y notificaciones push. |

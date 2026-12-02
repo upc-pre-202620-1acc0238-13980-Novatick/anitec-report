@@ -666,6 +666,13 @@ jobs:
           .tb2-desktop { width: 97%; }
           .tb2-desktop img { max-width: 100%; max-height: 105mm; }
           .tb2-evidence-row figcaption { font-size: 9pt; }
+          td .tb2-rest-strip {
+            display: block;
+            width: auto;
+            max-width: 100%;
+            max-height: 33mm;
+            margin: 1mm auto;
+          }
           EOF
 
       - name: Generate HTML
