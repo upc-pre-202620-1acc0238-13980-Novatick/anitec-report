@@ -202,6 +202,19 @@ Con el modo avión activado, se cerró completamente la aplicación y se volvió
 ![CQ-04. Inicio sin conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-04-cold-start.png)
 
 
+**CQ-05. Recuperación de conexión**
+
+Se restableció la conectividad del dispositivo y se comprobó si la aplicación permitía reintentar la operación y recuperar el acceso al inventario y al perfil.
+
+**Figura CQ-05.** Reintento de conexión desde la aplicación. 
+
+![CQ-05. Reintento](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-05-retry.png)
+
+
+**Figura CQ-05-A.** Estado del inventario y perfil después de restablecer la conectividad. 
+
+![CQ-05. Información restaurada](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-05-restored.png)
+
 
 
 
