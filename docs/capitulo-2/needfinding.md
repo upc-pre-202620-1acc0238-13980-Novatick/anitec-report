@@ -6,24 +6,25 @@
 
 **Segmento 1: Ganaderos**
 
-El arquetipo ganadero reúne las necesidades de identificar el ganado, registrar cambios y coordinar por teléfono con el veterinario. Las fichas de Yonel y José sustentan esas tareas. La escala del hato se conserva únicamente como dato de cada entrevista.
+
+![Segmento 1 - UserPersonas](../../assets/images/NeedFinding/UserPersonas/userPersonas_1.png)
 
 
 **Segmento 2: Veterinarios**
 
-El arquetipo veterinario reúne las necesidades de organizar visitas, consultar antecedentes autorizados y documentar la atención. La ficha de Milagros sustenta este perfil. Las frecuencias de 2.2 describen la muestra exploratoria.
-
+![Segmento 2 - UserPersonas](../../assets/images/NeedFinding/UserPersonas/userPersonas_2.png)
 
 ### 2.3.2. User Task Matrix
 
 **Segmento 1: Ganaderos**
 
 
+
 <table>
   <thead>
     <tr>
       <th rowspan="2">Task</th>
-      <th colspan="2">Porfirio Salazar Rodríguez</th>
+      <th colspan="2">José Cirineo Ayra</th>
     </tr>
     <tr>
       <th>Frequency</th>
@@ -37,17 +38,17 @@ El arquetipo veterinario reúne las necesidades de organizar visitas, consultar 
       <td>Alta</td>
     </tr>
     <tr>
-      <td>Revisar la alimentación y el cuidado diario del ganado</td>
+      <td>Identificar los animales mediante códigos y nombres individuales</td>
+      <td>Media</td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td>Revisar las condiciones de los pastizales y los cambios climáticos</td>
       <td>Alta</td>
       <td>Alta</td>
     </tr>
     <tr>
       <td>Identificar posibles problemas de salud en los animales</td>
-      <td>Alta</td>
-      <td>Alta</td>
-    </tr>
-    <tr>
-      <td>Consultar los antecedentes sanitarios de cada animal</td>
       <td>Media</td>
       <td>Alta</td>
     </tr>
@@ -57,17 +58,18 @@ El arquetipo veterinario reúne las necesidades de organizar visitas, consultar 
       <td>Alta</td>
     </tr>
     <tr>
-      <td>Dar seguimiento a tratamientos e indicaciones veterinarias</td>
+      <td>Aplicar medicamentos y supervisar la recuperación del ganado</td>
       <td>Media</td>
       <td>Alta</td>
     </tr>
     <tr>
-      <td>Controlar vacunas y cuidados pendientes de los animales</td>
+      <td>Comunicar al veterinario la evolución de los animales enfermos</td>
       <td>Media</td>
       <td>Alta</td>
     </tr>
   </tbody>
 </table>
+
 
 
 
@@ -149,7 +151,8 @@ El arquetipo veterinario reúne las necesidades de organizar visitas, consultar 
 
 **Segmento 1: Ganaderos**
 
-La síntesis de este segmento se sustenta en las dos entrevistas de 2.2. Los ganaderos observan a sus animales, los identifican por código o nombre y recurren al cuadernillo o al teléfono según la tarea. La conectividad irregular y el seguimiento de la evolución del animal condicionan el acceso y la coordinación.
+![Segmento 1 - EmpathyMapping](../../assets/images/NeedFinding/EmpathyMapping/empathyMapping_1.png)
+
 
 
 **Segmento 2: Veterinarios**
