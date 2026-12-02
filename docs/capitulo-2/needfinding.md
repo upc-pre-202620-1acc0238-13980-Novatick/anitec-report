@@ -4,6 +4,8 @@
 
 ### 2.3.1. User Personas
 
+Edgar Alexander Mauricio Montes Zamora revisó en UXPressia las personas de ganadero y veterinario tomadas como referencia para ANITEC. Las fichas se presentan a continuación con el contexto de los segmentos y sus objetivos de trabajo. [Actualización de artefactos UX](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/45).
+
 **Segmento 1: Ganaderos**
 
 
@@ -149,6 +151,8 @@
 
 ### 2.3.4. Empathy Mapping
 
+El mapa ganadero vincula la identificación del animal, la observación de cambios de salud y la coordinación de atención con el registro sanitario. Se presenta junto con el mapa veterinario para distinguir las necesidades de seguimiento de ambos perfiles.
+
 **Segmento 1: Ganaderos**
 
 ![Segmento 1 - EmpathyMapping](../../assets/images/NeedFinding/EmpathyMapping/empathyMapping_1.png)
@@ -214,7 +218,7 @@ Finalmente, se destacaron cuatro eventos mediante bordes morados discontinuos, d
 - **Atención veterinaria registrada:** deja constancia de una atención realizada y sirve como referencia para sus indicaciones y seguimiento.
 - **Suscripción premium activada:** habilita los beneficios y el límite de animales correspondientes al plan contratado.
 
-Estos eventos permiten reconocer momentos clave del negocio y sirven como referencia para profundizar posteriormente en las responsabilidades y relaciones del modelo.
+Estos eventos permiten reconocer momentos clave del negocio y sirven como referencia para delimitar las responsabilidades y relaciones del modelo.
 
 #### 2.3.6. Ubiquitous Language
 

@@ -78,6 +78,7 @@
 | 0.10 | 02/12/2026 | Equipo NOVATICK | Consolidación de Sprint Backlogs y contribuciones TB2. Verificación del cliente Flutter inicial y del binario Kotlin v1.0.3. |
 | 0.11 | 02/12/2026 | Equipo NOVATICK | Evidencia de landing, distribución interna de Kotlin y pruebas funcionales en dispositivo físico. |
 | 0.12 | 02/12/2026 | Equipo NOVATICK | Casos LD, FD y KQ, capturas de ejecución, guía completa de distribución Kotlin y auditoría de enlaces TB2. |
+| 0.13 | 02/12/2026 | Equipo NOVATICK | Consolidación TB2 de pruebas REST, artefactos UX, conectividad y revisión editorial. |
 
 </div>
 
@@ -121,13 +122,13 @@ La tabla de responsabilidades detalla la distribución del trabajo. Para el TF s
 
 El Sprint 3 reúne evidencia clínica, QA y distribución. La colaboración del informe queda trazada a cambios documentales y a los repositorios de implementación.
 
-| Integrante | Aporte trazable | Responsabilidad de cierre |
+| Integrante | Aporte trazable | Alcance acreditado |
 | --- | --- | --- |
-| Jorge Brayan Ayala Fernández | Backlog y Flutter inicial. [03a1f91](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-flutter/commit/03a1f911c41f772e3584111143e637c9301ad300). | QA REST, autorización, revocación, aislamiento y acceso público. |
+| Jorge Brayan Ayala Fernández | Backlog y Flutter inicial. [03a1f91](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-flutter/commit/03a1f911c41f772e3584111143e637c9301ad300). | Documentación Swagger y preparación de datos mediante REST. Matriz de autorización con estados observados y criterios previstos. [Anexo 8](#tb2-bq). |
 | Johan Yonel León Morales | Consolidación técnica y documental. [c189291](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/c189291). | Coordinación, integración, revisión de PR e informe. |
 | Richard Enrique Lozano León | QA de landing, distribución interna y guía de instalación. [PR #44](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/44). | Landing, distribución y guía de instalación. |
 | Ghiou Justinn Mauricio Silva | QA funcional de Kotlin en dispositivo y documentación de resultados. [PR #46](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/46). | QA funcional y visual de Kotlin en dispositivo. |
-| Edgar Alexander Mauricio Montes Zamora | Capturas e integración documental. [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094). | UXPressia y pruebas de conectividad. |
+| Edgar Alexander Mauricio Montes Zamora | Capturas e integración documental. [03f0094](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/commit/03f0094). | Personas y mapa de empatía de UXPressia, así como cinco pruebas de conectividad. [PR #45](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/45) · [PR #48](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/48). |
 
 Las secciones 4.2.3.2 y 4.2.3.9 precisan los roles y las fuentes.
 
@@ -230,3 +231,4 @@ Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una ra
 - [Anexos](docs/anexos/README.md)
   - [Anexo 6. Casos LD de landing y distribución Kotlin](#tb2-ld)
   - [Anexo 7. Ejecución de pruebas KQ en dispositivo físico](#tb2-kq)
+  - [Anexo 8. Pruebas REST y autorización por vínculo](#tb2-bq)

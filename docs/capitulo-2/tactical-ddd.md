@@ -405,7 +405,7 @@ El módulo backend conserva notificaciones internas y reacciona a eventos. Un co
 
 La vista general reúne las 29 tablas de los seis Bounded Contexts. Las vistas de detalle muestran las 235 columnas con sus tipos PostgreSQL. Los conteos excluyen el historial técnico de Flyway.
 
-El catálogo de PostgreSQL 18.7 se reconstruyó en un entorno local con Flyway V1–V20 de Backend v1.0.1. En el esquema `public` se verificaron 29 PK, 20 FK, 16 restricciones UNIQUE, 63 CHECK, 187 columnas NOT NULL, 27 índices explícitos y ocho triggers definidos por el proyecto. Se comprobó la restauración del DDL completo y del DDL de importación, ambos sin datos. La verificación del modelo editable en Redgate identificó las 29 tablas y las 20 FK. Los SVG se construyeron desde el catálogo reconstruido para conservar los tipos PostgreSQL y las restricciones. La exportación gráfica de Redgate queda pendiente.
+El catálogo de PostgreSQL 18.7 se reconstruyó en un entorno local con Flyway V1–V20 de Backend v1.0.1. En el esquema `public` se verificaron 29 PK, 20 FK, 16 restricciones UNIQUE, 63 CHECK, 187 columnas NOT NULL, 27 índices explícitos y ocho triggers definidos por el proyecto. Se comprobó la restauración del DDL completo y del DDL de importación, ambos sin datos. La verificación del modelo editable en Redgate identificó las 29 tablas y las 20 FK. Los SVG se construyeron desde el catálogo reconstruido para conservar los tipos PostgreSQL y las restricciones.
 
 | Marca | Significado |
 | --- | --- |
