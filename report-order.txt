@@ -24,5 +24,6 @@ docs/capitulo-4/sprint-2.md
 docs/capitulo-4/incremento-tf.md
 docs/capitulo-4/validation-interviews.md
 docs/cierre/conclusiones.md
+docs/cierre/glosario.md
 docs/cierre/bibliografia.md
 docs/anexos/README.md

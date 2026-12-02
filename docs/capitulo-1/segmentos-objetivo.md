@@ -4,9 +4,7 @@ ANITEC está dirigido inicialmente a dos segmentos relacionados con la gestión 
 
 El primer segmento corresponde a pequeños y medianos ganaderos que registran animales, observan su evolución y coordinan con veterinarios. La caracterización se basa en las fichas de 2.2.
 
-
-
-El segundo segmento está conformado por veterinarios que atienden ganado. En 2025, el Ministerio de Salud informó que más de 14 550 médicos veterinarios se encontraban agremiados en el Colegio Médico Veterinario del Perú y desarrollaban actividades vinculadas con la salud pública y animal. Esta cifra corresponde al conjunto de profesionales veterinarios del país y no exclusivamente a quienes atienden ganado (MINSA, 2025).
+El segundo segmento está conformado por veterinarios que atienden ganado. En 2025, el Ministerio de Salud informó que más de 14 550 médicos veterinarios se encontraban agremiados en el Colegio Médico Veterinario del Perú y desarrollaban actividades vinculadas con la salud pública y animal. Esta cifra corresponde al conjunto de profesionales veterinarios del país y no exclusivamente a quienes atienden ganado (Ministerio de Salud, 2025).
 
 A partir de este contexto, ANITEC define los siguientes segmentos objetivo:
 

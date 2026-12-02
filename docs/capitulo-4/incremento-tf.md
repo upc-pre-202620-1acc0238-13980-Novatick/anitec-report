@@ -60,6 +60,8 @@ La tabla relaciona los ítems planificados con el trabajo técnico identificable
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
+La interpretación de QA separa automatización, contexto del flujo y escenarios de dispositivo (Mahmud et al., 2025). Los casos de usuario también sirven para contrastar comportamientos que una compilación satisfactoria no detecta por sí sola (Fan et al., 2025).
+
 El flujo Android CI ejecuta `assembleAlpha`, `assembleLabAlpha`, `assembleRelease`, `testDebugUnitTest` y `lintDebug`. En Backend, JUnit cubre invariantes de dominio y los escenarios HTTP con Testcontainers PostgreSQL comprueban integración y aceptación técnica. Las suites y sus fines se identifican por entorno.
 
 Fechas en hora de Lima. Los conteos se atribuyen al SHA y al alcance de cada ejecución.

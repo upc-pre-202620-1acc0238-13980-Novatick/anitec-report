@@ -14,3 +14,16 @@ La siguiente tabla presenta las acciones y reflexiones de cada integrante durant
 **Evidencia técnica del TF.** La sección 4.2.2.9 identifica aportes individuales y sus fuentes. La sección 4.2.3 documenta el aprendizaje técnico del equipo mediante el uso de CI, la protección del acceso por vínculo y la separación entre el despliegue, la prueba de la app y la validación con usuarios.
 
 </div>
+
+
+## Evidencia acumulativa TB2
+
+| Integrante | 7.c1. Actualiza y aplica conocimientos | 7.c2. Aprendizaje permanente |
+| --- | --- | --- |
+| Jorge Brayan Ayala Fernández | La elaboración del backlog y su estimación relacionó requisitos, priorización y criterios técnicos del dominio. §4.2.2.9. | El plan profesional propone profundizar en pruebas REST y recuperación de datos con laboratorios reproducibles. |
+| Johan Yonel León Morales | Contrastó el flujo clínico, las restricciones V20 y la evidencia de compilación y QA al consolidar Backend y Kotlin. §4.2.3.4–4.2.3.6. | El plan profesional plantea revisión por pares de decisiones arquitectónicas y mejora de la trazabilidad de releases. |
+| Richard Enrique Lozano León | Documentó servicios, evidencias de despliegue y el alcance de la landing. §4.2.2.9. | El plan profesional incorpora evaluación accesible y validación de guías de instalación. |
+| Ghiou Justinn Mauricio Silva | Ajustó el flujo de generación del informe y su presentación. §4.2.2.9. | El plan profesional prioriza paridad de navegación móvil y modelado derivado de código. |
+| Edgar Alexander Mauricio Montes Zamora | Consolidó capturas de los perfiles Android y participó en su integración documental. §4.2.2.9. | El plan profesional propone evaluación en dispositivos y práctica de monitoreo y recuperación. |
+
+**Conclusión grupal TB2.** La comparación entre el diseño inicial, las etiquetas publicadas y la evidencia de ejecución permitió aplicar conocimientos de arquitectura, persistencia, autorización y pruebas por canal. La revisión de la observación sobre revocación mostró la necesidad de preservar el contexto de sesión y el resultado específico de cada comprobación. Los objetivos SMART convierten las áreas de aprendizaje identificadas en prácticas profesionales medibles.

@@ -30,7 +30,7 @@ jobs:
           root = Path.cwd().resolve()
           order_file = root / "report-order.txt"
           build_dir = root / "build"
-          output_file = build_dir / "ANITEC-TF-Preliminar.md"
+          output_file = build_dir / "ANITEC-TB2-Preliminar.md"
 
           build_dir.mkdir(exist_ok=True)
 
@@ -52,6 +52,7 @@ jobs:
               "docs/capitulo-3/introduction.md",
               "docs/capitulo-4/introduction.md",
               "docs/cierre/conclusiones.md",
+              "docs/cierre/glosario.md",
               "docs/cierre/bibliografia.md",
               "docs/anexos/README.md",
           }
@@ -485,24 +486,24 @@ jobs:
 
       - name: Generate HTML
         run: |
-          pandoc build/ANITEC-TF-Preliminar.md \
+          pandoc build/ANITEC-TB2-Preliminar.md \
             --from=gfm+raw_html \
             --standalone \
             --resource-path=. \
             --self-contained \
             --css=build/report.css \
             --metadata pagetitle="ANITEC - Informe del Trabajo Final" \
-            -o build/ANITEC-TF-Preliminar.html
+            -o build/ANITEC-TB2-Preliminar.html
 
       - name: Generate PDF
         run: |
           weasyprint \
-            build/ANITEC-TF-Preliminar.html \
-            build/ANITEC-TF-Preliminar.pdf
+            build/ANITEC-TB2-Preliminar.html \
+            build/ANITEC-TB2-Preliminar.pdf
 
       - name: Upload PDF
         uses: actions/upload-artifact@v4
         with:
-          name: ANITEC-TF-Preliminar
-          path: build/ANITEC-TF-Preliminar.pdf
+          name: ANITEC-TB2-Preliminar
+          path: build/ANITEC-TB2-Preliminar.pdf
           retention-days: 7

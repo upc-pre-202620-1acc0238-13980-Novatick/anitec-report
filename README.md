@@ -113,6 +113,10 @@ La tabla de responsabilidades detalla la distribución del trabajo. Para el TF s
 | Mauricio Silva, Ghiou Justinn           | Revisión del flujo de programación de visitas, agenda veterinaria, navegación móvil y correspondencia con los diseños de Figma.                                 |
 | Montes Zamora, Edgar Alexander Mauricio | Revisión de la disponibilidad del backend en Render, registros de despliegue, PostgreSQL y evidencias técnicas del entorno de staging.                          |
 
+### TB2
+
+El Sprint 3 consolida evidencia clínica, QA y entrega de Backend y Android. La distribución de revisión del release se presenta en §4.2.3.2 y las contribuciones acreditadas en §4.2.3.9.
+
 Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una rama principal main, una rama de integración develop y ramas de trabajo para funcionalidades, correcciones y documentación. Los cambios se integran mediante Pull Requests.
 
 # Contenido
@@ -207,5 +211,6 @@ Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una ra
     - [4.3.3. Evaluaciones según heurísticas](docs/capitulo-4/validation-interviews.md#433-evaluaciones-según-heurísticas)
 
 - [Conclusiones](docs/cierre/conclusiones.md)
+- [Glosario](docs/cierre/glosario.md)
 - [Bibliografía](docs/cierre/bibliografia.md)
 - [Anexos](docs/anexos/README.md)
