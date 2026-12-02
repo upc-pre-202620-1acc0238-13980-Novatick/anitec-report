@@ -1,0 +1,27 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam rectangle {
+  BackgroundColor #DCEFE5
+  BorderColor #27563E
+  FontColor #163D2B
+  RoundCorner 18
+}
+skinparam ArrowColor #475569
+rectangle "Identidad y acceso" as id
+rectangle "Gestión del ganado" as stock
+rectangle "Vinculación veterinaria" as links
+rectangle "Atención veterinaria" as care
+rectangle "Notificaciones internas" as notice
+id -down-> stock : U → D · cuentas
+id -down-> links : U → D · perfiles
+id -down-> care : U → D · identidad
+id -down-> notice : U → D · perfil
+stock -right-> links : U → D · finca y conteo
+links -left-> stock : U → D · vínculo vigente
+links -down-> care : U → D · autorización
+stock -down-> care : U → D · animal y propietario
+care -up-> stock : U → D · historial
+stock -down-> notice : U → D · datos del animal
+@enduml

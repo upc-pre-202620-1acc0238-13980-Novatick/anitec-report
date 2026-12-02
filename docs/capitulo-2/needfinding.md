@@ -162,17 +162,23 @@ La síntesis de este segmento se sustenta en las dos entrevistas de 2.2. Los gan
 
 ### 2.3.5. Big Picture EventStorming
 
-El Big Picture EventSotrming nos permitio representar los pincipales acontecimientos de ANITEC y comprender las relaciones entre la gestión del ganado, la vinculación con veterinarios, las atenciones presenciales y las suscripciones. El modelado se desarrolló progresivamente mediante la exploración de eventos, su organización temporal, la identificación de dificultades y la selección de eventos. Todo este proceso se desarrollo en la plataforma Miro. [Ver Tablero](https://miro.com/welcomeonboard/MGhKZFJHcWZRaDA1VEhPeGVueUZlS2V2TUVJZnhVZUk0Rkx3TjVYWExHckNCclZmSisyaVZSN2M4SjNVdnRROFdSV21YNENhb2hQdkNBb0RHNkV1dVJvbnFnQU8rTlpiUVBxaGNNSE5WZzhnQ3BZYTBVWGtDejhNWUUxQW5xQ1lBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=603558770825)
+El Big Picture EventStorming se desarrolló en Miro. Las cuatro figuras muestran el paso de eventos individuales a secuencias, preguntas de negocio y eventos decisivos. El descubrimiento de contextos continúa en 2.5.1. [Ver Tablero](https://miro.com/welcomeonboard/MGhKZFJHcWZRaDA1VEhPeGVueUZlS2V2TUVJZnhVZUk0Rkx3TjVYWExHckNCclZmSisyaVZSN2M4SjNVdnRROFdSV21YNENhb2hQdkNBb0RHNkV1dVJvbnFnQU8rTlpiUVBxaGNNSE5WZzhnQ3BZYTBVWGtDejhNWUUxQW5xQ1lBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=603558770825)
 
 #### Exploración sin estructura
 
-![Exploración sin estructura](../../assets/images/event-storming/big-picture/01-unstructured-exploration.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/big-picture/01-unstructured-exploration.jpg" alt="Exploración sin estructura">
+<figcaption>ES-01. EventStorming. Exploración sin estructura.</figcaption>
+</figure>
 
 En esta primera etapa se identificaron acontecimientos relevantes para ANITEC, representados mediante notas naranjas y redactados en pasado. Se incluyeron eventos relacionados con las cuentas, el registro de animales, las invitaciones de vinculación, las atenciones veterinarias y las suscripciones. Su distribución inicial permitió explorar el alcance del proyecto sin establecer todavía una secuencia temporal ni límites definitivos entre sus procesos.
 
-#### Lineas de tiempo
+#### Líneas de tiempo
 
-![Líneas de tiempo](../../assets/images/event-storming/big-picture/02-timelines.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/big-picture/02-timelines.jpg" alt="Líneas de tiempo">
+<figcaption>ES-02. EventStorming. Líneas de tiempo.</figcaption>
+</figure>
 
 Los eventos se organizaron en secuencias para mostrar el desarrollo de los principales procesos y sus alternativas, como la aceptación o el rechazo de una invitación y la confirmación o el rechazo de un pago. En la atención veterinaria se relacionaron las observaciones del ganadero, la programación de una visita, el registro de la atención y la posible programación de controles posteriores.
 
@@ -182,7 +188,10 @@ La cancelación de la renovación mantiene los beneficios premium hasta finaliza
 
 #### Pain Points
 
-![Pain Points](../../assets/images/event-storming/big-picture/03-pain-points.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/big-picture/03-pain-points.jpg" alt="Pain Points">
+<figcaption>ES-03. EventStorming. Pain Points.</figcaption>
+</figure>
 
 Sobre las secuencias se incorporaron notas rojas para señalar riesgos y preguntas surgidas durante el modelado. Entre ellas se encuentran los posibles registros duplicados de animales, las dificultades con la verificación del correo, la conservación del historial al dar de baja un animal y el tratamiento de los registros cuando vence una suscripción premium.
 
@@ -190,7 +199,10 @@ También se identificaron dudas sobre la revocación del acceso veterinario, la 
 
 #### Pivotal Events
 
-![Pivotal Events](../../assets/images/event-storming/big-picture/04-pivotal-events.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/big-picture/04-pivotal-events.jpg" alt="Pivotal Events">
+<figcaption>ES-04. EventStorming. Pivotal Events.</figcaption>
+</figure>
 
 Finalmente, se destacaron cuatro eventos mediante bordes morados discontinuos, debido a los cambios significativos que representan dentro de los procesos:
 

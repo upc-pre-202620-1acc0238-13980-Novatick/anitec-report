@@ -371,6 +371,12 @@ El módulo backend conserva notificaciones internas y reacciona a eventos. Un co
 | --- | --- | --- |
 | `notification_notifications` | `id uuid`, `user_id uuid`, `type character varying(50)`, `title character varying(150)`, `message text` | `PK (id)` |
 
+### Diagrama central de base de datos
+
+![Diseño histórico de la base de datos central de ANITEC](../../assets/images/database/anitec-central-database-diagram.png)
+
+**Figura histórica.** El modelo central documenta el diseño de partida. Su fuente editable se conserva en `docs/architecture/anitec-central-database.erd`. Las tablas de cada contexto describen la estructura contrastada con Flyway V20. Las relaciones y restricciones introducidas después del diseño histórico se consultan en esas tablas y en las migraciones.
+
 ### Reglas transversales de persistencia
 
 Una atención puede referenciar una cita mediante una FK nullable con restricción única (V12). Tratamientos, vacunas, versiones e indicaciones refieren el registro clínico con las reglas de integridad definidas en V4 y V19. V20 comprueba la relación estable entre fecha programada y creación, y mantiene la validación temporal para altas y reprogramaciones. Los catálogos de especies, planes y códigos conservan sus restricciones de identidad. En Android, los datos clínicos e inventario se consultan por HTTPS y el almacenamiento de sesión no habilita consulta offline de fichas.
