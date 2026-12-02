@@ -189,5 +189,24 @@ Se evaluó el registro de indicaciones veterinarias relacionadas con el cuidado 
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Fail. Se verificó el registro y la consulta, pero no la edición.
+### KQ-10. Consulta del historial clínico
+
+**Historia de usuario:** US13.
+
+Se verificó la disponibilidad del historial clínico del animal de prueba desde los perfiles veterinario y ganadero, considerando las atenciones, tratamientos y vacunas registrados durante la ejecución de las pruebas.
+
+![KQ-10. Historial clínico veterinario](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-10-vet-history.png)
+
+**Figura KQ-10.1.** Consulta del historial clínico desde el perfil veterinario.
+
+![KQ-10. Historial clínico ganadero](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-10-farmer-history.png)
+
+**Figura KQ-10.2.** Consulta del historial clínico desde el perfil ganadero.
+
+**Resultado observado:** Ambos perfiles pueden consultar la atención clínica registrada y acceder a la información correspondiente a los tratamientos y vacunas del animal de prueba.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Pass.
 
 
