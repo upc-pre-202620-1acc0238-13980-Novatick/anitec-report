@@ -170,6 +170,18 @@ Se verificó el acceso a la aplicación y la consulta del inventario y la ficha 
 
 ![CQ-01. Conexión estable](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-01-stable.png)
 
+**CQ-02. Interrupción y recuperación de conexión**
+
+Se interrumpió manualmente la conectividad mientras la aplicación permanecía abierta y se observó su comportamiento durante el intento de actualización. Posteriormente, se restableció la conexión para comprobar la recuperación.
+
+**Figura CQ-02.** Estado de la aplicación durante la interrupción de conectividad. 
+
+![CQ-02. Interrupción de conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-02-interrupted.png)
+
+**Figura CQ-02-A.** Estado de la aplicación después de restablecer la conexión. 
+
+![CQ-02. Recuperación de conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-02-recovered.png)
+
 
 
 
