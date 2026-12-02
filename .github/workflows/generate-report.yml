@@ -278,49 +278,49 @@ jobs:
 
           .cover {
             text-align: center !important;
-            line-height: 1.15;
+            line-height: 1.22;
           }
 
           .cover img {
-            width: 115px;
-            max-width: 115px;
+            width: 150px;
+            max-width: 150px;
             height: auto;
-            margin: 0 auto 8px auto;
+            margin: 0 auto 14px auto;
           }
 
           .cover p {
             text-align: center !important;
-            margin: 3px 0;
+            margin: 5px 0;
           }
 
           .cover-small {
-            font-size: 10pt;
+            font-size: 12pt;
           }
 
           .cover-main {
-            font-size: 11pt;
+            font-size: 13pt;
           }
 
           .cover-label {
-            font-size: 9pt;
+            font-size: 11pt;
             margin-top: 6px !important;
           }
 
           .cover-title {
-            font-size: 13pt;
-            margin: 8px 0 !important;
+            font-size: 17pt;
+            margin: 12px 0 !important;
           }
 
           .cover-period {
-            font-size: 10.5pt;
+            font-size: 13pt;
             margin: 4px 0 !important;
           }
 
           .cover-members {
-            width: 70%;
-            max-width: 70%;
-            margin: 6px auto;
-            font-size: 7.5pt;
+            width: 85%;
+            max-width: 85%;
+            margin: 12px auto;
+            font-size: 9.5pt;
             table-layout: auto;
             break-inside: avoid;
             page-break-inside: avoid;
@@ -328,7 +328,7 @@ jobs:
 
           .cover-members th,
           .cover-members td {
-            padding: 3px 5px;
+            padding: 5px 8px;
             text-align: left;
           }
 

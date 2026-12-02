@@ -138,7 +138,7 @@
 ![Segmento 1 - JourneyMapping](../../assets/images/NeedFinding/UserJourneyMapping/userJourneyMapping_1.jpg)
 
 
-**Segmento 2: Ganaderos**
+**Segmento 2: Veterinarios**
 
 ![Segmento 2 - JourneyMapping](../../assets/images/NeedFinding/UserJourneyMapping/userJourneyMapping_2.png)
 
@@ -149,10 +149,10 @@
 
 **Segmento 1: Ganaderos**
 
-![Segmento 1 - EmpathyMapping](../../assets/images/NeedFinding/EmpathyMapping/empathyMapping_1.jpg)
+La síntesis de este segmento se sustenta en las dos entrevistas de 2.2. Los ganaderos observan a sus animales, los identifican por código o nombre y recurren al cuadernillo o al teléfono según la tarea. La conectividad irregular y el seguimiento de la evolución del animal condicionan el acceso y la coordinación.
 
 
-**Segmento 2: Ganaderos**
+**Segmento 2: Veterinarios**
 
 ![Segmento 2 - EmpathyMapping](../../assets/images/NeedFinding/EmpathyMapping/empathyMapping_2.png)
 

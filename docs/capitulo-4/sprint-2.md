@@ -159,7 +159,7 @@ Los casos S2-E01 a S2-E12 corresponden a solicitudes directas a la API. Las capt
 
 ###### Android Execution Evidence
 
-Fuente GAN-01 a VET-06: capturas del AV2 incorporadas al informe en los commits 03f0094 y b6a83e1. El SHA de la APK, su variante y el destino del backend no quedaron registrados en cada figura. Se cubrieron datos de identificación visibles. Los casos S2-E citados son correlaciones funcionales con la API registrada por separado.
+Fuente GAN-01 a VET-06: capturas del AV2 incorporadas al informe en los commits 03f0094 y b6a83e1. El SHA de la APK, su variante y el destino del backend no quedaron registrados en cada figura. Se conservan las capturas originales y se cubre únicamente el correo personal visible en GAN-02. Los casos S2-E citados son correlaciones funcionales con la API registrada por separado.
 
 ###### Perfil Ganadero
 
@@ -169,7 +169,7 @@ Fuente GAN-01 a VET-06: capturas del AV2 incorporadas al informe en los commits 
 
 ![GAN-02 Invitación al veterinario: Formulario para enviar una invitación al veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/invitation.png)
 
-**GAN-02.** Envío de invitación (US14, S2-E07). El formulario muestra el correo de destino y el aviso de que el vínculo queda pendiente de aceptación. La creación de la invitación se acredita en S2-E07.
+**GAN-02.** Envío de invitación (US14, S2-E07). El formulario muestra que la invitación se registró y que el vínculo queda por aceptar. S2-E07 acredita la creación por API.
 
 ![GAN-03 Veterinario vinculado: Veterinario vinculado a la cuenta del ganadero.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/vinculation.png)
 
