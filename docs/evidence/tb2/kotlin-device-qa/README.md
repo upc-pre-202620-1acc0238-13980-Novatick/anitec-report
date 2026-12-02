@@ -104,5 +104,22 @@ Se evaluó el proceso de vinculación entre los perfiles ganadero y veterinario 
 **Resultado observado:** El veterinario vinculado puede consultar los animales del ganadero de prueba.
 
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+### KQ-05. Programación de visitas veterinarias
+
+**Historias de usuario:** US07 y US08.
+
+Se evaluó la programación de una visita veterinaria para una fecha posterior y su visualización desde los perfiles veterinario y ganadero.
+
+![KQ-05. Agenda veterinaria](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-05-vet-agenda.png)
+
+**Figura KQ-05.1.** Visualización de la visita programada en la agenda veterinaria.
+
+![KQ-05. Próxima visita](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-05-farmer-visit.png)
+
+**Figura KQ-05.2.** Visualización de la próxima visita desde el perfil ganadero.
+
+**Resultado observado:** La visita programada se encuentra disponible para su consulta desde ambos perfiles. La reprogramación requiere una verificación independiente.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 
