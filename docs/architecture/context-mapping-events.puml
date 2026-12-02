@@ -1,0 +1,27 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam rectangle {
+  BackgroundColor #DCEFE5
+  BorderColor #27563E
+  FontColor #163D2B
+  RoundCorner 18
+}
+skinparam ArrowColor #475569
+rectangle "Resend\nOHS / Published Language" as mail #E2E8F0
+rectangle "Identidad y acceso" as id
+rectangle "Suscripciones" as subs
+rectangle "Gestión del ganado" as stock
+rectangle "Vinculación veterinaria" as links
+rectangle "Atención veterinaria" as care
+rectangle "Notificaciones internas" as notice
+mail -down-> id : U → D · REST / JSON
+id -down-> subs : U → D · alta de cuenta
+id -down-> links : U → D · puerto de correo
+subs -down-> stock : U → D · cupo de animales
+subs -down-> links : U → D · cupo de vínculos
+subs -down-> notice : U → D · eventos premium
+links -down-> notice : U → D · invitaciones
+care -down-> notice : U → D · visitas e indicaciones
+@enduml

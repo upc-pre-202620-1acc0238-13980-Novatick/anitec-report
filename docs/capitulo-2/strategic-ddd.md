@@ -8,17 +8,30 @@ El modelado de ANITEC se presenta desde la exploración inicial de eventos hasta
 
 ### 2.5.1.1. Candidate Context Discovery
 
+| Etapa | Cómo leer el tablero | Salida del análisis |
+| --- | --- | --- |
+| 1–2. Exploración y secuencia | Notas de eventos y alternativas temporales. | Recorridos identificados para los dos roles. |
+| 3–4. Riesgos y eventos decisivos | Preguntas de modelado y cambios de estado relevantes. | Identidad, autorización, atención y vigencia del plan. |
+| 5–7. Acciones, reglas y consultas | Actor, comando, evento, reacción y lectura. | Reglas y datos necesarios antes de cada operación. |
+| 8–10. Integraciones, agregados y límites | Sistemas externos, invariantes y agrupación de capacidades. | Cinco contextos candidatos; Notificaciones se identifica aparte en el release. |
+
 La identificación de contextos candidatos se desarrolló progresivamente. Primero se reconocieron los eventos y sus relaciones. Luego se incorporaron las acciones, los participantes y las reglas necesarias para delimitar responsabilidades dentro del dominio.
 
 #### Exploración sin estructura
 
-![Exploración sin estructura](../../assets/images/event-storming/big-picture/01-unstructured-exploration.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/big-picture/01-unstructured-exploration.jpg" alt="Exploración sin estructura">
+<figcaption>ES-01. EventStorming. Exploración sin estructura.</figcaption>
+</figure>
 
 Se identificaron acontecimientos relevantes para ANITEC mediante notas naranjas redactadas en pasado, como Animal registrado, Invitación de vinculación aceptada y Atención veterinaria registrada. Esta exploración permitió reconocer el alcance inicial del negocio sin establecer todavía un orden temporal ni límites entre contextos.
 
 #### Líneas de tiempo
 
-![Líneas de tiempo](../../assets/images/event-storming/big-picture/02-timelines.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/big-picture/02-timelines.jpg" alt="Líneas de tiempo">
+<figcaption>ES-02. EventStorming. Líneas de tiempo.</figcaption>
+</figure>
 
 Los eventos se organizaron en secuencias para representar los procesos de cuentas, gestión del ganado, vinculación veterinaria, atenciones y suscripciones. Se consideraron alternativas como la aceptación o el rechazo de una invitación y la confirmación o el rechazo de un pago.
 
@@ -26,7 +39,10 @@ Las secuencias representan recorridos posibles. Por ejemplo, una observación de
 
 #### Pain Points
 
-![Pain Points](../../assets/images/event-storming/big-picture/03-pain-points.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/big-picture/03-pain-points.jpg" alt="Pain Points">
+<figcaption>ES-03. EventStorming. Pain Points.</figcaption>
+</figure>
 
 Se incorporaron notas rojas para registrar dudas y riesgos detectados durante el modelado. Entre ellos se encuentran la duplicidad de animales, la conservación del historial al dar de baja un registro, la revocación del acceso veterinario y el vencimiento de una suscripción.
 
@@ -34,7 +50,10 @@ Estos puntos orientaron la revisión de las reglas de negocio. Representan pregu
 
 #### Pivotal Events
 
-![Pivotal Events](../../assets/images/event-storming/big-picture/04-pivotal-events.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/big-picture/04-pivotal-events.jpg" alt="Pivotal Events">
+<figcaption>ES-04. EventStorming. Pivotal Events.</figcaption>
+</figure>
 
 Se destacaron cuatro eventos por los cambios significativos que producen en el negocio:
 
@@ -47,7 +66,10 @@ A partir de estos eventos se identificaron las acciones que los originan y los a
 
 #### Comandos y actores
 
-![Comandos y actores](../../assets/images/event-storming/strategic/05-commands-and-actors.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/strategic/05-commands-and-actors.jpg" alt="Comandos y actores">
+<figcaption>ES-05. EventStorming. Comandos y actores.</figcaption>
+</figure>
 
 Se incorporaron comandos, representados mediante notas azules, para identificar las acciones que pueden producir los eventos del dominio. Las notas de actores permiten distinguir quién inicia cada operación.
 
@@ -57,7 +79,10 @@ Los tratamientos y las vacunaciones se presentan como registros opcionales asoci
 
 #### Políticas
 
-![Políticas](../../assets/images/event-storming/strategic/06-policies.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/strategic/06-policies.jpg" alt="Políticas">
+<figcaption>ES-06. EventStorming. Políticas.</figcaption>
+</figure>
 
 Se añadieron políticas mediante notas lilas para expresar las reacciones automáticas que corresponden ante determinados acontecimientos. Entre ellas se encuentran el envío de un código de verificación después del registro de una cuenta, el envío del correo de invitación y la notificación de nuevas indicaciones o sus modificaciones.
 
@@ -67,7 +92,10 @@ Estas políticas permiten diferenciar las acciones automáticas de las decisione
 
 #### Modelos de lectura
 
-![Modelos de lectura](../../assets/images/event-storming/strategic/07-read-models.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/strategic/07-read-models.jpg" alt="Modelos de lectura">
+<figcaption>ES-07. EventStorming. Modelos de lectura.</figcaption>
+</figure>
 
 Se incorporaron modelos de lectura, representados mediante notas verdes, para identificar la información que los usuarios necesitan consultar antes de realizar una operación.
 
@@ -77,15 +105,21 @@ Estas vistas presentan información para la consulta y la toma de decisiones. Su
 
 #### Sistemas externos
 
-![Sistemas externos](../../assets/images/event-storming/strategic/08-external-systems.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/strategic/08-external-systems.jpg" alt="Sistemas externos">
+<figcaption>ES-08. EventStorming. Sistemas externos.</figcaption>
+</figure>
 
-Se identificaron tres servicios externos previstos para apoyar las funcionalidades de ANITEC. Resend participa en el envío de códigos de verificación e invitaciones por correo electrónico. Stripe interviene en el procesamiento de pagos y la gestión de suscripciones. Firebase Cloud Messaging permite enviar notificaciones sobre el registro o la modificación de indicaciones.
+Se identificaron tres servicios externos previstos para apoyar las funcionalidades de ANITEC. Resend participa en el envío de códigos de verificación e invitaciones por correo electrónico. Stripe se consideró para pagos y Firebase Cloud Messaging para avisos push. En el release se acreditan pagos simulados y avisos internos, según 2.5.2.
 
 Su representación distingue los servicios externos de las responsabilidades propias del dominio. ANITEC mantiene las reglas de autorización, registro y vigencia de beneficios, mientras utiliza estas integraciones para ejecutar operaciones específicas. Un envío aceptado por un proveedor no garantiza que el usuario haya recibido o leído el mensaje.
 
 #### Agregados
 
-![Agregados](../../assets/images/event-storming/strategic/09-aggregates.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/strategic/09-aggregates.jpg" alt="Agregados">
+<figcaption>ES-09. EventStorming. Agregados.</figcaption>
+</figure>
 
 Se propusieron agregados para agrupar información y reglas que deben mantenerse consistentes al procesar los comandos. En esta etapa se identificaron Cuenta, Animal, Vinculación veterinaria, Cita veterinaria, Atención veterinaria y Suscripción.
 
@@ -95,7 +129,10 @@ Las apariciones repetidas de un agregado muestran su participación en distintas
 
 #### Bounded contexts candidatos
 
-![Bounded contexts candidatos](../../assets/images/event-storming/strategic/10-candidate-bounded-contexts.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/strategic/10-candidate-bounded-contexts.jpg" alt="Bounded contexts candidatos">
+<figcaption>ES-10. EventStorming. Bounded contexts candidatos.</figcaption>
+</figure>
 
 Los elementos del tablero se organizaron en cinco contextos candidatos según sus responsabilidades y conceptos del dominio:
 
@@ -119,7 +156,10 @@ Las notas azules representan comandos o solicitudes de acción; las naranjas, ev
 
 #### Escenario 01: Activar suscripción premium
 
-![Activación de suscripción premium](../../assets/images/event-storming/domain-message-flows/01-activate-premium-subscription.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/domain-message-flows/01-activate-premium-subscription.jpg" alt="Activación de suscripción premium">
+<figcaption>DM-01. Flujo de mensajes. Activación de suscripción premium.</figcaption>
+</figure>
 
 El ganadero o veterinario solicita una suscripción premium desde la aplicación. Suscripciones solicita el procesamiento del pago a Stripe y activa el plan después de recibir una confirmación válida. A continuación, comunica el evento «Suscripción premium activada» al contexto correspondiente al perfil del usuario.
 
@@ -127,7 +167,10 @@ Para el ganadero, Gestión del ganado actualiza el límite de animales activos. 
 
 #### Escenario 02: Vencimiento de suscripción premium
 
-![Vencimiento de suscripción premium](../../assets/images/event-storming/domain-message-flows/02-premium-subscription-expiration.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/domain-message-flows/02-premium-subscription-expiration.jpg" alt="Vencimiento de suscripción premium">
+<figcaption>DM-02. Flujo de mensajes. Vencimiento de suscripción premium.</figcaption>
+</figure>
 
 Cuando termina el período pagado y se comprueba que no existe una nueva vigencia, Suscripciones finaliza premium y comunica el evento «Suscripción premium vencida». Gestión del ganado o Vinculación veterinaria recibe el mensaje y actualiza el límite según el plan gratuito del usuario.
 
@@ -135,7 +178,10 @@ En Gestión del ganado se conservan los animales existentes y su historial; se i
 
 #### Escenario 03A: Enviar invitación de vinculación
 
-![Envío de invitación de vinculación veterinaria](../../assets/images/event-storming/domain-message-flows/03a-send-veterinary-linking-invitation.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/domain-message-flows/03a-send-veterinary-linking-invitation.jpg" alt="Envío de invitación de vinculación veterinaria">
+<figcaption>DM-03A. Flujo de mensajes. Envío de invitación de vinculación veterinaria.</figcaption>
+</figure>
 
 El ganadero solicita invitar a un veterinario desde la aplicación. Vinculación veterinaria registra la invitación pendiente y genera el evento «Invitación de vinculación enviada». Como respuesta a este evento, solicita a Resend el envío del correo al destinatario.
 
@@ -143,7 +189,10 @@ Resend devuelve el resultado de la solicitud de envío. Esta respuesta no confir
 
 #### Escenario 03B: Aceptar invitación de vinculación
 
-![Aceptación de invitación de vinculación veterinaria](../../assets/images/event-storming/domain-message-flows/03b-accept-veterinary-linking-invitation.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/domain-message-flows/03b-accept-veterinary-linking-invitation.jpg" alt="Aceptación de invitación de vinculación veterinaria">
+<figcaption>DM-03B. Flujo de mensajes. Aceptación de invitación de vinculación veterinaria.</figcaption>
+</figure>
 
 El veterinario acepta una invitación pendiente desde la aplicación. Vinculación veterinaria comprueba que sea el destinatario, que no exista una vinculación activa con el mismo ganadero y que tenga capacidad disponible según su plan.
 
@@ -151,7 +200,10 @@ Si las condiciones se cumplen, registra el evento «Invitación de vinculación 
 
 #### Escenario 04: Programar visita veterinaria
 
-![Programación de una visita veterinaria](../../assets/images/event-storming/domain-message-flows/04-schedule-veterinary-visit.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/domain-message-flows/04-schedule-veterinary-visit.jpg" alt="Programación de una visita veterinaria">
+<figcaption>DM-04. Flujo de mensajes. Programación de una visita veterinaria.</figcaption>
+</figure>
 
 El veterinario solicita programar una visita indicando el animal, el ganadero y la fecha y hora. Atención veterinaria consulta a Vinculación veterinaria para comprobar la autorización y, si está activa, solicita a Gestión del ganado los datos del animal y su propietario.
 
@@ -159,7 +211,10 @@ Tras validar la información, registra el evento «Visita veterinaria programada
 
 #### Escenario 05: Registrar indicaciones de cuidado y notificar al ganadero
 
-![Registro de indicaciones de cuidado y notificación al ganadero](../../assets/images/event-storming/domain-message-flows/05-register-care-instructions-and-notify.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/domain-message-flows/05-register-care-instructions-and-notify.jpg" alt="Registro de indicaciones de cuidado y notificación al ganadero">
+<figcaption>DM-05. Flujo de mensajes. Registro de indicaciones de cuidado y notificación al ganadero.</figcaption>
+</figure>
 
 A partir de una atención registrada, el veterinario ingresa las indicaciones de cuidado. Atención veterinaria comprueba que exista una vinculación activa y que la atención sea válida. Luego guarda las indicaciones y genera el evento «Indicaciones de cuidado registradas».
 
@@ -171,7 +226,10 @@ Los siguientes canvases describen las responsabilidades, comunicaciones y reglas
 
 #### Gestión del ganado
 
-![Canvas de Gestión del ganado](../../assets/images/event-storming/bounded-context-canvases/01-livestock-management-canvas.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/bounded-context-canvases/01-livestock-management-canvas.jpg" alt="Canvas de Gestión del ganado">
+<figcaption>BC-01. Canvas histórico. Canvas de Gestión del ganado.</figcaption>
+</figure>
 
 Administra el inventario del ganadero mediante el registro, actualización y baja de animales, además de sus observaciones. Recibe cambios de Suscripciones para actualizar el límite de animales activos y proporciona datos a Atención veterinaria mediante consultas autorizadas.
 
@@ -179,7 +237,10 @@ Sus reglas conservan los registros y el historial al dar de baja animales o venc
 
 #### Atención veterinaria
 
-![Canvas de Atención veterinaria](../../assets/images/event-storming/bounded-context-canvases/02-veterinary-care-canvas.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/bounded-context-canvases/02-veterinary-care-canvas.jpg" alt="Canvas de Atención veterinaria">
+<figcaption>BC-02. Canvas histórico. Canvas de Atención veterinaria.</figcaption>
+</figure>
 
 Organiza visitas y controles, y registra las atenciones presenciales con sus tratamientos, vacunaciones e indicaciones. Consulta los datos del animal en Gestión del ganado y la autorización en Vinculación veterinaria. Se propone como contexto central por su aporte a la continuidad de la atención.
 
@@ -187,7 +248,10 @@ Programar una cita no significa haberla realizado: cada control efectuado se reg
 
 #### Vinculación veterinaria
 
-![Canvas de Vinculación veterinaria](../../assets/images/event-storming/bounded-context-canvases/03-veterinary-linking-canvas.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/bounded-context-canvases/03-veterinary-linking-canvas.jpg" alt="Canvas de Vinculación veterinaria">
+<figcaption>BC-03. Canvas histórico. Canvas de Vinculación veterinaria.</figcaption>
+</figure>
 
 Gestiona las invitaciones y la autorización entre ganaderos y veterinarios. El ganadero invita y puede revocar el acceso; el veterinario destinatario acepta o rechaza. Utiliza Resend para enviar invitaciones y responde a Atención veterinaria sobre el estado de la vinculación.
 
@@ -195,7 +259,10 @@ Las pruebas comprobarán que solo el destinatario responda y que la aceptación 
 
 #### Suscripciones
 
-![Canvas de Suscripciones](../../assets/images/event-storming/bounded-context-canvases/04-subscriptions-canvas.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/bounded-context-canvases/04-subscriptions-canvas.jpg" alt="Canvas de Suscripciones">
+<figcaption>BC-04. Canvas histórico. Canvas de Suscripciones.</figcaption>
+</figure>
 
 Administra los planes de ambos perfiles: el ganadero amplía su límite de animales y el veterinario su límite de vinculaciones activas. Integra Stripe para gestionar pagos y vigencias, y comunica la activación o el vencimiento al contexto responsable de aplicar cada límite.
 
@@ -203,64 +270,51 @@ Un pago inicial válido activa premium. Cancelar la renovación conserva los ben
 
 #### Identidad y acceso
 
-![Canvas de Identidad y acceso](../../assets/images/event-storming/bounded-context-canvases/05-identity-and-access-canvas.jpg)
+<figure class="event-storming-figure">
+<img src="../../assets/images/event-storming/bounded-context-canvases/05-identity-and-access-canvas.jpg" alt="Canvas de Identidad y acceso">
+<figcaption>BC-05. Canvas histórico. Canvas de Identidad y acceso.</figcaption>
+</figure>
 
 Gestiona las cuentas, sus perfiles y la verificación del correo mediante códigos enviados con Resend. También proporciona información para validar la identidad del usuario. Cada contexto mantiene sus propias comprobaciones de permisos, como la propiedad del inventario o la vinculación activa.
 
 Enviar un código no equivale a verificar el correo: debe comprobarse su validez y asociación con la cuenta. Las pruebas evaluarán el registro y la verificación. Permanecen pendientes la duración y los intentos del código, el inicio de sesión, la recuperación de acceso y la posibilidad de utilizar ambos perfiles.
 
+**Correspondencia con el release.** Los Bounded Context Canvases anteriores son artefactos de descubrimiento. El módulo Notification se añadió a la lectura del release a partir de su persistencia y de sus suscripciones a eventos. La comparación por responsabilidades se presenta en el diseño táctico, con los nombres comprobados en Backend v1.0.1.
+
 ## 2.5.2. Context Mapping
 
-El Context Mapping de ANITEC representa las dependencias entre sus cinco bounded contexts y los servicios externos. Se presentan dos mapas para distinguir las relaciones internas de las integraciones con terceros, tomando como referencia la notación de [DDD Crew - Context Mapping](https://github.com/ddd-crew/context-mapping).
+El mapa identifica seis contextos en Backend v1.0.1. **U** (upstream) designa al proveedor de una capacidad o contrato y **D** (downstream), a su consumidor. En las figuras la flecha apunta del proveedor al consumidor; el texto del enlace indica qué se proporciona. Las dependencias invocadas en sentido contrario se registran por separado. Los contextos forman parte del mismo backend desplegado.
 
-Los mapas describen el diseño propuesto. Sus conexiones representan dependencias entre contextos, no una secuencia de operaciones ni un despliegue obligatorio en microservicios.
+### Consultas y autorización
 
-### Relaciones y patrones utilizados
+![Context Mapping del release: consultas y autorización](../../assets/images/context-mapping/release-queries.svg)
 
-| Relación o patrón           | Descripción                                                                                                               | Aplicación en ANITEC                                                                                        |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Upstream/Downstream (U/D)   | El proveedor ofrece capacidades de las que depende el consumidor. Los cambios del proveedor pueden afectar al consumidor. | Relaciones de identidad, datos del animal, autorización, límites del plan y servicios externos.             |
-| Customer/Supplier (CUS/SUP) | El proveedor considera las necesidades del consumidor al planificar y acordar cambios en sus contratos.                   | Cuatro relaciones internas para aplicar límites del plan y proporcionar información a Atención veterinaria. |
-| Anti-Corruption Layer (ACL) | Capa del consumidor que traduce el modelo externo al modelo propio.                                                       | Integración de Suscripciones con Stripe.                                                                    |
+| U · Proveedor | D · Consumidor | Contrato de integración y evidencia |
+| --- | --- | --- |
+| Identidad y acceso | Ganado, Vinculación, Atención y Notificaciones | Consultas de cuenta o identidad. [IdentityQueries](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/identity/application/IdentityQueries.java). |
+| Ganado | Atención | Datos y propiedad del animal. [CareService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/care/application/CareService.java) y [CareQueries](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/care/application/CareQueries.java). |
+| Atención | Ganado | El controlador de animales compone el acceso al historial clínico mediante `CareQueries`. [AnimalController](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/livestock/interfaceapi/AnimalController.java). |
+| Vinculación | Ganado y Atención | La consulta del vínculo vigente delimita las lecturas ganaderas y el acceso clínico. [LinkingQueryService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/linking/application/LinkingQueryService.java). |
+| Ganado | Vinculación | La vista de ganaderos vinculados incorpora fincas y conteos. [VetLinkController](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/linking/interfaceapi/VetLinkController.java). |
+| Ganado | Notificaciones | Los datos del animal ayudan a construir mensajes desde eventos clínicos. [NotificationService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/notification/application/NotificationService.java). |
 
-### Mapa de relaciones internas
+### Eventos y correo transaccional
 
-![Context Map de ANITEC - Relaciones internas](../../assets/images/context-mapping/01-anitec-internal-context-map.png)
+![Context Mapping del release: eventos y correo](../../assets/images/context-mapping/release-events.svg)
 
-Identidad y acceso proporciona información de identidad y perfil a los otros cuatro contextos. Cada consumidor conserva sus reglas de autorización, como comprobar la propiedad de un animal o la vinculación activa del veterinario.
+| U · Proveedor | D · Consumidor | Contrato de integración y evidencia |
+| --- | --- | --- |
+| Identidad y acceso | Suscripciones | `AccountRegistered` activa el plan base. [SubscriptionService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/subscriptions/application/SubscriptionService.java). |
+| Suscripciones | Ganado y Vinculación | `PremiumActivated`, `SubscriptionLimitChanged` y `PremiumExpired` actualizan capacidad. [LivestockService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/livestock/application/LivestockService.java) y [LinkingService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/linking/application/LinkingService.java). |
+| Atención | Notificaciones | Eventos de visitas e indicaciones se transforman en avisos internos persistidos. [NotificationService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/notification/application/NotificationService.java). |
+| Vinculación | Notificaciones | Eventos de invitación y respuesta generan avisos. [NotificationService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/notification/application/NotificationService.java). |
+| Suscripciones | Notificaciones | Eventos premium de activación y vencimiento generan avisos. [NotificationService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/notification/application/NotificationService.java). |
+| Identidad y acceso | Vinculación | Vinculación invoca el puerto `EmailSender` para enviar invitaciones. [LinkingService](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/linking/application/LinkingService.java). |
+| Resend (externo) | Identidad y acceso | Interfaz REST pública de correo (OHS) y contrato documentado de mensajes JSON (Published Language). El adaptador `ResendEmailSender` transforma la petición y la respuesta del proveedor para el puerto interno. [ResendEmailSender](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/identity/infrastructure/ResendEmailSender.java) y [contrato de Resend](https://resend.com/docs/api-reference/emails/send-email). |
 
-| Proveedor (U)           | Consumidor (D)                                                                    | Información o capacidad                               | Relación propuesta  |
-| ----------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------- | ------------------- |
-| Identidad y acceso      | Gestión del ganado, Atención veterinaria, Vinculación veterinaria y Suscripciones | Identidad y perfil del usuario.                       | Upstream/Downstream |
-| Suscripciones           | Gestión del ganado                                                                | Plan y límite de animales activos.                    | Customer/Supplier   |
-| Suscripciones           | Vinculación veterinaria                                                           | Plan y límite de ganaderos vinculados al veterinario. | Customer/Supplier   |
-| Gestión del ganado      | Atención veterinaria                                                              | Datos del animal, propietario y observaciones.        | Customer/Supplier   |
-| Vinculación veterinaria | Atención veterinaria                                                              | Estado de vinculación para comprobar la autorización. | Customer/Supplier   |
+Las consultas Java y los eventos tipados son contratos internos U/D. El código no acredita acuerdos Customer/Supplier, un Shared Kernel gobernado en conjunto ni una ACL independiente dentro del backend. Se identifica el adaptador de correo por su función efectiva. Stripe y Firebase Cloud Messaging aparecen como alternativas del diseño histórico.
 
-Se propone Customer/Supplier en las cuatro relaciones indicadas porque los responsables del proveedor deben considerar las necesidades del consumidor al definir y modificar sus contratos. Por ejemplo, Gestión del ganado debe acordar qué datos necesita Atención veterinaria para registrar una atención.
-
-Las etiquetas U / SUP y D / CUS identifican los roles de proveedor y consumidor. Esta relación implica coordinación sobre los contratos y sus cambios, además del intercambio de información.
-
-La relación entre Suscripciones y Vinculación veterinaria forma parte del diseño previsto para aplicar el límite de ganaderos vinculados según el plan del veterinario. Su representación en el mapa no implica que su implementación esté completada.
-
-### Mapa de integraciones externas
-
-![Context Map de ANITEC - Integraciones externas](../../assets/images/context-mapping/02-anitec-external-context-map.png)
-
-Los servicios externos se representan como upstream porque controlan los contratos de integración a los que ANITEC debe adaptarse. Los contextos consumidores se representan como downstream.
-
-| Servicio externo (U)     | Contexto consumidor (D) | Finalidad                                                           |
-| ------------------------ | ----------------------- | ------------------------------------------------------------------- |
-| Stripe                   | Suscripciones           | Procesamiento de pagos e información del estado de la suscripción.  |
-| Resend                   | Identidad y acceso      | Envío de códigos de verificación por correo.                        |
-| Resend                   | Vinculación veterinaria | Envío de invitaciones por correo.                                   |
-| Firebase Cloud Messaging | Atención veterinaria    | Envío de avisos sobre indicaciones de cuidado y sus modificaciones. |
-
-En Suscripciones se propone una ACL para traducir las respuestas y los estados de Stripe a conceptos propios de ANITEC. Así se evita incorporar directamente el modelo del proveedor al dominio. Suscripciones conserva las reglas de activación y vigencia de los beneficios premium.
-
-Resend aparece una sola vez porque Identidad y acceso y Vinculación veterinaria utilizan el mismo servicio. La aceptación de una solicitud de correo o notificación no garantiza que el destinatario la haya recibido o leído.
-
-Estas integraciones se representan mediante relaciones U/D, sin asignar Customer/Supplier, porque contratar un servicio no implica participar en la planificación de su proveedor. El estado de implementación y las evidencias de funcionamiento se documentan en el capítulo IV.
+**Fuentes editables.** Se conservan `docs/architecture/context-mapping-queries.puml` y `context-mapping-events.puml`. Los [mapas internos de diseño](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/c0957f17217bc853a62d4825a3aeecf134dc4546/assets/images/context-mapping/01-anitec-internal-context-map.png) y de [integraciones externas](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/blob/c0957f17217bc853a62d4825a3aeecf134dc4546/assets/images/context-mapping/02-anitec-external-context-map.png) preservan las decisiones originales. [Convenciones de DDD Crew](https://github.com/ddd-crew/context-mapping).
 
 ## 2.5.3. Software Architecture
 
@@ -268,7 +322,7 @@ Estas integraciones se representan mediante relaciones U/D, sin asignar Customer
 
 El incremento publicado utiliza Android nativo con Kotlin y Jetpack Compose, API REST en Java 21 y Spring Boot, y PostgreSQL 18.7 en Neon. Render aloja la API académica. Flyway conserva veinte migraciones aplicadas (V1–V20). Resend entrega correos de verificación e invitación. La aplicación consume JSON por HTTPS y el servidor verifica JWT, sesión, rol, propiedad y vinculación vigente. GitHub Actions ejecuta los flujos de compilación y pruebas.
 
-El EventStorming y el Context Mapping anteriores representan el diseño del dominio. En el incremento publicado, los pagos son simulados y las indicaciones se consultan en la aplicación. Stripe, Firebase Cloud Messaging, la consulta offline y un cliente iOS permanecen como propuestas históricas. El módulo Notification del backend recibe eventos y persiste avisos internos. Su puerto de notificaciones no acredita entrega mediante FCM. Los contextos de identidad, ganado, vinculación, atención y suscripciones se mantienen como módulos con límites y dependencias explícitos.
+Las figuras de EventStorming conservan el diseño histórico. El Context Mapping de 2.5.2 identifica dependencias verificadas en el release. En el incremento publicado, los pagos son simulados y las indicaciones se consultan en la aplicación. Stripe, Firebase Cloud Messaging, la consulta offline y un cliente iOS permanecen como propuestas históricas. El módulo Notification del backend recibe eventos y persiste avisos internos. Su puerto de notificaciones no acredita entrega mediante FCM. Los contextos de identidad, ganado, vinculación, atención y suscripciones se mantienen como módulos con límites y dependencias explícitos.
 
 ### 2.5.3.1. Software Architecture Context Level Diagram
 
