@@ -155,5 +155,18 @@ Se evaluó el registro de un tratamiento y una vacuna asociados a la atención c
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass.
+### KQ-08. Seguimiento clínico
+
+**Historia de usuario:** US12.
+
+Se revisaron las opciones disponibles en el detalle de la atención clínica desde el perfil veterinario para identificar la funcionalidad de seguimiento.
+
+**Resultado observado:** No se identificó una opción específica que permitiera registrar un seguimiento clínico asociado a una atención existente.
+
+**Limitación:** No fue posible completar la prueba funcional de seguimiento clínico desde la interfaz disponible.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Blocked.
 
 
