@@ -6,12 +6,12 @@
 
 **Segmento 1: Ganaderos**
 
-![Segmento 1 - UserPersonas](../../assets/images/NeedFinding/UserPersonas/userPersonas_1.png)
+El arquetipo ganadero reúne las necesidades de identificar el ganado, registrar cambios y coordinar por teléfono con el veterinario. Las fichas de Yonel y José sustentan esas tareas. La escala del hato se conserva únicamente como dato de cada entrevista.
 
 
 **Segmento 2: Veterinarios**
 
-![Segmento 2 - UserPersonas](../../assets/images/NeedFinding/UserPersonas/userPersonas_2.png)
+El arquetipo veterinario reúne las necesidades de organizar visitas, consultar antecedentes autorizados y documentar la atención. La ficha de Milagros sustenta este perfil. Las frecuencias de 2.2 describen la muestra exploratoria.
 
 
 ### 2.3.2. User Task Matrix

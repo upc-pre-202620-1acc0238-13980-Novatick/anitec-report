@@ -7,8 +7,11 @@ El incremento clínico amplía el vínculo veterinario del Sprint 2 hacia la ate
 | Elemento | Registro |
 | --- | --- |
 | Sprint | Sprint 3 |
-| Fecha, hora y lugar de planificación | |
-| Preparado por y asistentes | |
+| Fecha | |
+| Hora | |
+| Lugar | |
+| Preparado por | |
+| Asistentes | |
 | Sprint 2 Review Summary | API y Android acreditan operaciones de ganado, vinculación y visitas según §4.2.2. La aceptación formal se registra por separado. |
 | Sprint 2 Retrospective Summary | La evidencia técnica de §4.2.2 identifica la necesidad de distinguir API, interfaz y autorización con sesión vigente. |
 | Sprint 3 Goal | Consolidar los antecedentes, resultados y cuidados del animal para ambos roles autorizados. El criterio de demostración es registrar una atención, consultar su historial y recuperar la indicación desde el perfil propietario. |
@@ -31,17 +34,17 @@ La propuesta de responsabilidades para la revisión del release se registra sepa
 
 La tabla relaciona los ítems planificados con el trabajo técnico identificable. Las columnas de gestión del tablero se reservan al registro original del equipo.
 
-| Historia · SP | Trabajo técnico y criterio | Horas | Asignación | Resultado verificable |
-| --- | --- | --- | --- | --- |
-| US09 · 5 | Registrar atención con vínculo y animal visible; asociarla a visita si corresponde. | | | Integración HTTP 201 y apertura desde visita asociada en el laboratorio V20. |
-| US10 · 3 | Registrar tratamiento con fecha en una atención autorizada. | | | Contrato y regresiones clínicas acreditan persistencia; consultar el caso de APK aplicable por versión. |
-| US11 · 3 | Registrar vacunación aplicada con sus datos y fecha. | | | Contrato y regresiones clínicas; la UI forma parte del incremento Kotlin. |
-| US12 · 3 | Programar control desde la atención y comprobar agenda y permisos. | | | Contrato de seguimiento y suite backend. La prueba de reprogramación aporta evidencia de alcance complementario. |
-| US13 · 5 | Consultar historial y detalle en el ámbito del propietario o veterinario autorizado. | | | Contrato y recorridos de lectura V20. Backend cubre denegación con vínculo revocado. |
-| US19 · 3 | Registrar indicación asociada a una atención autorizada. | | | Operación e integración backend; Compose documenta la interfaz del incremento. |
-| US20 · 3 | Modificar la indicación por el autor y conservar trazabilidad. | | | Contrato y cobertura backend. La edición general de atención con versión se verifica por separado de la indicación. |
-| US21 · 3 | Consultar indicaciones del animal en el ámbito autorizado. | | | Contrato de indicaciones y consulta de recientes. JVM respalda la actualización al volver a Inicio. |
-| SP01 · 3 | Investigar el proveedor, modo de prueba y condiciones de publicación. | | | El backend simula pagos. No se acredita el cierre de la investigación ni integración Stripe. |
+| ID · SP | Historia | Task ID | Descripción de trabajo | Horas | Asignado | Estado del tablero | Resultado verificable |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| US09 · 5 | Registrar atención | | Registrar atención con vínculo y animal visible; asociarla a visita si corresponde. | | | | Integración HTTP 201 y apertura desde visita asociada en el laboratorio V20. |
+| US10 · 3 | Registrar tratamiento | | Registrar tratamiento con fecha en una atención autorizada. | | | | Contrato y regresiones clínicas acreditan persistencia; consultar el caso de APK aplicable por versión. |
+| US11 · 3 | Registrar vacunación | | Registrar vacunación aplicada con sus datos y fecha. | | | | Contrato y regresiones clínicas; la UI forma parte del incremento Kotlin. |
+| US12 · 3 | Programar control | | Programar control desde la atención y comprobar agenda y permisos. | | | | Contrato de seguimiento y suite backend. La prueba de reprogramación aporta evidencia de alcance complementario. |
+| US13 · 5 | Consultar historial | | Consultar historial y detalle en el ámbito del propietario o veterinario autorizado. | | | | Contrato y recorridos de lectura V20. Backend cubre denegación con vínculo revocado. |
+| US19 · 3 | Registrar indicación | | Registrar indicación asociada a una atención autorizada. | | | | Operación e integración backend; Compose documenta la interfaz del incremento. |
+| US20 · 3 | Modificar indicación | | Modificar la indicación por el autor y conservar trazabilidad. | | | | Contrato y cobertura backend. La edición general de atención con versión se verifica por separado de la indicación. |
+| US21 · 3 | Consultar indicaciones | | Consultar indicaciones del animal en el ámbito autorizado. | | | | Contrato de indicaciones y consulta de recientes. JVM respalda la actualización al volver a Inicio. |
+| SP01 · 3 | Investigar pagos | | Investigar el proveedor, modo de prueba y condiciones de publicación. | | | | El backend simula pagos. No se acredita el cierre de la investigación ni integración Stripe. |
 
 **Balance.** Los 31 puntos son planificados. Ocho historias funcionales equivalen a 28 puntos del backlog y tienen respaldo técnico, con alcance distinto por caso. No se acredita un total de puntos formalmente aceptados. SP01 permanece sin cierre. Las historias asignadas al Sprint 4 conservan su planificación original.
 

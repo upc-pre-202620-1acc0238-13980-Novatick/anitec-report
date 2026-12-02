@@ -19,6 +19,24 @@ workspace "ANITEC" "Arquitectura del release académico TB2" {
                 care = component "Atención veterinaria" "Agenda, controles, atenciones y seguimiento." "Spring Boot"
                 subscriptions = component "Suscripciones" "Planes, cupos y simulación de pagos." "Spring Boot"
                 notification = component "Notificaciones internas" "Conserva notificaciones derivadas de eventos." "Spring Boot"
+                livestockController = component "AnimalController / FarmController" "Expone operaciones de livestock." "Spring MVC"
+                livestockService = component "LivestockService / LivestockQueries" "Coordina reglas, permisos y consultas." "Java / Spring Boot"
+                livestockStore = component "AnimalRepositoryImpl / FarmRepositoryImpl" "Implementa contratos de persistencia." "Spring Data / JDBC"
+                careController = component "AppointmentController / CareRecordController" "Expone operaciones de care." "Spring MVC"
+                careService = component "CareService / CareQueries" "Coordina reglas, permisos y consultas." "Java / Spring Boot"
+                careStore = component "AppointmentRepositoryImpl / CareRecordRepositoryImpl" "Implementa contratos de persistencia." "Spring Data / JDBC"
+                linkingController = component "InvitationController / VetLinkController" "Expone operaciones de linking." "Spring MVC"
+                linkingService = component "LinkingService / LinkingQueryService" "Coordina reglas, permisos y consultas." "Java / Spring Boot"
+                linkingStore = component "VeterinaryLinkRepositoryImpl / InvitationRepositoryImpl" "Implementa contratos de persistencia." "Spring Data / JDBC"
+                subscriptionsController = component "SubscriptionController" "Expone operaciones de subscriptions." "Spring MVC"
+                subscriptionsService = component "SubscriptionService" "Coordina reglas, permisos y consultas." "Java / Spring Boot"
+                subscriptionsStore = component "SubscriptionRepositoryImpl / PaymentRepositoryImpl" "Implementa contratos de persistencia." "Spring Data / JDBC"
+                identityController = component "AuthController / AccountController" "Expone operaciones de identity." "Spring MVC"
+                identityService = component "IdentityService / SessionService" "Coordina reglas, permisos y consultas." "Java / Spring Boot"
+                identityStore = component "AccountRepositoryImpl / JdbcSessionRepository" "Implementa contratos de persistencia." "Spring Data / JDBC"
+                notificationController = component "NotificationController" "Expone operaciones de notification." "Spring MVC"
+                notificationService = component "NotificationService" "Coordina reglas, permisos y consultas." "Java / Spring Boot"
+                notificationStore = component "NotificationRepositoryImpl" "Implementa contratos de persistencia." "Spring Data / JDBC"
             }
             db = container "Base central" "Almacena el estado del dominio, sesiones y trabajos de correo. Flyway V1–V20." "PostgreSQL 18.7" "Database"
         }
@@ -56,6 +74,26 @@ workspace "ANITEC" "Arquitectura del release académico TB2" {
         care -> db "Persiste atención"
         subscriptions -> db "Persiste planes y pagos de prueba"
         notification -> db "Persiste notificaciones"
+        livestockController -> livestockService "Invoca casos de uso"
+        livestockService -> livestockStore "Ejecuta persistencia"
+        livestockStore -> db "Lee y escribe" "PostgreSQL"
+        careController -> careService "Invoca casos de uso"
+        careService -> careStore "Ejecuta persistencia"
+        careStore -> db "Lee y escribe" "PostgreSQL"
+        linkingController -> linkingService "Invoca casos de uso"
+        linkingService -> linkingStore "Ejecuta persistencia"
+        linkingStore -> db "Lee y escribe" "PostgreSQL"
+        linkingService -> resend "Solicita correo transaccional"
+        subscriptionsController -> subscriptionsService "Invoca casos de uso"
+        subscriptionsService -> subscriptionsStore "Ejecuta persistencia"
+        subscriptionsStore -> db "Lee y escribe" "PostgreSQL"
+        identityController -> identityService "Invoca casos de uso"
+        identityService -> identityStore "Ejecuta persistencia"
+        identityStore -> db "Lee y escribe" "PostgreSQL"
+        identityService -> resend "Solicita correo transaccional"
+        notificationController -> notificationService "Invoca casos de uso"
+        notificationService -> notificationStore "Ejecuta persistencia"
+        notificationStore -> db "Lee y escribe" "PostgreSQL"
         deploymentEnvironment "Académico" {
             deploymentNode "Dispositivo Android" "" "Android" {
                 containerInstance app
@@ -91,9 +129,39 @@ workspace "ANITEC" "Arquitectura del release académico TB2" {
             title "ANITEC - Componentes Android"
         }
         component api "AnitecApiComponents" {
-            include *
+            include http identity livestock linking care subscriptions notification db resend
             autoLayout tb
             title "ANITEC - Componentes de servicios REST"
+        }
+        component api "AnitecLivestockDetail" {
+            include livestockController livestockService livestockStore db
+            autoLayout tb
+            title "ANITEC - Componentes de livestock"
+        }
+        component api "AnitecCareDetail" {
+            include careController careService careStore db
+            autoLayout tb
+            title "ANITEC - Componentes de care"
+        }
+        component api "AnitecLinkingDetail" {
+            include linkingController linkingService linkingStore db resend
+            autoLayout tb
+            title "ANITEC - Componentes de linking"
+        }
+        component api "AnitecSubscriptionsDetail" {
+            include subscriptionsController subscriptionsService subscriptionsStore db
+            autoLayout tb
+            title "ANITEC - Componentes de subscriptions"
+        }
+        component api "AnitecIdentityDetail" {
+            include identityController identityService identityStore db resend
+            autoLayout tb
+            title "ANITEC - Componentes de identity"
+        }
+        component api "AnitecNotificationDetail" {
+            include notificationController notificationService notificationStore db
+            autoLayout tb
+            title "ANITEC - Componentes de notification"
         }
         deployment anitec "Académico" "AnitecDeployment" {
             include *

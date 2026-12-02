@@ -58,6 +58,10 @@ El contexto administra fincas, especies, inventario y observaciones. La API limi
 | Kotlin | [LivestockApi](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/app/src/main/java/pe/novatick/anitec/features/livestock/infrastructure/LivestockApi.kt) | Contrato o modelo: `FarmDto`, `SpeciesDto`, `AnimalDto`, `InventoryDto`, `CapacityDto` |
 | Kotlin | [LivestockRepositoryImpl](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/app/src/main/java/pe/novatick/anitec/features/livestock/infrastructure/LivestockRepositoryImpl.kt) | `invalid()`, `id()`, `text()`, `count()`, `owned()` |
 
+### Bounded Context Software Architecture Component Level Diagram
+
+![Vista de componentes Livestock](../../assets/images/software-architecture/AnitecLivestockDetail.png)
+
 ### Bounded Context Domain Layer Class Diagram
 
 ![Modelo de clases del dominio de Livestock Management](../../assets/images/software-architecture/tb2-livestock-domain.svg)
@@ -123,6 +127,10 @@ La agenda y la atención se gobiernan por vínculo, rol y asignación. Un contro
 | Kotlin | [LivestockApi](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/app/src/main/java/pe/novatick/anitec/features/livestock/infrastructure/LivestockApi.kt) | Contrato o modelo: `FarmDto`, `SpeciesDto`, `AnimalDto`, `InventoryDto`, `CapacityDto` |
 | Kotlin | [RecentCare](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/app/src/main/java/pe/novatick/anitec/features/livestock/infrastructure/RecentCare.kt) | `recentCare()`, `text()` |
 
+### Bounded Context Software Architecture Component Level Diagram
+
+![Vista de componentes Care](../../assets/images/software-architecture/AnitecCareDetail.png)
+
 ### Bounded Context Domain Layer Class Diagram
 
 ![Modelo de clases del dominio de Veterinary Care](../../assets/images/software-architecture/tb2-care-domain.svg)
@@ -181,6 +189,10 @@ La invitación tiene destinatario, vencimiento y estado. La aceptación puede oc
 | Kotlin | [LinkingApi](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/app/src/main/java/pe/novatick/anitec/features/linking/infrastructure/LinkingApi.kt) | `recentCare()`, `medicalHistory()`, `editCare()`, `careItems()`, `addCareItem()` |
 | Kotlin | [LinkingRepositoryImpl](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/app/src/main/java/pe/novatick/anitec/features/linking/infrastructure/LinkingRepositoryImpl.kt) | `invalid()`, `id()`, `text()`, `count()`, `date()` |
 
+### Bounded Context Software Architecture Component Level Diagram
+
+![Vista de componentes Linking](../../assets/images/software-architecture/AnitecLinkingDetail.png)
+
 ### Bounded Context Domain Layer Class Diagram
 
 ![Modelo de clases del dominio de Veterinary Linking](../../assets/images/software-architecture/tb2-linking-domain.svg)
@@ -226,6 +238,10 @@ Planes, suscripciones y pagos de prueba se gestionan en el backend. Los cambios 
 | Backend | [SubscriptionRepositoryImpl](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/subscriptions/infrastructure/SubscriptionRepositoryImpl.java) | `save()`, `findByAccountId()`, `findByAccountIdForUpdate()`, `existsByAccountId()`, `findDueAccountIds()` |
 | Backend | [PlanRepositoryImpl](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/subscriptions/infrastructure/PlanRepositoryImpl.java) | `findById()`, `findByProfile()`, `findFreeByProfile()` |
 | Backend | [PaymentRepositoryImpl](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/subscriptions/infrastructure/PaymentRepositoryImpl.java) | `save()`, `findByGatewayRef()`, `findPendingBySubscriptionId()` |
+
+### Bounded Context Software Architecture Component Level Diagram
+
+![Vista de componentes Subscriptions](../../assets/images/software-architecture/AnitecSubscriptionsDetail.png)
 
 ### Bounded Context Domain Layer Class Diagram
 
@@ -291,6 +307,10 @@ El backend verifica la cuenta, emite y rota credenciales de sesión y consulta s
 | Kotlin | [KeystoreSessionStore](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/app/src/main/java/pe/novatick/anitec/core/session/KeystoreSessionStore.kt) | `keys()`, `existing()`, `alias()`, `unpack()`, `create()` |
 | Kotlin | [AuthorizedRequests](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/blob/v1.0.3/app/src/main/java/pe/novatick/anitec/core/network/AuthorizedRequests.kt) | Contrato o modelo: `AuthorizedRequests` |
 
+### Bounded Context Software Architecture Component Level Diagram
+
+![Vista de componentes Identity](../../assets/images/software-architecture/AnitecIdentityDetail.png)
+
 ### Bounded Context Domain Layer Class Diagram
 
 ![Modelo de clases del dominio de Identity and Access](../../assets/images/software-architecture/tb2-identity-domain.svg)
@@ -336,6 +356,10 @@ El módulo backend conserva notificaciones internas y reacciona a eventos. Un co
 | Producto | Elemento del release | Atributos, operaciones o responsabilidad |
 | --- | --- | --- |
 | Backend | [NotificationRepositoryImpl](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/blob/v1.0.1/src/main/java/com/anitec/backend/notification/infrastructure/NotificationRepositoryImpl.java) | `save()`, `findById()`, `findByUserIdOrderByReadAscCreatedAtDesc()`, `countByUserId()` |
+
+### Bounded Context Software Architecture Component Level Diagram
+
+![Vista de componentes Notification](../../assets/images/software-architecture/AnitecNotificationDetail.png)
 
 ### Bounded Context Domain Layer Class Diagram
 
