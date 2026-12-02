@@ -109,7 +109,7 @@ _Evidencia de entrevista: Jose Cirineo._
 - **Distrito de residencia:** Localidad de Quiparacra - Pasco.
 - **Fecha de la entrevista:** 6 de octubre de 2026.
 - **Entrevistador:** Mauricio Montes.
-- **Enlace de la entrevista:** [Ver grabación aquí][grabacion-yonel-leon].
+- **Enlace de la entrevista:** [Ver grabación aquí][grabacion-jose-cirineo].
 - **Duración:** 08:19.
 - **Timing:** 00:00 – 08:19.
 
@@ -150,40 +150,24 @@ Respecto al seguimiento, la entrevistada indica que verifica la evolución de lo
 
 ### 2.2.3 Análisis de entrevistas
 
-Se analizaron dos entrevistas, una por segmento objetivo. Las frecuencias y porcentajes corresponden únicamente a los participantes entrevistados (**n = 1 por segmento**) y permiten identificar características iniciales para los arquetipos de ANITEC.
+Se analizaron tres fichas del apartado 2.2.2: dos de ganaderos y una de veterinaria. Los conteos reflejan menciones expresas en esas fichas. La muestra es cualitativa y no permite estimar prevalencia en el mercado.
 
 #### Segmento 1: Pequeños y medianos ganaderos
 
-**Cuadro 1. Características identificadas en la entrevista a Yonel León**
-
-| Tipo      | Característica                       | Sustento de la entrevista                                                | Frecuencia | Porcentaje |
-| --------- | ------------------------------------ | ------------------------------------------------------------------------ | ---------- | ---------- |
-| Objetiva  | Manejo familiar de ganado            | Administra aproximadamente 40 vacunos.                                   | 1/1        | 100 %      |
-| Objetiva  | Registros manuales                   | Utiliza un cuadernillo para nacimientos, destete y controles sanitarios. | 1/1        | 100 %      |
-| Objetiva  | Acceso limitado a internet           | Cuenta con señal telefónica, pero no con acceso utilizable a internet.   | 1/1        | 100 %      |
-| Subjetiva | Dificultad para identificar becerros | Señala confusiones al manejar entre 10 y 15 becerros.                    | 1/1        | 100 %      |
-| Subjetiva | Interés en la digitalización         | Desea utilizar un sistema digital para organizar sus registros.          | 1/1        | 100 %      |
-
-_Fuente: entrevista a Yonel León, registrada en el apartado 2.2.2._
-
-Estos resultados orientan el arquetipo hacia un ganadero que necesita identificar a sus animales y consultar su información sanitaria, incluso con conectividad limitada.
+| Hallazgo | Evidencia de las fichas | Frecuencia | Porcentaje descriptivo |
+| --- | --- | --- | --- |
+| Conectividad limitada | Yonel describe señal insuficiente para internet. José refiere señal irregular en campo. | 2/2 | 100 % |
+| Identificación individual | Yonel indica dificultades para distinguir becerros. José usa código y nombre desde el nacimiento. | 2/2 | 100 % |
+| Cuadernillo para controles | Yonel detalla su uso para nacimientos y controles. La ficha de José identifica el uso de códigos y nombres, sin precisar un soporte equivalente. | 1/2 | 50 % |
+| Coordinación telefónica y observación posterior | La ficha de José describe contacto por teléfono con el veterinario y vigilancia diaria familiar tras la atención. | 1/2 | 50 % |
 
 #### Segmento 2: Veterinarios
 
-**Cuadro 2. Características identificadas en la entrevista a Milagros Jocelyn Rojas Navarro**
+| Hallazgo | Evidencia de la ficha | Frecuencia | Porcentaje descriptivo |
+| --- | --- | --- | --- |
+| Registro manual y reconstrucción de antecedentes | La veterinaria anota síntomas y tratamientos en cuaderno y consulta al ganadero o verifica recetas. | 1/1 | 100 % |
+| Seguimiento condicionado por distancia y señal | La veterinaria realiza llamadas o nuevas visitas y solicita fotografías si hay señal. | 1/1 | 100 % |
 
-| Tipo      | Característica                    | Sustento de la entrevista                                                        | Frecuencia | Porcentaje |
-| --------- | --------------------------------- | -------------------------------------------------------------------------------- | ---------- | ---------- |
-| Objetiva  | Atención en comunidades           | Atiende ganado vacuno y caprino y organiza visitas según urgencia y distancia.   | 1/1        | 100 %      |
-| Objetiva  | Registros clínicos manuales       | Anota síntomas, diagnósticos y tratamientos en un cuaderno.                      | 1/1        | 100 %      |
-| Objetiva  | Seguimiento de pacientes          | Se comunica mediante llamadas, fotografías o nuevas visitas.                     | 1/1        | 100 %      |
-| Subjetiva | Dificultades logísticas           | Identifica las largas distancias y la falta de señal como problemas principales. | 1/1        | 100 %      |
-| Subjetiva | Interés en herramientas digitales | Desea organizar mejor sus visitas y utilizar registros sin internet.             | 1/1        | 100 %      |
-
-_Fuente: entrevista a Milagros Jocelyn Rojas Navarro, registrada en el apartado 2.2.2._
-
-El arquetipo preliminar corresponde a una veterinaria que necesita gestionar sus visitas, consultar historiales y hacer seguimiento de tratamientos cuando la conectividad es limitada.
-
-**Conclusión general:** En las dos entrevistas (**2/2, 100 %**) se identificaron registros manuales, problemas de conectividad e interés en soluciones digitales. Estos hallazgos son preliminares y deberán contrastarse con más entrevistas antes de generalizarlos a cada segmento.
+La conectividad limitada aparece en las tres fichas (3/3). Los casos sustentan la prioridad de identificar animales, consultar antecedentes y reducir la pérdida de contexto entre una atención y su seguimiento. Este análisis de descubrimiento se distingue de la validación de la aplicación descrita en 4.3.
 
 </div>

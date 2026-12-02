@@ -1,0 +1,32 @@
+@startuml
+skinparam shadowing false
+skinparam classBackgroundColor #DCEFE5
+skinparam classBorderColor #27563E
+skinparam ArrowColor #475569
+hide empty members
+class VeterinaryAppointment {
+  - id : UUID
+  - animalId : UUID
+  - ownerId : UUID
+  - veterinarianId : UUID
+  - type : Type
+  + VisitScheduled()
+  + scheduleVisit()
+  + scheduleFollowUp()
+}
+class CareRecord {
+  - id : UUID
+  - animalId : UUID
+  - ownerId : UUID
+  - veterinarianId : UUID
+  - appointmentId : UUID
+  + AttentionRegistered()
+  + InstructionsRegistered()
+  + InstructionsUpdated()
+}
+interface AppointmentRepository {
+}
+interface CareRecordRepository {
+}
+CareRecord ..> VeterinaryAppointment : appointmentId
+@enduml

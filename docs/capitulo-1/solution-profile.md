@@ -46,7 +46,7 @@ La gestión se realizará mediante información centralizada y organizada para c
 
 *¿Cuál es la magnitud del problema?*
 
-El problema puede abarcar a uno de los segmentos más relevantes del sector pecuario peruano. El INEI comunicó que el 49 % de los pequeños y medianos productores agropecuarios que criaban al menos una especie animal se dedicaba al ganado vacuno (Instituto Nacional de Estadística e Informática [INEI], 2016). Esta cifra permite observar la dimensión del segmento ganadero, pero no representa la cantidad de productores que tienen información sobre la salud de sus animales de forma incompleta o dispersa.
+El problema puede abarcar a uno de los segmentos más relevantes del sector pecuario peruano. En la nota del INEI sobre la ENA 2015, párrafo sobre crianza de animales, se reportó que el 49 % de los pequeños y medianos productores agropecuarios que criaban al menos una especie animal se dedicaba al ganado vacuno (Instituto Nacional de Estadística e Informática [INEI], 2016). Esta cifra permite observar la dimensión del segmento ganadero, pero no representa la cantidad de productores que tienen información sobre la salud de sus animales de forma incompleta o dispersa.
 
 *¿Qué parte del sector podría beneficiarse?*
 
@@ -56,9 +56,9 @@ ANITEC podría ser particularmente útil para los pequeños y medianos ganaderos
 
 A partir del análisis 5W + 2H, se recoge la necesidad de que los pequeños y medianos ganaderos registren y consulten información relacionada con la identificación y la salud de sus animales. Estos datos incluyen las vacunas, los tratamientos, los controles y las demás atenciones asociadas a la crianza. Los registros continuos permiten que el ganadero conozca los antecedentes de cada animal y realice el seguimiento de su estado sanitario. Sin embargo, cuando los datos están incompletos o dispersos entre distintos registros y medios de comunicación, resulta más complicado conocer el estado y los antecedentes de los animales.
 
-Este inconveniente se manifiesta cada vez que los ganaderos necesitan consultar una atención anterior, revisar un control pendiente o coordinar una visita con un veterinario. La ausencia de información bien ordenada puede dificultar la revisión de los tratamientos y las vacunas registradas, así como la continuidad de los cuidados indicados. La literatura también recoge que la falta de continuidad del registro puede dar lugar a información incompleta y restringir su uso dentro de la gestión ganadera (Resti et al., 2024).
+Este inconveniente se manifiesta cada vez que los ganaderos necesitan consultar una atención anterior, revisar un control pendiente o coordinar una visita con un veterinario. La ausencia de información bien ordenada puede dificultar la revisión de los tratamientos y las vacunas registradas, así como la continuidad de los cuidados indicados. Resti et al. (2024) revisan herramientas de registro en pequeñas explotaciones lecheras y describen el uso de formatos manuales y digitales para identificación y salud animal. La literatura reciente vincula la adopción de tecnologías ganaderas con las condiciones económicas, técnicas e institucionales (Akinyemi & Siegford, 2026). Rawlins et al. (2026) estudiaron el uso de una aplicación de campo con ganaderos y personal veterinario. Sus resultados ayudan a formular preguntas de evaluación y corresponden al contexto estudiado.
 
-Los veterinarios también forman parte de esta problemática, ya que necesitan conocer los antecedentes sanitarios de los animales para realizar una atención y su seguimiento posterior. El hecho de que la información esté separada hace que la coordinación entre el ganadero y el veterinario sea más complicada. Además, en el Perú, la identificación individual del ganado permite conservar antecedentes sobre vacunaciones, pruebas diagnósticas y controles de movilización, contribuyendo a la trazabilidad sanitaria de los animales (Servicio Nacional de Sanidad Agraria del Perú [SENASA], 2021).
+Los veterinarios también forman parte de esta problemática, ya que necesitan conocer los antecedentes sanitarios de los animales para realizar una atención y su seguimiento posterior. El hecho de que la información esté separada hace que la coordinación entre el ganadero y el veterinario sea más complicada. En el Perú, la identificación individual mediante un arete con código único se ha utilizado en iniciativas de rastreabilidad sanitaria (Servicio Nacional de Sanidad Agraria del Perú [SENASA], 2021).
 
 ### Objetivos y restricciones
 
@@ -70,140 +70,40 @@ Entre sus restricciones, ANITEC debe desarrollarse utilizando las tecnologías y
 
 ## 1.2.2. Lean UX Process
 
-Con el objetivo de que la propuesta de ANITEC esté orientada hacia las necesidades que lo componen, se utiliza el enfoque Lean UX. Este proceso permite partir de la necesidad identificada, establecer supuestos respecto a la propuesta de negocio y a los usuarios, generar hipótesis respecto de las funcionalidades propuestas y definir mecanismos con los que se validarían posteriormente las hipótesis generadas.
-
-El proceso toma como punto de partida las dificultades de organización y consulta de la información sanitaria del ganado, así como también la coordinación entre los pequeños y medianos ganaderos y con las veterinarias. Teniendo en cuenta lo anterior se desarrolla el Lean UX Problem Statement, los Lean UX Assumptions, los Lean UX Hypothesis Statements y, finalmente, el Lean UX Canvas.
+ANITEC aborda la dispersión de los registros sanitarios de pequeños y medianos ganaderos y veterinarios de campo. Los participantes describen dificultades para reconstruir antecedentes, coordinar la atención y consultar información con baja conectividad. La primera versión permite concentrar registros y compartirlos mediante vínculo autorizado. El alcance publicado requiere conectividad para recuperar fichas.
 
 ### 1.2.2.1. Lean UX Problem Statements
 
-El estado actual de la gestión de información sanitaria del ganado de pequeños y medianos productores está centrado en el registro de datos relacionados con la identificación, las vacunas, los tratamientos, los controles y las demás atenciones de los animales mediante diferentes registros y formas de comunicación. Cuando esta información se encuentra incompleta o dispersa, resulta más difícil mantener un historial sanitario estructurado, consultar los antecedentes cuando son necesarios y realizar el seguimiento de los cuidados de cada animal.
-
-Lo que las herramientas y formas de trabajo utilizadas actualmente no siempre permiten resolver es la necesidad de que ganaderos y veterinarios dispongan de los antecedentes sanitarios de cada animal en un mismo lugar. Esta situación dificulta la consulta de la información necesaria y la continuidad de las visitas, controles, tratamientos, vacunaciones e indicaciones veterinarias.
-
-ANITEC abordará esta brecha mediante una aplicación móvil orientada a la centralización y organización de la información sanitaria de cada animal. La solución permitirá registrar y consultar animales, gestionar la relación entre ganaderos y veterinarios, organizar visitas y controles, registrar atenciones veterinarias y mantener información sobre tratamientos, vacunas, indicaciones y cuidados pendientes. Nuestro enfoque inicial estará dirigido a pequeños y medianos ganaderos responsables del registro y cuidado de sus animales, así como a veterinarios que realizan visitas, controles y seguimiento sanitario del ganado.
-
-Sabremos que la propuesta tiene éxito cuando los ganaderos puedan mantener y consultar de forma recurrente la información sanitaria de sus animales y los veterinarios puedan acceder a los antecedentes autorizados, registrar las atenciones realizadas y utilizar la información disponible para dar continuidad al seguimiento de tratamientos, vacunas, controles y demás cuidados indicados.
+Ganaderos y veterinarios necesitan identificar al animal, consultar antecedentes y conocer qué seguimiento corresponde. Los registros en papel, llamadas y mensajes pueden quedar separados entre cuentas y lugares de trabajo. La pregunta de producto es si un registro por animal, compartido por autorización explícita, reduce ese esfuerzo y mejora la continuidad de la atención.
 
 ### 1.2.2.2. Lean UX Assumptions
 
-A partir de la problemática identificada y del alcance inicial de ANITEC, se establecieron los siguientes supuestos relacionados con el negocio, los usuarios, los resultados esperados y las funcionalidades de la solución. Estos supuestos representan creencias iniciales del equipo que deberán ser contrastadas posteriormente mediante investigación y validación con los segmentos objetivo.
-
-#### Business Assumptions
-
-1. Creemos que existe una oportunidad para ANITEC dentro del sector ganadero, debido a la necesidad de los pequeños y medianos productores de gestionar la información sanitaria de sus animales de manera más eficiente.
-
-2. Creemos que ANITEC puede diferenciarse mediante un enfoque centrado en la gestión sanitaria del ganado y en la coordinación entre ganaderos y veterinarios a través de una aplicación móvil sencilla de utilizar.
-
-3. Creemos que la viabilidad inicial de ANITEC dependerá de que ganaderos y veterinarios perciban valor en centralizar la información sobre antecedentes sanitarios, atenciones, tratamientos, vacunas y controles de los animales.
-
-4. Creemos que ANITEC puede sostenerse mediante un modelo de monetización basado en suscripciones con diferentes niveles de acceso o capacidad, siempre que los usuarios perciban suficiente valor en las funcionalidades ofrecidas.
-
-5. Creemos que Novatick cuenta con la capacidad inicial para desarrollar y validar una primera versión de ANITEC enfocada en las funcionalidades de gestión sanitaria y seguimiento veterinario.
-
-#### Business Outcome Assumptions
-
-1. Creemos que el crecimiento en la cantidad de ganaderos y veterinarios que utilizan ANITEC de manera recurrente indicará una adopción favorable de la solución.
-
-2. Creemos que un aumento en la cantidad de animales con información sanitaria registrada y actualizada indicará que los usuarios están incorporando ANITEC en la gestión sanitaria del ganado.
-
-3. Creemos que un aumento en la cantidad de vinculaciones activas entre ganaderos y veterinarios indicará que ANITEC está siendo utilizado como apoyo para la coordinación y el seguimiento de las atenciones.
-
-4. Creemos que una mayor frecuencia de registro y consulta de atenciones, tratamientos, vacunas y controles indicará un uso continuo de las funcionalidades principales de ANITEC.
-
-5. Creemos que una mayor retención de ganaderos y veterinarios a lo largo del tiempo indicará que ambos segmentos perciben valor en continuar utilizando ANITEC para la gestión y el seguimiento sanitario.
-
-#### User Assumptions
-
-1. Creemos que los principales usuarios de ANITEC serán pequeños y medianos ganaderos responsables del registro, cuidado y seguimiento sanitario de sus animales.
-
-2. Creemos que los veterinarios que atienden ganado constituirán el segundo segmento principal de usuarios de ANITEC, debido a su participación en visitas, controles, tratamientos y seguimiento sanitario.
-
-3. Creemos que los ganaderos serán los principales responsables de administrar la información de sus animales y de autorizar el acceso necesario para las atenciones veterinarias.
-
-4. Creemos que los veterinarios interactuarán con ANITEC como profesionales responsables de consultar antecedentes autorizados, registrar atenciones y establecer indicaciones relacionadas con el seguimiento sanitario.
-
-5. Creemos que ganaderos y veterinarios interactuarán con información relacionada con un mismo animal, aunque cada tipo de usuario tendrá responsabilidades y niveles de acceso diferentes dentro de la aplicación.
-
-#### User Outcome and Benefit Assumptions
-
-1. Creemos que los ganaderos desean mantener organizada la información sanitaria de sus animales para poder consultar sus antecedentes cuando sea necesario.
-
-2. Creemos que los ganaderos desean identificar con mayor facilidad los tratamientos, vacunas, controles e indicaciones que deben continuar para cada animal.
-
-3. Creemos que los veterinarios desean disponer de antecedentes sanitarios organizados para contar con información previa sobre cada animal y facilitar el seguimiento de sus atenciones.
-
-4. Creemos que los veterinarios desean conservar un registro de las atenciones e indicaciones realizadas para facilitar el seguimiento posterior de los animales atendidos.
-
-5. Creemos que ganaderos y veterinarios obtendrán valor al disponer de información sanitaria centralizada que facilite la coordinación, la consulta de antecedentes y la continuidad de los cuidados de cada animal.
-
-#### Feature Assumptions
-
-FA01. Creemos que una funcionalidad para registrar y consultar animales permitirá a los ganaderos mantener organizada la información individual y sanitaria de su ganado.
-
-FA02. Creemos que una funcionalidad para consultar los antecedentes sanitarios de cada animal permitirá a ganaderos y veterinarios acceder con mayor facilidad a información sobre atenciones, tratamientos, vacunas y controles anteriores.
-
-FA03. Creemos que una funcionalidad de vinculación entre ganaderos y veterinarios permitirá compartir de manera autorizada la información necesaria para coordinar y continuar la atención sanitaria de los animales.
-
-FA04. Creemos que una funcionalidad para gestionar visitas, controles y atenciones veterinarias permitirá organizar mejor el seguimiento sanitario y conservar un registro de las acciones realizadas.
-
-FA05. Creemos que una funcionalidad para registrar tratamientos, vacunas, indicaciones y cuidados pendientes permitirá a ganaderos y veterinarios dar continuidad a los cuidados definidos para cada animal.
+| Tipo | Supuestos del equipo |
+| --- | --- |
+| Business Assumptions | Centralizar el registro genera valor si reduce pérdidas de contexto y evita repetir datos. El vínculo revocable hace viable compartir información sanitaria. |
+| Business Outcome Assumptions | La recurrencia se observará en registros por semana, consultas de antecedentes, vínculos activos y seguimiento de atenciones. Los indicadores se interpretarán con su denominador y ventana. |
+| User Assumptions | Los ganaderos identifican a los animales con nombre o código. Los veterinarios reconstruyen antecedentes a partir de notas y del relato del ganadero. Ambos usan el teléfono cuando hay señal. |
+| User Outcome and Benefit Assumptions | El ganadero podrá consultar el último cuidado con menos pasos. El veterinario podrá recuperar antecedentes autorizados antes de atender y registrar el seguimiento. |
+| Feature Assumptions | F1: alta y actualización del animal. F2: historial sanitario por animal. F3: vínculo autorizado y revocable. F4: agenda y registro de visitas, controles y atenciones. F5: registro y consulta de tratamientos, vacunas e indicaciones. |
 
 ### 1.2.2.3. Lean UX Hypothesis Statements
 
-#### Hypothesis Statement 01
+Los umbrales son criterios propuestos para un piloto. La primera semana establece una línea base mediante observación del flujo habitual. Las semanas indicadas se cuentan desde el inicio del uso de ANITEC. El Impact Mapping organiza cambios por rol. H1 y H5 son señales tempranas del uso recurrente (BG2: 60 % con información actualizada a cuatro meses) y H2–H4 evalúan tareas que contribuyen a ese uso. El Product Backlog identifica las funciones vinculadas a cada hipótesis.
 
-Creemos que lograremos una mayor adopción y uso recurrente de ANITEC
+| Hipótesis | Resultado esperado y criterio de éxito propuesto | Medición y periodo | Trazabilidad |
+| --- | --- | --- | --- |
+| H1 · F1 | El registro por animal facilitará mantener el inventario al día. Al menos 70 % de los ganaderos con cambios en el hato registra o actualiza uno de esos cambios en dos semanas distintas. | Bitácora semanal y comprobación de fichas durante cuatro semanas. Denominador: ganaderos con cambios que registrar. | Impacto del ganadero; US01–US06. |
+| H2 · F2 | Un historial por animal facilitará recuperar antecedentes. Al menos 80 % de los participantes elegibles identifica la última atención sin ayuda en dos minutos. | Tarea equivalente en el flujo habitual y la semana 2. Registrar éxito, tiempo y ayuda por rol. | Consulta de antecedentes; US13. |
+| H3 · F3 | Un vínculo revocable facilitará la coordinación. Al menos 70 % de los pares elegibles completa el vínculo y explica quién puede ver la ficha y cómo retirar el acceso. | Observar invitación, aceptación y entrevista corta en dos semanas. | Coordinación entre roles; US14–US18. |
+| H4 · F4 | Una agenda común facilitará el seguimiento. Al menos 75 % de las citas de prueba aceptadas se consulta en ambos perfiles con fecha y estado correctos. | Comparar registros pareados durante cuatro semanas; registrar desvíos con su causa. | Organización de visitas; US07, US08, US09 y US12. |
+| H5 · F5 | Un registro clínico consolidado favorecerá la continuidad del cuidado. En al menos 70 % de las atenciones registradas con indicaciones, el ganadero identifica qué hacer y cuándo. | Revisar la atención y observar la consulta antes del siguiente contacto, durante cuatro semanas. | Seguimiento clínico; US10, US11 y US19–US21. |
 
-Si los pequeños y medianos ganaderos
-
-Obtienen una forma organizada de registrar y consultar la información individual y sanitaria de sus animales
-
-Con una funcionalidad de registro y consulta de animales.
-
-#### Hypothesis Statement 02
-
-Creemos que lograremos una mayor frecuencia de consulta de información sanitaria dentro de ANITEC
-
-Si los pequeños y medianos ganaderos y los veterinarios
-
-Obtienen acceso organizado a los antecedentes sanitarios de cada animal para revisar atenciones, tratamientos, vacunas y controles anteriores
-
-Con una funcionalidad de consulta de antecedentes sanitarios.
-
-#### Hypothesis Statement 03
-
-Creemos que lograremos una mayor cantidad de vinculaciones activas entre ganaderos y veterinarios
-
-Si los pequeños y medianos ganaderos y los veterinarios
-
-Obtienen una forma autorizada de compartir y consultar la información necesaria para continuar la atención sanitaria de los animales
-
-Con una funcionalidad de vinculación entre ganaderos y veterinarios.
-
-#### Hypothesis Statement 04
-
-Creemos que lograremos un uso más continuo de ANITEC para la coordinación y el seguimiento de las atenciones
-
-Si los pequeños y medianos ganaderos y los veterinarios
-
-Obtienen una forma organizada de gestionar visitas, controles y atenciones veterinarias
-
-Con una funcionalidad para gestionar visitas, controles y atenciones.
-
-#### Hypothesis Statement 05
-
-Creemos que lograremos una mayor frecuencia de registro y consulta de información relacionada con el seguimiento sanitario
-
-Si los pequeños y medianos ganaderos y los veterinarios
-
-Obtienen una forma de registrar y consultar tratamientos, vacunas, indicaciones y cuidados pendientes para cada animal
-
-Con una funcionalidad para registrar tratamientos, vacunas, indicaciones y cuidados pendientes.
+Estos indicadores miden uso y comprensión. El QA técnico disponible verifica operaciones específicas. La medición de H1–H5 requiere sesiones con participantes de los segmentos objetivo.
 
 #### 1.2.2.4 Lean UX Canvas
 
-El *Lean UX Canvas* consolida los métodos y procesos de esta metodología en un solo documento para facilitar el entendimiento compartido del equipo (Gothelf & Seiden, 2021, p. 57).
+La figura conserva la iteración 1 del Lean UX Canvas V2 del proyecto, basado en Gothelf y Seiden (2021). Los supuestos y criterios de medición de esta revisión se especifican en las secciones anteriores.
 
-Para ANITEC, se emplea la versión V2 del Lean UX Canvas, organizando la problemática, los resultados esperados, los usuarios, sus beneficios, las soluciones propuestas, las hipótesis y los riesgos que deberán ser validados.
+<div class="page-break"></div>
 
-<img src="../../assets/images/leanux/leanux-canva.png" alt="Lean UX Canvas de ANITEC" width="100%">
+<img src="../../assets/images/leanux/leanux-canva.png" alt="Lean UX Canvas V2 de ANITEC, iteración 1 histórica" width="100%">

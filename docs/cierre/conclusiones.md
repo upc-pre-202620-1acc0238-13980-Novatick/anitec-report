@@ -20,4 +20,10 @@
 
 - Las pruebas con la APK, HTTP, CI y repositorios controlados cubren alcances diferentes. La validación externa con usuarios, la evaluación de conectividad en campo y el cliente Flutter requieren evidencias adicionales.
 
+## Recomendaciones
+
+- Contrastar las hipótesis H1–H5 en sesiones por segmento y registrar las tareas, métricas y severidades del Anexo E. Las fichas de descubrimiento y el QA técnico tienen otro propósito.
+- Al evaluar el uso en campo, comparar señal estable, intermitente y modo avión. Priorizar la consulta local autorizada según los resultados y las condiciones de privacidad.
+- Consolidar el acta de aceptación del Sprint 3, la evidencia de autorización de US18 en dispositivos y la trazabilidad de distribución antes del cierre definitivo.
+
 </div>

@@ -268,32 +268,34 @@ Estas integraciones se representan mediante relaciones U/D, sin asignar Customer
 
 El incremento publicado utiliza Android nativo con Kotlin y Jetpack Compose, API REST en Java 21 y Spring Boot, y PostgreSQL 18.7 en Neon. Render aloja la API académica. Flyway conserva veinte migraciones aplicadas (V1–V20). Resend entrega correos de verificación e invitación. La aplicación consume JSON por HTTPS y el servidor verifica JWT, sesión, rol, propiedad y vinculación vigente. GitHub Actions ejecuta los flujos de compilación y pruebas.
 
-El EventStorming y el Context Mapping anteriores representan el diseño del dominio. En el incremento publicado, los pagos son simulados y las indicaciones se consultan en la aplicación. Stripe, Firebase Cloud Messaging, la consulta offline y un cliente iOS permanecen como propuestas históricas. La segunda aplicación prevista utiliza Flutter y Dart para Android y compartirá el contrato REST. Su implementación y verificación quedan pendientes.
+El EventStorming y el Context Mapping anteriores representan el diseño del dominio. En el incremento publicado, los pagos son simulados y las indicaciones se consultan en la aplicación. Stripe, Firebase Cloud Messaging, la consulta offline y un cliente iOS permanecen como propuestas históricas. El módulo Notification del backend recibe eventos y persiste avisos internos. Su puerto de notificaciones no acredita entrega mediante FCM. Los contextos de identidad, ganado, vinculación, atención y suscripciones se mantienen como módulos con límites y dependencias explícitos.
 
 ### 2.5.3.1. Software Architecture Context Level Diagram
 
-![C4. Contexto implementado de ANITEC](../../assets/images/software-architecture/tf-contexto.svg)
+![C4. Contexto implementado de ANITEC](../../assets/images/software-architecture/AnitecSystemContext.png)
 
 El ganadero gestiona su inventario y sus vínculos. El veterinario consulta animales autorizados, organiza visitas y registra atención. Resend opera como proveedor externo de correo transaccional. La landing presenta el producto y conserva su canal web en GitHub Pages.
 
 ### 2.5.3.2. Software Architecture Container Level Diagrams
 
-![C4. Contenedores implementados de ANITEC](../../assets/images/software-architecture/tf-contenedores.svg)
+![C4. Contenedores implementados de ANITEC](../../assets/images/software-architecture/AnitecContainers.png)
 
 Android conserva los datos de sesión por separado y usa Retrofit y OkHttp para solicitudes HTTPS. La API aplica las reglas de negocio y persiste el estado mediante Spring Data JPA y PostgreSQL. La consulta sin conexión de fichas no tiene almacenamiento local implementado. Swagger UI y OpenAPI describen la API desplegada.
 
 ### 2.5.3.3. Software Architecture Deployment Diagrams
 
-![C4. Despliegue académico implementado de ANITEC](../../assets/images/software-architecture/tf-despliegue.svg)
+![C4. Despliegue académico implementado de ANITEC](../../assets/images/software-architecture/AnitecDeployment.png)
 
 La APK firmada se ejecuta en un dispositivo Android. El identificador histórico `anitec-staging` corresponde al backend académico actualmente desplegado en Render. La base de este incremento está en Neon. Las capturas de PostgreSQL en Render del Sprint 2 corresponden al avance histórico. [API v1](https://anitec-staging.onrender.com/api/v1/) · [Swagger](https://anitec-staging.onrender.com/api-docs/) · [OpenAPI publicado](https://anitec-staging.onrender.com/v3/api-docs).
 
 ### 2.5.3.4. Software Architecture Component Diagrams
 
-![C4. Componentes implementados de Android y API](../../assets/images/software-architecture/tf-componentes.svg)
+![C4. Componentes implementados de Android y API](../../assets/images/software-architecture/AnitecAndroidComponents.png)
+
+![C4. Componentes de la API](../../assets/images/software-architecture/AnitecApiComponents.png)
 
 Las pantallas Compose llaman a ViewModels y repositorios. El servidor organiza responsabilidad funcional por contexto y separa interfaces, aplicación, dominio e infraestructura. En operaciones veterinarias, el permiso se comprueba en el backend. Las referencias del diseño táctico amplían el modelo y pueden incluir componentes propuestos.
 
-Las fuentes editables TF se conservan en `docs/architecture/` como PlantUML. Los modelos Structurizr de AV2 permanecen disponibles como antecedentes conceptuales.
+Las vistas y sus leyendas se exportaron con Structurizr desde `docs/architecture/tb2-workspace.dsl`, con la paleta original del proyecto. Los modelos Structurizr de AV2 documentan el diseño histórico.
 
 </div>

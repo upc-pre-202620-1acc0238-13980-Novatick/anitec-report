@@ -228,13 +228,13 @@ El repositorio Android utiliza `alpha` como variante de evaluación. Su URL base
 
 Para ejecutar la evaluación se abre el proyecto en Android Studio, se utiliza JDK 21, se instala la plataforma API 37 y se espera la sincronización del Gradle Wrapper 9.6.0. Después se selecciona `alpha`, un dispositivo API 24 o superior y la opción Run. La configuración revisada utiliza AGP 9.4.1 y Kotlin 2.2.10.
 
-La clave staging se proporciona por un canal privado y se introduce en el formulario de acceso. Permanece en memoria y se envía únicamente al origen HTTPS autorizado mediante la cabecera `X-ANITEC-Staging-Key`. No sustituye la autenticación de la cuenta: después se requiere registro, verificación por correo e inicio de sesión. La clave, los códigos de verificación y los tokens no se incluyen en el informe ni en los repositorios.
+Durante el AV2 se utilizó una barrera adicional de staging. El perfil académico actual se documenta en §4.2.3.8.
 
 Las operaciones de negocio requieren una sesión y los permisos del perfil. El ganadero autoriza la vinculación y el veterinario consulta únicamente la información habilitada por ese vínculo. El cierre de sesión utiliza el servicio de autenticación y el almacenamiento privado de la aplicación.
 
 ##### Despliegue y contrato para el TF
 
-El backend académico v1.0.1 se aloja en Render con PostgreSQL 18.7 en Neon, veinte migraciones Flyway y correo transaccional de Resend. Se mantiene la URL histórica [API v1](https://anitec-staging.onrender.com/api/v1/). [Swagger UI](https://anitec-staging.onrender.com/api-docs/) y el [contrato OpenAPI](https://anitec-staging.onrender.com/v3/api-docs) describen endpoints y seguridad Bearer. La aplicación Kotlin en Android se distribuye por APK firmada. GitHub Actions compila y verifica Backend y Android por separado. Flutter consume el mismo contrato como cliente proyectado, con implementación y evidencia pendientes.
+El backend académico v1.0.1 se aloja en Render con PostgreSQL 18.7 en Neon, veinte migraciones Flyway y correo transaccional de Resend. Se mantiene la URL histórica [API v1](https://anitec-staging.onrender.com/api/v1/). [Swagger UI](https://anitec-staging.onrender.com/api-docs/) y el [contrato OpenAPI](https://anitec-staging.onrender.com/v3/api-docs) describen endpoints y seguridad Bearer. La aplicación Kotlin en Android se distribuye por APK firmada. GitHub Actions compila y verifica Backend y Android por separado.
 
 ##### Comprobaciones del incremento
 
@@ -247,3 +247,6 @@ El backend académico v1.0.1 se aloja en Render con PostgreSQL 18.7 en Neon, vei
 Estas comprobaciones se realizaron mediante solicitudes a la API. El Sprint 2 presenta por separado las capturas de Android de ganadero y veterinario, con los recorridos que muestra cada figura. El README móvil documenta la configuración de compilación.
 
 Los enlaces del código, del servicio de evaluación y del contrato OpenAPI se reúnen en los anexos. Las capturas de solicitudes y respuestas de ejemplo se presentan en la documentación de servicios del Sprint 2.
+
+
+##### Cliente Flutter

@@ -1,0 +1,42 @@
+@startuml
+skinparam shadowing false
+skinparam classBackgroundColor #DCEFE5
+skinparam classBorderColor #27563E
+skinparam ArrowColor #475569
+hide empty members
+class LinkingInvitation {
+  - id : UUID
+  - farmerId : UUID
+  - vetEmail : String
+  - vetId : UUID
+  - status : Status
+  + InvitationSent()
+  + InvitationAnswered()
+  + create()
+}
+class VeterinaryLink {
+  - id : UUID
+  - invitationId : UUID
+  - farmerId : UUID
+  - vetId : UUID
+  - status : Status
+  + LinkRevoked()
+  + activate()
+  + restore()
+}
+class LinkingCapacity {
+  - vetId : UUID
+  - allowedRanchers : int
+  - activeLinks : int
+  - lastPlanRevision : long
+  - version : long
+  + LinkingLimitUpdated()
+  + create()
+  + restore()
+}
+interface InvitationRepository {
+}
+interface VeterinaryLinkRepository {
+}
+VeterinaryLink ..> LinkingInvitation : invitationId
+@enduml

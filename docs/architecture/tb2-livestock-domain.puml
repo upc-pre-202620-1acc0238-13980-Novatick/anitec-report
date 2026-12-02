@@ -1,0 +1,63 @@
+@startuml
+skinparam shadowing false
+skinparam classBackgroundColor #DCEFE5
+skinparam classBorderColor #27563E
+skinparam ArrowColor #475569
+hide empty members
+class Animal {
+  - id : UUID
+  - version : Long
+  - farmId : UUID
+  - ownerId : UUID
+  - speciesId : UUID
+  + AnimalRegistered()
+  + AnimalDeactivated()
+  + ObservationRegistered()
+}
+class AnimalCode {
+  - value : String
+  + of()
+}
+class Farm {
+  - id : UUID
+  - ownerId : UUID
+  - name : String
+  - location : String
+  - createdAt : Instant
+  + create()
+  + restore()
+  + belongsTo()
+}
+class Species {
+  - id : UUID
+  - name : String
+  - description : String
+  - photoUrl : String
+  - createdAt : Instant
+  + restore()
+}
+class InventoryCapacity {
+  - ownerId : UUID
+  - allowedAnimals : int
+  - activeAnimals : int
+  - lastPlanRevision : long
+  - version : long
+  + InventoryLimitUpdated()
+  + create()
+  + restore()
+}
+class AnimalObservation {
+  - id : UUID
+  - authorId : UUID
+  - text : String
+  - createdAt : Instant
+  + create()
+  + restore()
+}
+interface AnimalRepository {
+}
+Animal ..> AnimalCode
+Animal ..> AnimalObservation
+Animal ..> Farm : farmId
+Animal ..> Species : speciesId
+@enduml

@@ -75,8 +75,37 @@ Estos registros servirán para la evaluación posterior de la experiencia de uso
 
 #### 4.3.2. Registro de Entrevistas
 
-Pendiente de consolidar con el equipo. Para cada sesión, documentar perfil, fecha, versión, tareas, resultados observados y fuente autorizada.
+| Sesión | Segmento | Participante autorizado y contexto | Fecha, versión y duración | Tareas y resultado | Evidencia |
+| --- | --- | --- | --- | --- | --- |
 
 #### 4.3.3. Evaluaciones según heurísticas
 
-Pendiente de incorporar hallazgos identificados durante la evaluación con usuarios y su prioridad. El QA técnico de 4.2.3 se registra por separado.
+##### UX Heuristics & Principles Evaluation
+
+| Campo | Identificación |
+| --- | --- |
+| Carrera | Ingeniería de Software |
+| Curso y NRC | 1ACC0238 · Aplicaciones para Dispositivos Móviles · 13980 |
+| Docente | Mayta Guillermo, Jorge Luis |
+| Auditor | NOVATICK |
+| Clientes | |
+| Site o app a evaluar | Landing Page y aplicaciones móviles ANITEC |
+| Tareas a evaluar | Navegar por la landing, gestionar animales, consultar antecedentes, vincular perfiles y registrar o consultar atención. |
+| Fuera de alcance | Pagos reales, consulta offline y notificaciones push. |
+
+| Nivel | Severidad según el Anexo E |
+| --- | --- |
+| 1 | Problema superficial. Se supera fácilmente y ocurre con poca frecuencia. |
+| 2 | Problema menor. Puede repetirse o requerir más esfuerzo. Prioridad baja. |
+| 3 | Problema mayor. Los usuarios no suelen superarlo o sucede con frecuencia. Prioridad alta. |
+| 4 | Problema muy grave. Impide continuar. Debe corregirse antes del lanzamiento. |
+
+##### Tabla resumen
+
+| N.º | Problema | Severidad | Heurística o principio |
+| --- | --- | --- | --- |
+
+##### Descripción de problemas
+
+| Sesión y tarea | Problema y evidencia | Severidad | Usabilidad, diseño inclusivo o arquitectura de información | Recomendación |
+| --- | --- | --- | --- | --- |

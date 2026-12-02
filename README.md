@@ -9,7 +9,7 @@
 <p class="cover-main"><strong>Aplicaciones para Dispositivos Móviles</strong></p>
 
 <p class="cover-label"><strong>NRC</strong></p>
-<p class="cover-main"><strong>Pendiente de confirmación académica</strong></p>
+<p class="cover-main"><strong>13980</strong></p>
 
 <p class="cover-label"><strong>Docente</strong></p>
 <p class="cover-main"><strong>Mayta Guillermo, Jorge Luis</strong></p>
@@ -55,8 +55,8 @@
   </tbody>
 </table>
 
-<p class="cover-period"><strong>Período 2026-02</strong></p>
-<p class="cover-period"><strong>Preliminar del 2 de diciembre de 2026</strong></p>
+<p class="cover-period"><strong>Período académico 202620</strong></p>
+<p class="cover-period"><strong>Diciembre de 2026</strong></p>
 
 </div>
 
@@ -70,9 +70,8 @@
 | 0.4     | 07/10/2026 | Equipo NOVATICK | Incorporación del diseño UI/UX, documentación del Sprint 1, evidencias de la landing page y pruebas locales del backend. Actualización del Student Outcome para TB1.          |
 | 0.5     | 13/11/2026 | Equipo NOVATICK | Documentación del Sprint 2 para AV2, actualización de configuración, aporte individual al Student Outcome, conclusiones y anexos.                                             |
 | 0.6     | 13/11/2026 | Equipo NOVATICK | Incorporación de evidencias del despliegue de ANITEC en Render, actualización del Sprint 2, Project Report Collaboration Insights, Student Outcome 7 y documentación Android. |
-| 0.7 preliminar | 02/12/2026 | Equipo NOVATICK | Consolidación de CI, trazabilidad del Sprint 2, arquitectura del incremento y evidencias Android. |
-
-La portada del AV2 y el nombre del archivo entregado indican NRC distintos. La fecha de la portada de este documento identifica la revisión preliminar. La identificación académica definitiva se completará con la ficha del curso.
+| 0.7 | 02/12/2026 | Equipo NOVATICK | Consolidación de CI, trazabilidad del Sprint 2, arquitectura del incremento y evidencias Android. |
+| 0.8 | 02/12/2026 | Equipo NOVATICK | Adecuación del informe para TB2 Release Review y documentación del Sprint 3. |
 
 Organización en GitHub: [NOVATICK](https://github.com/upc-pre-202620-1acc0238-13980-Novatick)
 
@@ -113,6 +112,10 @@ La tabla de responsabilidades detalla la distribución del trabajo. Para el TF s
 | Lozano Leon, Richard Enrique            | Actualización del informe, registro de versiones, documentación de las evidencias del Sprint 2 y preparación del documento para su generación en PDF.           |
 | Mauricio Silva, Ghiou Justinn           | Revisión del flujo de programación de visitas, agenda veterinaria, navegación móvil y correspondencia con los diseños de Figma.                                 |
 | Montes Zamora, Edgar Alexander Mauricio | Revisión de la disponibilidad del backend en Render, registros de despliegue, PostgreSQL y evidencias técnicas del entorno de staging.                          |
+
+### TB2
+
+El Sprint 3 consolida evidencia clínica, QA y entrega de Backend y Android. La distribución de revisión del release se presenta en §4.2.3.2 y las contribuciones acreditadas en §4.2.3.9.
 
 Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una rama principal main, una rama de integración develop y ramas de trabajo para funcionalidades, correcciones y documentación. Los cambios se integran mediante Pull Requests.
 
@@ -192,12 +195,22 @@ Para el control de versiones se utilizan Git y GitHub. El equipo mantiene una ra
       - [4.2.2.7. Services Documentation Evidence for Sprint Review](docs/capitulo-4/sprint-2.md#4227-services-documentation-evidence-for-sprint-review)
       - [4.2.2.8. Software Deployment Evidence for Sprint Review](docs/capitulo-4/sprint-2.md#4228-software-deployment-evidence-for-sprint-review)
       - [4.2.2.9. Team Collaboration Insights during Sprint](docs/capitulo-4/sprint-2.md#4229-team-collaboration-insights-during-sprint)
-  - [4.2.3. Incremento técnico posterior a AV2](docs/capitulo-4/incremento-tf.md)
+  - [4.2.3. Sprint 3](docs/capitulo-4/incremento-tf.md)
+    - [4.2.3.1. Sprint Planning 3](docs/capitulo-4/incremento-tf.md#4231-sprint-planning-3)
+    - [4.2.3.2. Aspect Leaders and Collaborators](docs/capitulo-4/incremento-tf.md#4232-aspect-leaders-and-collaborators)
+    - [4.2.3.3. Sprint Backlog 3](docs/capitulo-4/incremento-tf.md#4233-sprint-backlog-3)
+    - [4.2.3.4. Development Evidence](docs/capitulo-4/incremento-tf.md#4234-development-evidence-for-sprint-review)
+    - [4.2.3.5. Testing Suite Evidence](docs/capitulo-4/incremento-tf.md#4235-testing-suite-evidence-for-sprint-review)
+    - [4.2.3.6. Execution Evidence](docs/capitulo-4/incremento-tf.md#4236-execution-evidence-for-sprint-review)
+    - [4.2.3.7. Services Documentation Evidence](docs/capitulo-4/incremento-tf.md#4237-services-documentation-evidence-for-sprint-review)
+    - [4.2.3.8. Software Deployment Evidence](docs/capitulo-4/incremento-tf.md#4238-software-deployment-evidence-for-sprint-review)
+    - [4.2.3.9. Team Collaboration Insights](docs/capitulo-4/incremento-tf.md#4239-team-collaboration-insights-during-sprint)
   - [4.3. Validation Interviews](docs/capitulo-4/validation-interviews.md)
     - [4.3.1. Diseño de Entrevistas](docs/capitulo-4/validation-interviews.md#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](docs/capitulo-4/validation-interviews.md#432-registro-de-entrevistas)
     - [4.3.3. Evaluaciones según heurísticas](docs/capitulo-4/validation-interviews.md#433-evaluaciones-según-heurísticas)
 
 - [Conclusiones](docs/cierre/conclusiones.md)
+- [Glosario](docs/cierre/glosario.md)
 - [Bibliografía](docs/cierre/bibliografia.md)
 - [Anexos](docs/anexos/README.md)

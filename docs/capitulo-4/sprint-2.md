@@ -132,7 +132,7 @@ Pruebas Android: [src/test](https://github.com/upc-pre-202620-1acc0238-13980-Nov
 | anitec-mobile-app-kotlin | main    | [53777cb](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/commit/53777cb) | test(linking): cover contracts, account isolation and bilingual Compose flows | —                   | 11/11/2026   |
 | anitec-platform          | develop | [bcc31f9](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/commit/bcc31f9)          | test(mvp): validate integrated backend acceptance flows                       | —                   | 06/11/2026   |
 
-El inventario identifica el código de pruebas versionado. Los conteos de ejecución verificables para las versiones del TF están en 4.2.3.1. Los casos HTTP y las capturas AV2 de la sección siguiente se registran por separado.
+El inventario identifica el código de pruebas versionado. Los conteos de ejecución verificables para las versiones del TF están en 4.2.3.5. Los casos HTTP y las capturas AV2 de la sección siguiente se registran por separado.
 
 ##### 4.2.2.6. Execution Evidence for Sprint Review
 
@@ -159,7 +159,7 @@ Los casos S2-E01 a S2-E12 corresponden a solicitudes directas a la API. Las capt
 
 ###### Android Execution Evidence
 
-Fuente GAN-01 a VET-06: capturas del AV2 incorporadas al informe en los commits 03f0094 y b6a83e1. El SHA de la APK, su variante y el destino del backend no quedaron registrados en cada figura. Se cubrieron datos de identificación visibles. Los casos S2-E citados son correlaciones funcionales con la API registrada por separado.
+Fuente GAN-01 a VET-06: capturas del AV2 incorporadas al informe en los commits 03f0094 y b6a83e1. El SHA de la APK, su variante y el destino del backend no quedaron registrados en cada figura. Se conservan las capturas originales y se cubre únicamente el correo personal visible en GAN-02. Los casos S2-E citados son correlaciones funcionales con la API registrada por separado.
 
 ###### Perfil Ganadero
 
@@ -169,7 +169,7 @@ Fuente GAN-01 a VET-06: capturas del AV2 incorporadas al informe en los commits 
 
 ![GAN-02 Invitación al veterinario: Formulario para enviar una invitación al veterinario.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/invitation.png)
 
-**GAN-02.** Envío de invitación (US14, S2-E07). El formulario muestra el correo de destino y el aviso de que el vínculo queda pendiente de aceptación. La creación de la invitación se acredita en S2-E07.
+**GAN-02.** Envío de invitación (US14, S2-E07). El formulario muestra que la invitación se registró y que el vínculo queda por aceptar. S2-E07 acredita la creación por API.
 
 ![GAN-03 Veterinario vinculado: Veterinario vinculado a la cuenta del ganadero.](../../assets/images/capitulo-4/sprint-2/execution_evidence/Rancher/vinculation.png)
 
@@ -320,7 +320,7 @@ La aplicación Android se evalúa desde `main` con la variante `alpha`, conectad
 | Android                            | [main](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-mobile-app-kotlin/tree/main)                 | Código integrado y guía de ejecución de la variante alpha.             |
 | Contrato y referencia de servicios | [Documentación API](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-platform/tree/develop/docs/api) | Contrato, modelos y ejemplos documentados.                             |
 
-La URL raíz de staging devuelve un rechazo de acceso cuando se consulta sin la cabecera privada. Ese resultado no implica que el servicio esté apagado. En las operaciones protegidas, la clave staging y la sesión cumplen funciones distintas. La clave de acceso al entorno staging se adjunta en el entregable de evaluación.
+La URL raíz de staging devuelve un rechazo de acceso cuando se consulta sin la cabecera privada. Ese resultado no implica que el servicio esté apagado. En las operaciones protegidas, la clave staging y la sesión cumplen funciones distintas. El perfil académico vigente aplica la autenticación descrita en §4.2.3.8.
 
 ###### Despliegue del backend ANITEC en Render
 
