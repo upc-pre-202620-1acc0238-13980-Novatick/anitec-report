@@ -75,6 +75,10 @@
 | 0.9 | 02/12/2026 | Equipo NOVATICK | Incorporación del diseño relacional general y por Bounded Context, verificado con PostgreSQL V20, y correcciones de redacción del capítulo I. |
 | 0.10 | 02/12/2026 | Equipo NOVATICK | Consolidación de Sprint Backlogs y contribuciones TB2. Verificación del cliente Flutter inicial y del binario Kotlin v1.0.3. |
 
+## Generación del PDF
+
+El flujo **Generate ANITEC PDF** se ejecuta con cada actualización de `develop`. También se puede iniciar desde **Actions** con `workflow_dispatch`. El archivo `report-order.txt` define el orden de las secciones del PDF.
+
 ## Project Report Collaboration Insights
 
 El equipo NOVATICK organiza el informe mediante ramas de trabajo y Pull Requests hacia develop. [Organización NOVATICK](https://github.com/upc-pre-202620-1acc0238-13980-Novatick) · [Repositorio ANITEC Report](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report). Las siguientes tablas resumen las contribuciones registradas por avance.
