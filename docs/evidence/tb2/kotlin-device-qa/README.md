@@ -293,4 +293,17 @@ Se revisaron las opciones de configuración disponibles dentro de la aplicación
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Blocked.
+### KQ-16. Comparación de interfaces con el prototipo Figma
+
+**Alcance:** Consistencia visual entre el prototipo y la aplicación Kotlin.
+
+Durante las pruebas funcionales se obtuvieron capturas de las interfaces de autenticación, inventario ganadero, agenda veterinaria y atención clínica.
+
+**Resultado observado:** Se dispone de capturas de las interfaces implementadas en la aplicación móvil.
+
+**Limitación:** No se completó una comparación individual de las pantallas con sus respectivos diseños en Figma.
+
+**Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
+
+**Estado:** Not Run.
 
