@@ -208,5 +208,18 @@ Se verificó la disponibilidad del historial clínico del animal de prueba desde
 **Fecha y versión de referencia:** 02/12/2026, Kotlin v1.0.3.
 
 **Estado:** Pass.
+### KQ-11. Revocación del acceso veterinario
+
+**Historia de usuario:** US18.
+
+El caso de prueba contempla la revocación del acceso del veterinario al inventario ganadero, manteniendo activa la sesión veterinaria durante el proceso.
+
+**Resultado observado:** No se completó la validación de la revocación del acceso bajo las condiciones de sesión simultánea establecidas para este caso.
+
+**Limitación:** Se requiere comprobar el comportamiento de la aplicación después de revocar la vinculación desde el perfil ganadero, sin cerrar previamente la sesión veterinaria.
+
+**Fecha de referencia:** 02/12/2026.
+
+**Estado:** Not Run.
 
 
