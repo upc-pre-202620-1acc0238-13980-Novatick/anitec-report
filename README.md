@@ -77,7 +77,7 @@
 
 ## Generación del PDF
 
-El flujo **Generate ANITEC PDF** se ejecuta con cada actualización de `develop`. También se puede iniciar desde **Actions** con `workflow_dispatch`. El archivo `report-order.txt` define el orden de las secciones del PDF.
+El flujo **Generate ANITEC PDF** se ejecuta con cada actualización de `develop`. También se puede iniciar desde **Actions** con `workflow_dispatch`. El archivo [report-order.txt](report-order.txt) define el orden de las secciones del PDF. Los archivos de cada capítulo se encuentran en [docs](docs/) y sus imágenes y diagramas en [assets](assets/).
 
 ## Project Report Collaboration Insights
 
