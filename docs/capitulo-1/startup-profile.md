@@ -4,9 +4,9 @@
 
 Novatick es una iniciativa emprendedora conformada por cinco estudiantes de la carrera de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas. Su propósito es desarrollar soluciones digitales que faciliten la organización de información y apoyen la mejora de procesos mediante tecnologías móviles.
 
-Como proyecto inicial, Novatick propone ANITEC, una aplicación móvil de gestión ganadera y apoyo veterinario dirigida a pequeños y medianos ganaderos y a veterinarios que atienden a este sector. La propuesta busca centralizar la información de los animales y facilitar la coordinación entre quienes se encagarn de su cuidado, promoviendo así la eficiencia y el bienestar animal.
+Como proyecto inicial, Novatick propone ANITEC, una aplicación móvil de gestión ganadera y apoyo veterinario dirigida a pequeños y medianos ganaderos y a veterinarios que atienden a este sector. La propuesta busca centralizar la información de los animales y facilitar la coordinación entre quienes se encargan de su cuidado, promoviendo así la eficiencia y el bienestar animal.
 
-ANITEC contempla el registro de animales, la cosnulta de historiales sanitarios, el registro de atenciones veterinarias y el seguimiento de cuidados pendientes.
+ANITEC contempla el registro de animales, la consulta de historiales sanitarios, el registro de atenciones veterinarias y el seguimiento de cuidados pendientes.
 
 ## 1.1.2. Perfiles de integrantes del equipo
 
