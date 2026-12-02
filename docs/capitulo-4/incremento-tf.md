@@ -193,6 +193,16 @@ Se activó el modo avión y se verificó el comportamiento de la aplicación al 
 ![CQ-03. Modo avión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-03-airplane.png)
 
 
+**CQ-04. Inicio de la aplicación sin conexión**
+
+Con el modo avión activado, se cerró completamente la aplicación y se volvió a iniciar para observar el comportamiento de la sesión y la disponibilidad de información.
+
+**Figura CQ-04.** Inicio de ANITEC sin conectividad disponible.
+
+![CQ-04. Inicio sin conexión](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-04-cold-start.png)
+
+
+
 
 
 
