@@ -405,6 +405,8 @@ El módulo backend conserva notificaciones internas y reacciona a eventos. Un co
 
 La vista general reúne las 29 tablas de los seis Bounded Contexts. Las vistas de detalle muestran las 235 columnas con sus tipos PostgreSQL. Los conteos excluyen el historial técnico de Flyway.
 
+El catálogo de PostgreSQL 18.7 se reconstruyó en un entorno local con Flyway V1–V20 de Backend v1.0.1. En el esquema `public` se verificaron 29 PK, 20 FK, 16 restricciones UNIQUE, 63 CHECK, 187 columnas NOT NULL, 27 índices explícitos y ocho triggers definidos por el proyecto. Se comprobó la restauración del DDL completo y del DDL de importación, ambos sin datos. La verificación del modelo editable en Redgate identificó las 29 tablas y las 20 FK. Los SVG se construyeron desde el catálogo reconstruido para conservar los tipos PostgreSQL y las restricciones. La exportación gráfica de Redgate queda pendiente.
+
 | Marca | Significado |
 | --- | --- |
 | PK, FK, UQ | Clave primaria, clave foránea y unicidad. Los grupos entre paréntesis indican claves compuestas. |
@@ -431,7 +433,7 @@ La vista general reúne las 29 tablas de los seis Bounded Contexts. Las vistas d
 | `subscriptions_payments.plan_id` | `subscriptions_plans.id` | `SubscriptionService` toma el identificador del plan seleccionado al iniciar el pago. |
 | `notification_notifications.user_id` | `identity_accounts.id` | `NotificationService` persiste el destinatario de los eventos de aplicación. |
 
-[DDL, fuentes editables y verificación del modelo PostgreSQL V20](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/tree/3b6f7bc0216df8152cc596f7d3c0b036797ede95/docs/architecture/database-v20) · [Modelo editable de Redgate Data Modeler](https://datamodeler.redgate-platform.com/model/TPyIWn6XPNURPzk8sjvcELHmKQlDtmEF).
+[DDL, fuentes editables y verificación del modelo PostgreSQL V20](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/tree/3b6f7bc0216df8152cc596f7d3c0b036797ede95/docs/architecture/database-v20) · [Modelo editable de Redgate Data Modeler con acceso autorizado](https://datamodeler.redgate-platform.com/model/TPyIWn6XPNURPzk8sjvcELHmKQlDtmEF).
 
 ### Diagrama histórico de base de datos
 

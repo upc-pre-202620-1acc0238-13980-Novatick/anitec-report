@@ -66,6 +66,8 @@ registran sus atenciones y realizan el seguimiento de sus pacientes.
 
 ## 2.2.2. Registro de entrevistas
 
+Las fichas incluyen el contexto y los hallazgos registrados. Las grabaciones originales se conservan en SharePoint y requieren acceso institucional autorizado.
+
 **Segmento 1: Pequeños y medianos ganaderos**
 
 #### Entrevista 01

@@ -26,6 +26,7 @@ jobs:
           from pathlib import Path
           from urllib.parse import unquote
           import re
+          import unicodedata
 
           root = Path.cwd().resolve()
           order_file = root / "report-order.txt"
@@ -55,6 +56,7 @@ jobs:
               "docs/cierre/glosario.md",
               "docs/cierre/bibliografia.md",
               "docs/anexos/README.md",
+              "docs/anexos/tb2-evidencias.md",
           }
 
           # Imágenes Markdown:
@@ -140,7 +142,9 @@ jobs:
               if title_match is None:
                   raise ValueError(f"Encabezado del índice no encontrado: {target}#{fragment}")
               stem = str(Path(target).with_suffix("")).replace("/", "-")
-              anchor = f"report-{stem}-{heading_slug(title_match.group(1))}"
+              slug = heading_slug(title_match.group(1))
+              slug = unicodedata.normalize("NFKD", slug).encode("ascii", "ignore").decode()
+              anchor = f"report-{stem}-{slug}"
               toc_targets[target, fragment] = (anchor, title_match.start())
 
           for relative_file in files:
@@ -635,12 +639,40 @@ jobs:
           a {
             overflow-wrap: anywhere;
           }
+
+          .tb2-evidence-row {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            margin: 3mm 0 5mm;
+            break-inside: avoid;
+          }
+
+          .tb2-evidence-row figure {
+            min-width: 0;
+            margin: 0;
+            text-align: center;
+          }
+
+          .tb2-evidence-row img {
+            display: block;
+            width: auto;
+            margin: 0 auto 2mm;
+          }
+
+          .tb2-evidence-row figure + figure { margin-left: 5mm; }
+          .tb2-device { width: 47%; }
+          .tb2-device img { max-width: 100%; max-height: 120mm; }
+          .tb2-desktop { width: 97%; }
+          .tb2-desktop img { max-width: 100%; max-height: 105mm; }
+          .tb2-evidence-row figcaption { font-size: 9pt; }
           EOF
 
       - name: Generate HTML
         run: |
           pandoc build/ANITEC-TB2-Preliminar.md \
-            --from=gfm+raw_html \
+            --from=gfm+raw_html+ascii_identifiers \
+            --no-highlight \
             --standalone \
             --resource-path=. \
             --self-contained \
