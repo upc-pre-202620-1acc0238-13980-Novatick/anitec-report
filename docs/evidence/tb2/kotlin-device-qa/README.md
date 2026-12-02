@@ -30,3 +30,23 @@ Se evaluaron los recorridos correspondientes a los perfiles ganadero y veterinar
 Los resultados se clasifican mediante los estados `Pass`, `Fail`, `Blocked` y `Not Run`, según el cumplimiento de los criterios establecidos para cada caso de prueba.
 
 ## 4. Evidencias de ejecución
+
+### KQ-01. Autenticación y acceso por perfiles
+
+**Historias de usuario:** US25, US26 y US27.
+
+Se verificó el acceso a la aplicación móvil ANITEC desde un dispositivo físico Android, utilizando cuentas de prueba correspondientes a los perfiles ganadero y veterinario.
+
+#### Perfil ganadero
+
+![KQ-01. Acceso al perfil ganadero](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-01-farmer.png)
+
+**KQ-01A.** Perfil ganadero, 02/12/2026, versión de referencia Kotlin v1.0.3. La pantalla principal presenta las opciones de gestión del ganado, vinculaciones veterinarias y próximas visitas.
+
+#### Perfil veterinario
+
+![KQ-01. Acceso al perfil veterinario](../../../../assets/images/capitulo-4/tb2/kotlin-device-qa/KQ-01-vet.png)
+
+**KQ-01B.** Perfil veterinario, 02/12/2026, versión de referencia Kotlin v1.0.3. La pantalla principal presenta las opciones de consulta de ganaderos vinculados, agenda y atención veterinaria.
+
+**Resultado observado:** Acceso correcto a las interfaces correspondientes a ambos perfiles.
