@@ -158,6 +158,21 @@ Las tres figuras proceden del paquete QA Kotlin v1.0.3 conservado para el TF. En
 **QA-03.** Android, pantalla común (QA-007, restauración de sesión relacionada con US27). El estado de error de red controlado muestra la acción Reintentar.
 
 
+### Pruebas de conectividad Android (Kotlin)
+
+Se realizaron pruebas de conectividad sobre la aplicación móvil ANITEC para observar su comportamiento ante diferentes condiciones de red. Los escenarios contemplaron una conexión estable, interrupciones durante la interacción, ausencia de conectividad y recuperación del servicio. Las evidencias corresponden a ejecuciones manuales realizadas en un dispositivo Android con datos de prueba autorizados.
+
+**CQ-01. Conexión estable**
+
+Se verificó el acceso a la aplicación y la consulta del inventario y la ficha de un animal mediante una conexión Wi-Fi estable.
+
+**Figura CQ-01.** Consulta del inventario y ficha del animal con conexión estable.
+
+![CQ-01. Conexión estable](../../assets/images/capitulo-4/tb2/needfinding-connectivity/CQ-01-stable.png)
+
+
+
+
 ###### Cliente Flutter
 
 Los recorridos Android de la sección se realizaron con Kotlin. La versión y el entorno constan en cada caso.
