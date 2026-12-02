@@ -1,0 +1,90 @@
+digraph schema {
+  graph [bgcolor="white", pad=0.10, nodesep=0.36, ranksep=0.56, splines=polyline, fontname="DejaVu Sans"];
+  node [shape=plain, fontname="DejaVu Sans"];
+  edge [color="#50677b", fontcolor="#2c4962", labelfontcolor="#1b3e58", fontname="DejaVu Sans", labelfontname="DejaVu Sans", fontsize=10, labelfontsize=10, labeldistance=1.25];
+  graph [pack=18, packmode="array_u2", nodesep=0.23, ranksep=0.30];
+  subgraph cluster_livestock {
+  graph [label="Livestock Management  |  8 tablas", labeljust=l, fontcolor="#166b53", fontsize=16, color="#166b53", style=rounded, margin=13, sortv=0];
+  livestock_animal_codes [label=<<TABLE BORDER="1" COLOR="#166b53" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#166b53" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>livestock_animal_codes</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK/FK owner_id · PK code · FK animal_id</FONT></TD></TR></TABLE>>];
+  livestock_animals [label=<<TABLE BORDER="1" COLOR="#166b53" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#166b53" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>livestock_animals</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK farm_id · FK species_id</FONT></TD></TR></TABLE>>];
+  livestock_code_changes [label=<<TABLE BORDER="1" COLOR="#166b53" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#166b53" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>livestock_code_changes</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK animal_id</FONT></TD></TR></TABLE>>];
+  livestock_code_counters [label=<<TABLE BORDER="1" COLOR="#166b53" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#166b53" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>livestock_code_counters</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK owner_id</FONT></TD></TR></TABLE>>];
+  livestock_farms [label=<<TABLE BORDER="1" COLOR="#166b53" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#166b53" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>livestock_farms</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id</FONT></TD></TR></TABLE>>];
+  livestock_inventory_capacity [label=<<TABLE BORDER="1" COLOR="#166b53" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#166b53" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>livestock_inventory_capacity</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK owner_id</FONT></TD></TR></TABLE>>];
+  livestock_observations [label=<<TABLE BORDER="1" COLOR="#166b53" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#166b53" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>livestock_observations</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK animal_id</FONT></TD></TR></TABLE>>];
+  livestock_species [label=<<TABLE BORDER="1" COLOR="#166b53" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#166b53" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>livestock_species</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id</FONT></TD></TR></TABLE>>];
+  livestock_animals -> livestock_animal_codes [dir=forward, arrowhead=vee, arrowsize=0.5];
+  livestock_farms -> livestock_animals [dir=forward, arrowhead=vee, arrowsize=0.5];
+  livestock_species -> livestock_animals [dir=forward, arrowhead=vee, arrowsize=0.5];
+  livestock_animals -> livestock_code_changes [dir=forward, arrowhead=vee, arrowsize=0.5];
+  livestock_animals -> livestock_observations [dir=forward, arrowhead=vee, arrowsize=0.5];
+  { rank=same; livestock_farms; livestock_species; livestock_code_counters; }
+  livestock_farms -> livestock_species -> livestock_code_counters [style=invis, weight=100];
+  { rank=same; livestock_animals; livestock_inventory_capacity; }
+  livestock_animals -> livestock_inventory_capacity [style=invis, weight=100];
+  { rank=same; livestock_animal_codes; livestock_code_changes; livestock_observations; }
+  livestock_animal_codes -> livestock_code_changes -> livestock_observations [style=invis, weight=100];
+  }
+  subgraph cluster_care {
+  graph [label="Veterinary Care  |  7 tablas", labeljust=l, fontcolor="#185989", fontsize=16, color="#185989", style=rounded, margin=13, sortv=1];
+  care_appointments [label=<<TABLE BORDER="1" COLOR="#185989" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#185989" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>care_appointments</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id</FONT></TD></TR></TABLE>>];
+  care_instruction_versions [label=<<TABLE BORDER="1" COLOR="#185989" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#185989" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>care_instruction_versions</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK care_record_id</FONT></TD></TR></TABLE>>];
+  care_items [label=<<TABLE BORDER="1" COLOR="#185989" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#185989" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>care_items</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK care_record_id</FONT></TD></TR></TABLE>>];
+  care_record_edit_history [label=<<TABLE BORDER="1" COLOR="#185989" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#185989" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>care_record_edit_history</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK/FK care_record_id · PK version</FONT></TD></TR></TABLE>>];
+  care_records [label=<<TABLE BORDER="1" COLOR="#185989" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#185989" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>care_records</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK appointment_id</FONT></TD></TR></TABLE>>];
+  care_treatments [label=<<TABLE BORDER="1" COLOR="#185989" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#185989" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>care_treatments</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK care_record_id</FONT></TD></TR></TABLE>>];
+  care_vaccinations [label=<<TABLE BORDER="1" COLOR="#185989" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#185989" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>care_vaccinations</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK care_record_id</FONT></TD></TR></TABLE>>];
+  care_records -> care_instruction_versions [dir=forward, arrowhead=vee, arrowsize=0.5];
+  care_records -> care_items [dir=forward, arrowhead=vee, arrowsize=0.5];
+  care_records -> care_record_edit_history [dir=forward, arrowhead=vee, arrowsize=0.5];
+  care_appointments -> care_records [dir=forward, arrowhead=vee, arrowsize=0.5];
+  care_records -> care_treatments [dir=forward, arrowhead=vee, arrowsize=0.5];
+  care_records -> care_vaccinations [dir=forward, arrowhead=vee, arrowsize=0.5];
+  { rank=same; care_appointments; care_records; }
+  care_appointments -> care_records [style=invis, weight=100];
+  { rank=same; care_instruction_versions; care_items; care_record_edit_history; }
+  care_instruction_versions -> care_items -> care_record_edit_history [style=invis, weight=100];
+  { rank=same; care_treatments; care_vaccinations; }
+  care_treatments -> care_vaccinations [style=invis, weight=100];
+  care_items -> care_treatments [style=invis];
+  }
+  subgraph cluster_linking {
+  graph [label="Veterinary Linking  |  3 tablas", labeljust=l, fontcolor="#745291", fontsize=16, color="#745291", style=rounded, margin=13, sortv=2];
+  linking_capacity [label=<<TABLE BORDER="1" COLOR="#745291" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#745291" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>linking_capacity</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK vet_id</FONT></TD></TR></TABLE>>];
+  linking_invitations [label=<<TABLE BORDER="1" COLOR="#745291" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#745291" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>linking_invitations</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id</FONT></TD></TR></TABLE>>];
+  linking_links [label=<<TABLE BORDER="1" COLOR="#745291" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#745291" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>linking_links</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK invitation_id</FONT></TD></TR></TABLE>>];
+  linking_invitations -> linking_links [dir=forward, arrowhead=vee, arrowsize=0.5];
+  }
+  subgraph cluster_subscriptions {
+  graph [label="Subscriptions  |  3 tablas", labeljust=l, fontcolor="#85491d", fontsize=16, color="#85491d", style=rounded, margin=13, sortv=3];
+  subscriptions_payments [label=<<TABLE BORDER="1" COLOR="#85491d" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#85491d" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>subscriptions_payments</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK subscription_id</FONT></TD></TR></TABLE>>];
+  subscriptions_plans [label=<<TABLE BORDER="1" COLOR="#85491d" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#85491d" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>subscriptions_plans</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id</FONT></TD></TR></TABLE>>];
+  subscriptions_subscriptions [label=<<TABLE BORDER="1" COLOR="#85491d" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#85491d" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>subscriptions_subscriptions</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK plan_id</FONT></TD></TR></TABLE>>];
+  subscriptions_subscriptions -> subscriptions_payments [dir=forward, arrowhead=vee, arrowsize=0.5];
+  subscriptions_plans -> subscriptions_subscriptions [dir=forward, arrowhead=vee, arrowsize=0.5];
+  }
+  subgraph cluster_identity {
+  graph [label="Identity and Access  |  7 tablas", labeljust=l, fontcolor="#364872", fontsize=16, color="#364872", style=rounded, margin=13, sortv=4];
+  identity_accounts [label=<<TABLE BORDER="1" COLOR="#364872" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#364872" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>identity_accounts</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id</FONT></TD></TR></TABLE>>];
+  identity_email_delivery_gate [label=<<TABLE BORDER="1" COLOR="#364872" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#364872" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>identity_email_delivery_gate</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id</FONT></TD></TR></TABLE>>];
+  identity_email_outbox [label=<<TABLE BORDER="1" COLOR="#364872" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#364872" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>identity_email_outbox</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK account_id</FONT></TD></TR></TABLE>>];
+  identity_password_recovery [label=<<TABLE BORDER="1" COLOR="#364872" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#364872" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>identity_password_recovery</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK/FK account_id</FONT></TD></TR></TABLE>>];
+  identity_refresh_tokens [label=<<TABLE BORDER="1" COLOR="#364872" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#364872" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>identity_refresh_tokens</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK account_id</FONT></TD></TR></TABLE>>];
+  identity_session_tokens [label=<<TABLE BORDER="1" COLOR="#364872" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#364872" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>identity_session_tokens</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK token_digest · FK session_id · FK successor_digest</FONT></TD></TR></TABLE>>];
+  identity_sessions [label=<<TABLE BORDER="1" COLOR="#364872" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#364872" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>identity_sessions</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id · FK account_id</FONT></TD></TR></TABLE>>];
+  identity_accounts -> identity_email_outbox [dir=forward, arrowhead=vee, arrowsize=0.5];
+  identity_accounts -> identity_password_recovery [dir=forward, arrowhead=vee, arrowsize=0.5];
+  identity_accounts -> identity_refresh_tokens [dir=forward, arrowhead=vee, arrowsize=0.5];
+  identity_sessions -> identity_session_tokens [dir=forward, arrowhead=vee, arrowsize=0.5];
+  identity_session_tokens -> identity_session_tokens [dir=forward, arrowhead=vee, arrowsize=0.5];
+  identity_accounts -> identity_sessions [dir=forward, arrowhead=vee, arrowsize=0.5];
+  { rank=same; identity_email_delivery_gate; identity_accounts; identity_email_outbox; }
+  identity_email_delivery_gate -> identity_accounts -> identity_email_outbox [style=invis, weight=100];
+  { rank=same; identity_sessions; identity_password_recovery; identity_refresh_tokens; }
+  identity_sessions -> identity_password_recovery -> identity_refresh_tokens [style=invis, weight=100];
+  }
+  subgraph cluster_notification {
+  graph [label="Notification  |  1 tabla", labeljust=l, fontcolor="#006772", fontsize=16, color="#006772", style=rounded, margin=13, sortv=5];
+  notification_notifications [label=<<TABLE BORDER="1" COLOR="#006772" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD BGCOLOR="#006772" COLSPAN="3" ALIGN="LEFT"><FONT COLOR="white" POINT-SIZE="11"><B>notification_notifications</B></FONT></TD></TR><TR><TD ALIGN="LEFT" COLSPAN="3"><FONT COLOR="#26374a" POINT-SIZE="10">PK id</FONT></TD></TR></TABLE>>];
+  }
+}

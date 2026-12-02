@@ -377,6 +377,63 @@ jobs:
             color: #334155;
           }
 
+          @page database {
+            size: A3 landscape;
+            margin: 14mm 16mm;
+          }
+
+          .database-sheet {
+            page: database;
+            break-inside: avoid;
+          }
+
+          @page database-medium {
+            size: A4 landscape;
+            margin: 12mm 16mm;
+          }
+
+          .database-medium {
+            page: database-medium;
+          }
+
+          figure.database-medium,
+          figure.database-sheet {
+            break-after: page;
+          }
+
+          figure.database-medium,
+          figure.database-figure,
+          figure.database-sheet {
+            margin: 0;
+            break-inside: avoid;
+          }
+
+          .database-medium img,
+          .database-figure img,
+          .database-sheet img {
+            display: block;
+            width: auto;
+            height: auto;
+            max-width: 100%;
+            margin: 0 auto 3mm;
+          }
+
+          .database-sheet img {
+            max-height: 245mm;
+          }
+
+          .database-medium img {
+            max-height: 170mm;
+          }
+
+          .database-medium figcaption,
+          .database-figure figcaption,
+          .database-sheet figcaption {
+            text-align: center;
+            font-size: 10pt;
+            color: #334155;
+          }
+
           /* Evita que un título quede solo al final de una página */
           h1,
           h2,

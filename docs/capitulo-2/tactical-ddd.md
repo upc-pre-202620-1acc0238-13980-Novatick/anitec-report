@@ -79,6 +79,11 @@ El contexto administra fincas, especies, inventario y observaciones. La API limi
 | `livestock_observations` | `id uuid`, `animal_id uuid`, `author_id uuid`, `text text`, `created_at timestamp with time zone` | `PK (id)`; `FK (animal_id) → livestock_animals(id)`; CHECK: `livestock_observations_text_check` |
 | `livestock_species` | `id uuid`, `name character varying(100)`, `description text`, `photo_url text`, `created_at timestamp with time zone` | `UNIQUE (name)`; `PK (id)` |
 
+<figure class="database-sheet">
+  <img src="../../assets/images/database/v20/v20-livestock.svg" alt="Diagrama PostgreSQL V20 de Livestock Management" />
+  <figcaption><strong>Livestock Management · PostgreSQL V20.</strong> 8 tablas y 5 FK. La reserva de códigos conserva la FK compuesta y diferida hacia el animal.</figcaption>
+</figure>
+
 ## 2.6.2. Veterinary Care Bounded Context
 
 La agenda y la atención se gobiernan por vínculo, rol y asignación. Un control puede originarse en una atención. La agenda asocia una atención propia de la cita y el registro clínico conserva versiones de edición.
@@ -147,6 +152,11 @@ La agenda y la atención se gobiernan por vínculo, rol y asignación. Un contro
 | `care_treatments` | `id uuid`, `care_record_id uuid`, `description text`, `applied_date date`, `created_at timestamp with time zone` | `PK (id)`; `FK (care_record_id) → care_records(id)`; CHECK: `care_treatments_applied_date_check`, `care_treatments_description_check`, `care_treatments_name_check` |
 | `care_vaccinations` | `id uuid`, `care_record_id uuid`, `name character varying(150)`, `applied_date date`, `created_at timestamp with time zone` | `PK (id)`; `FK (care_record_id) → care_records(id)`; CHECK: `care_vaccinations_applied_date_check`, `care_vaccinations_observations_check` |
 
+<figure class="database-sheet">
+  <img src="../../assets/images/database/v20/v20-care.svg" alt="Diagrama PostgreSQL V20 de Veterinary Care" />
+  <figcaption><strong>Veterinary Care · PostgreSQL V20.</strong> 7 tablas y 6 FK. Cada atención puede referir una cita. Cada cita admite como máximo una atención por esa FK.</figcaption>
+</figure>
+
 ## 2.6.3. Veterinary Linking Bounded Context
 
 La invitación tiene destinatario, vencimiento y estado. La aceptación puede ocupar capacidad y crear el vínculo. La revocación del propietario retira el permiso de consulta aunque la sesión del veterinario siga vigente.
@@ -205,6 +215,11 @@ La invitación tiene destinatario, vencimiento y estado. La aceptación puede oc
 | `linking_invitations` | `id uuid`, `farmer_id uuid`, `vet_email character varying(150)`, `vet_id uuid`, `status character varying(20)` | `PK (id)`; CHECK: `linking_invitations_email_delivery_check`, `linking_invitations_status_check`; Índice único: `uq_invitation_pending` |
 | `linking_links` | `id uuid`, `invitation_id uuid`, `farmer_id uuid`, `vet_id uuid`, `status character varying(20)` | `PK (id)`; `FK (invitation_id) → linking_invitations(id)`; CHECK: `linking_links_status_check`; Índice único: `uq_active_link` |
 
+<figure class="database-medium">
+  <img src="../../assets/images/database/v20/v20-linking.svg" alt="Diagrama PostgreSQL V20 de Veterinary Linking" />
+  <figcaption><strong>Veterinary Linking · PostgreSQL V20.</strong> 3 tablas y 1 FK. La unicidad de los pares activo y pendiente depende del estado de cada registro.</figcaption>
+</figure>
+
 ## 2.6.4. Subscriptions Bounded Context
 
 Planes, suscripciones y pagos de prueba se gestionan en el backend. Los cambios de plan actualizan los límites de inventario y vinculación. La simulación no acredita procesamiento real con Stripe ni una interfaz de pagos en Kotlin.
@@ -254,6 +269,11 @@ Planes, suscripciones y pagos de prueba se gestionan en el backend. Los cambios 
 | `subscriptions_payments` | `id uuid`, `subscription_id uuid`, `account_id uuid`, `plan_id uuid`, `gateway_ref character varying(100)` | `UNIQUE (gateway_ref)`; `PK (id)`; `FK (subscription_id) → subscriptions_subscriptions(id)`; CHECK: `subscriptions_payments_status_check` |
 | `subscriptions_plans` | `id uuid`, `name character varying(50)`, `profile character varying(20)`, `plan_type character varying(20)`, `price numeric(10,2)` | `PK (id)`; CHECK: `subscriptions_plans_plan_type_check`, `subscriptions_plans_profile_check` |
 | `subscriptions_subscriptions` | `id uuid`, `account_id uuid`, `profile character varying(20)`, `plan_id uuid`, `plan_type character varying(20)` | `UNIQUE (account_id)`; `PK (id)`; `FK (plan_id) → subscriptions_plans(id)`; CHECK: `subscriptions_subscriptions_plan_type_check`, `subscriptions_subscriptions_profile_check`, `subscriptions_subscriptions_status_check` |
+
+<figure class="database-figure">
+  <img src="../../assets/images/database/v20/v20-subscriptions.svg" alt="Diagrama PostgreSQL V20 de Subscriptions" />
+  <figcaption><strong>Subscriptions · PostgreSQL V20.</strong> 3 tablas y 2 FK. El pago conserva el identificador lógico del plan. La suscripción lo vincula mediante FK.</figcaption>
+</figure>
 
 ## 2.6.5. Identity and Access Bounded Context
 
@@ -327,6 +347,11 @@ El backend verifica la cuenta, emite y rota credenciales de sesión y consulta s
 | `identity_session_tokens` | `token_digest character varying(64)`, `session_id uuid`, `created_at timestamp with time zone`, `expires_at timestamp with time zone`, `consumed_at timestamp with time zone` | `PK (token_digest)`; `UNIQUE (session_id, operation_id)`; `UNIQUE (session_id, token_digest)`; `UNIQUE (successor_digest)`; `FK (session_id) → identity_sessions(id)`; `FK (session_id, successor_digest) → identity_session_tokens(session_id, token_digest)`; CHECK: `identity_session_tokens_check`, `identity_session_tokens_check1`, `identity_session_tokens_check2` |
 | `identity_sessions` | `id uuid`, `account_id uuid`, `created_at timestamp with time zone`, `expires_at timestamp with time zone`, `revoked_at timestamp with time zone` | `PK (id)`; `FK (account_id) → identity_accounts(id)`; CHECK: `identity_sessions_check` |
 
+<figure class="database-sheet">
+  <img src="../../assets/images/database/v20/v20-identity.svg" alt="Diagrama PostgreSQL V20 de Identity and Access" />
+  <figcaption><strong>Identity and Access · PostgreSQL V20.</strong> 7 tablas y 6 FK. Cada cuenta tiene hasta una fila de recuperación. Los tokens de sesión conservan una FK compuesta hacia su sucesor.</figcaption>
+</figure>
+
 ## 2.6.6. Notification Bounded Context
 
 El módulo backend conserva notificaciones internas y reacciona a eventos. Un contrato de puerto en código no acredita una integración con FCM. La lectura de indicaciones clínicas en Kotlin utiliza la API de atención.
@@ -371,11 +396,48 @@ El módulo backend conserva notificaciones internas y reacciona a eventos. Un co
 | --- | --- | --- |
 | `notification_notifications` | `id uuid`, `user_id uuid`, `type character varying(50)`, `title character varying(150)`, `message text` | `PK (id)` |
 
+<figure class="database-figure">
+  <img src="../../assets/images/database/v20/v20-notification.svg" alt="Diagrama PostgreSQL V20 de Notification" />
+  <figcaption><strong>Notification · PostgreSQL V20.</strong> 1 tabla. El destinatario se persiste en user_id como referencia lógica a Identity and Access.</figcaption>
+</figure>
+
 ### Diagrama central de base de datos
+
+La vista general reúne las 29 tablas de los seis Bounded Contexts. Las vistas de detalle muestran las 235 columnas con sus tipos PostgreSQL. Los conteos excluyen el historial técnico de Flyway.
+
+| Marca | Significado |
+| --- | --- |
+| PK, FK, UQ | Clave primaria, clave foránea y unicidad. Los grupos entre paréntesis indican claves compuestas. |
+| UQ* | Índice único parcial. Su unicidad se aplica a las filas que cumplen el predicado. |
+| NN, DF | Columna obligatoria y columna con valor por defecto. |
+| CHECK, índices, triggers | Se muestra la cantidad por tabla. El DDL conserva los nombres, expresiones, predicados y acciones completos. |
+| Flecha continua | FK física. Apunta desde la tabla referenciada hacia la tabla que contiene la FK. En las vistas de detalle el primer valor de cardinalidad indica cuántas filas puede referenciar una fila con FK. El segundo indica cuántas filas pueden referenciar la misma fila de destino. |
+| L | Referencia lógica comprobada en el backend. PostgreSQL no impone su cardinalidad referencial. |
+
+<figure class="database-sheet">
+  <img src="../../assets/images/database/v20/v20-general.svg" alt="Diagrama PostgreSQL V20 de Modelo relacional general de ANITEC" />
+  <figcaption><strong>Modelo relacional general de ANITEC · PostgreSQL V20.</strong> 29 tablas · 20 FK. Los diagramas de cada contexto amplían las columnas, cardinalidades y restricciones.</figcaption>
+</figure>
+
+#### Referencias lógicas representadas
+
+| Origen | Destino lógico | Evidencia en Backend v1.0.1 |
+| --- | --- | --- |
+| `care_appointments.animal_id`, `care_records.animal_id` | `livestock_animals.id` | `CareService` consulta el animal mediante `LivestockQueries`. |
+| `care_appointments.origin_attention_id` | `care_records.id` | `CareService.scheduleFollowUp` toma la atención que origina el control. |
+| `livestock_inventory_capacity.owner_id`, `linking_capacity.vet_id` | `identity_accounts.id` | `LivestockService` y `LinkingService` actualizan capacidades con `accountId` recibido en eventos de suscripción. |
+| `linking_invitations.farmer_id`, `linking_invitations.vet_id`, `linking_links.farmer_id`, `linking_links.vet_id` | `identity_accounts.id` | `LinkingService` consulta las identidades, valida al veterinario y conserva ambos identificadores al aceptar la invitación. |
+| `subscriptions_subscriptions.account_id`, `subscriptions_payments.account_id` | `identity_accounts.id` | `SubscriptionService` habilita la suscripción desde el evento de cuenta y conserva la cuenta al iniciar el pago. |
+| `subscriptions_payments.plan_id` | `subscriptions_plans.id` | `SubscriptionService` toma el identificador del plan seleccionado al iniciar el pago. |
+| `notification_notifications.user_id` | `identity_accounts.id` | `NotificationService` persiste el destinatario de los eventos de aplicación. |
+
+[DDL, fuentes editables y verificación del modelo PostgreSQL V20](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/tree/3b6f7bc0216df8152cc596f7d3c0b036797ede95/docs/architecture/database-v20) · [Modelo editable de Redgate Data Modeler](https://datamodeler.redgate-platform.com/model/TPyIWn6XPNURPzk8sjvcELHmKQlDtmEF).
+
+### Diagrama histórico de base de datos
 
 ![Diseño histórico de la base de datos central de ANITEC](../../assets/images/database/anitec-central-database-diagram.png)
 
-**Figura histórica.** El modelo central documenta el diseño de partida. Su fuente editable se conserva en `docs/architecture/anitec-central-database.erd`. Las tablas de cada contexto describen la estructura contrastada con Flyway V20. Las relaciones y restricciones introducidas después del diseño histórico se consultan en esas tablas y en las migraciones.
+**Figura histórica.** El modelo central documenta el diseño de partida. Su fuente editable se conserva en `docs/architecture/anitec-central-database.erd`. La vista V20 y los diagramas de cada contexto documentan la estructura del release.
 
 ### Reglas transversales de persistencia
 

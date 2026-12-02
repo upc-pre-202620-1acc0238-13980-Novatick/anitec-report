@@ -72,6 +72,7 @@
 | 0.6     | 13/11/2026 | Equipo NOVATICK | Incorporación de evidencias del despliegue de ANITEC en Render, actualización del Sprint 2, Project Report Collaboration Insights, Student Outcome 7 y documentación Android. |
 | 0.7 | 02/12/2026 | Equipo NOVATICK | Consolidación de CI, trazabilidad del Sprint 2, arquitectura del incremento y evidencias Android. |
 | 0.8 | 02/12/2026 | Equipo NOVATICK | Adecuación del informe para TB2 Release Review y documentación del Sprint 3. |
+| 0.9 | 02/12/2026 | Equipo NOVATICK | Incorporación del diseño relacional general y por Bounded Context, verificado con PostgreSQL V20, y correcciones de redacción del capítulo I. |
 
 Organización en GitHub: [NOVATICK](https://github.com/upc-pre-202620-1acc0238-13980-Novatick)
 
